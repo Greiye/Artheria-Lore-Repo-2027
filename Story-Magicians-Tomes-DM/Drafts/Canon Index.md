@@ -55,10 +55,9 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 |---|---|
 | [[Adventurer's Guild]] | Stub |
 | [[Church of the First]] | Stub |
-| [[Darkwater Family]] | Empty |
+| [[📜 Darkwater Family|Darkwater Family]] | Empty |
 | [[Geography]] | Draft |
 | [[The Caerne]] | Draft |
-| [[The Darkwaters]] | Stub (7 B) |
 | [[The Hag Sisters]] | Stub |
 | [[The Jury]] | Stub |
 | [[Darkwater Twins]] | Draft |
@@ -92,10 +91,10 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | Amethyst Peak: [[🌋 The Kingdom of Strength]] | Draft |
 | Amethyst Peak: [[🔥 Scorched Earth]] | Draft |
 | [[Amethyst Peak Old Lore]] | Developed (old, check for conflicts) |
-| Skydwellers: [[King Tristen Victorie]], [[King Teofilo Blackthrone]], [[King Malrec Lazay]], [[King Bjorn Breitling]], [[A Bard's Retelling]], [[The Hearts of the Hollow Throne]], [[📜 Lore]] | Draft |
-| Jagged Edge Knights: [[Sir Luka Celestine]], [[Veilo – The Reluctant Edge]], [[Arthur Aiden]], [[📜 Lore]] | Draft |
+| Skydwellers: [[⚔️ King Tristen Victorie|King Tristen Victorie]], [[🎭 King Teofilo Blackthrone|King Teofilo Blackthrone]], [[💀 King Malrec Lazay|King Malrec Lazay]], [[🦅 King Bjorn Breitling|King Bjorn Breitling]], [[🎶 A Bard's Retelling|A Bard's Retelling]], [[🥀 The Hearts of the Hollow Throne|The Hearts of the Hollow Throne]], [[📜 Lore]] | Draft |
+| Jagged Edge Knights: [[⚔️ Sir Luka Celestine|Sir Luka Celestine]], [[⚔️ Veilo – The Reluctant Edge|Veilo – The Reluctant Edge]], [[🦉 Arthur Aiden|Arthur Aiden]], [[📜 Lore]] | Draft |
 | [[🕊️ Bon Victorie]] | Draft |
-| Ranlean: [[🧠 The City of the Mind]], [[Ranlean Old]], [[Dr. Aldos Podrigo]] | Draft / Stub |
+| Ranlean: [[🧠 The City of the Mind]], [[Ranlean Old]], [[⚗️ Dr. Aldos Podrigo|Dr. Aldos Podrigo]] | Draft / Stub |
 
 ## Tales of Olde (Sessions and Lore)
 | Entity | Status |
@@ -105,19 +104,18 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Mystical-Artifacts]], [[Pendragon Lineage]] | Draft |
 | [[Promise that Shattered the World]] | Stub (47 B) |
 | [[Telandor Savior]], [[The Alchemical Romance]], [[Tria-Prima]] | Stub |
-| J.1OneShot.Scorched.Earth.rtf | Stub (7 B) |
 | 2018: [[Zeph Story]] | Draft |
 | 2019: [[Ravnica Survivors]] | Developed |
 | 2021: [[St. Gabriel - Church of the First]] | Developed |
 | 2022: [[Biliran_Scorched Earth]], [[Newharf Diseased Goblins]], [[Sins_Of_The_Father]], [[Sornes Session]], [[Tale of Kazka]], [[The-Scorpion-and-the-Rancher]] | Draft / Developed |
 | 2023: [[Kazka_Raq_Tales-Of-A-Former-Hero]], [[Kori's Tale]], [[Tale_of_Veilo_Novel]] | Developed |
-| 2024: The Caerne's March novel, Act 0 (plus AI 2nd draft), Act 1, Act 1 Author | Developed |
+| 2024: The Caerne's March novel, Act 0, Act 1 (cleaned: The-Caernes-March-Act-1), Act 1 Author | Developed |
 | 2025: [[Caspan Twenty Four - Mikey's Short Story (No AI)]] | Developed |
-| 2025: [[That RNG Session]] | Empty |
+| 2025: [[That RNG Session]] | Stub |
 
 ## Outside Final Material (working material)
 - **Dungeon Master Materials**:
-  - Concepts: Board Game Incorporation, Character Development Questions, AI LLM Usage, Magic and Systems, Hard System (Geography and Resources), Hard System (100 PT. Aether), Soft System (Harry Potter, **Empty**).
+  - Concepts: Board Game Incorporation, Character Development Questions, AI LLM Usage, Magic and Systems, Hard System (Geography and Resources), Hard System (100 PT. Aether), Soft System (Harry Potter).
   - Ideas: Artheria World Ideas, DnD NPC Ideas, Dramatic Monologues, Friend Storytelling Request.
 - **Jason Notes**: Echoes of the Forgotten Past (Greyhaven, Campaign Module), Quiet Moments (three vignettes), Unsorted Mixed Lore, "dont worry about it for now".
 - **Haeki's Oneshot Notes**.
@@ -126,4 +124,4 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 - Some links still point to the old `Test/…` and `EverythingArtheria/Mikey Notes/…` paths.
 - Geography has a truncated sentence under Northern Emeris ("All Mana is concentrated into").
 - `Petrichor` is also a place name in the "Pollution of Petrichor" hook. The link to the goddess is unconfirmed.
-- Duplicate file names exist at two paths: Anarch, Petrichor, Vellichor, The Jury, The Alchemical Romance, and several "📜 Lore" files.
+- Duplicate file names exist at two paths: Anarch, Petrichor, Vellichor, The Alchemical Romance, and several "📜 Lore" files.

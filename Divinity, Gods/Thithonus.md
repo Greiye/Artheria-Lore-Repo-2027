@@ -1,1 +1,1 @@
-Created something called the [[Seeds of Thithonus]].
+Created something called the [[Thonitus Seeds|Seeds of Thithonus]].

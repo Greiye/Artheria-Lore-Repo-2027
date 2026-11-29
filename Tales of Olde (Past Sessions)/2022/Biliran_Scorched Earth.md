@@ -1,5 +1,5 @@
 
-[[Test/Characters and Groups/Biliran|Biliran's Tale]]
+[[Biliran|Biliran's Tale]]
 
 The following is, to Mikey's Knowledge, the 19th session of the squad. It's Jason's first DnD Oneshot, with just Mikey playing.
 19JA1: Scorched Earth (October 9 2022)

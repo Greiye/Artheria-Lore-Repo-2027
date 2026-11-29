@@ -11,7 +11,7 @@ Status: STUB, filled from [[Origin Story]]. Edit freely.
 - **Legacy**: the Sky Dweller's Curse is a divine affliction of distance and detachment, passed down his bloodline and to those who reach too far for power.
 - **Church**: Church of Anarch (Lachesism), per the People of Amethyst Peak notes.
 
-Open questions: how the Ephemerals relate to [[Ein]], and whether Anarch is a god, a king, or both.
+Open questions: how the Ephemerals relate to [[Church of the First|Ein]], and whether Anarch is a god, a king, or both.
 
 # Anarch
 
@@ -39,4 +39,4 @@ Status: STUB, filled from [[Origin Story]]. Edit freely.
 
   
 
-Open questions: how the Ephemerals relate to [[Ein]], and whether Anarch is a god, a king, or both.
+Open questions: how the Ephemerals relate to [[Church of the First|Ein]], and whether Anarch is a god, a king, or both.

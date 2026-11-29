@@ -1,4 +1,4 @@
-The Telandor Savior is the name given to a mysterious titan. It was [[Test/Characters and Groups/Iron-Tail]] that named it that.
+The Telandor Savior is the name given to a mysterious titan. It was [[Iron-Tail]] that named it that.
 
 It looks like a knight frame, standing 10 feet tall. It's large enough for Iron-Tail to stand in.
 

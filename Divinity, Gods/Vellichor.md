@@ -9,4 +9,4 @@ Status: STUB, filled from [[Origin Story]]. Edit freely.
 
 A man.
 
-Founded [[EverythingArtheria/Settlements and Locations/Ranlean|Ranlean]], a city of progress.
+Founded [[🧠 The City of the Mind|Ranlean]], a city of progress.

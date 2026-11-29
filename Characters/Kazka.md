@@ -5,16 +5,16 @@ Kazka is a adventure coming out of retirement for the sake of a distant relative
 
 
 ## Childhood
-He was raised in a small settlement, [[Test/Settlements and Locations/Aralon]]. To a former adventurer father (Kavik) and grew up wealthy
+He was raised in a small settlement, [[🌿 The Garden of the Soul|Aralon]]. To a former adventurer father (Kavik) and grew up wealthy
 
 
 ## Teenage Years
-When he was old enough, his father Kavik exposed him to [[Test/Lore of Creatures and Systems/The Patron]], the source of Kavik's power.
+When he was old enough, his father Kavik exposed him to [[The Patron]], the source of Kavik's power.
 
 ## Golden Adventuring Years
-Around the age of 18, Kazka joined the [[Test/ArtheriaInteractive/ArtheriaWiki/Characters and Groups/Adventurers Guild]], where he met the members of his band to leave Aralon.
+Around the age of 18, Kazka joined the [[Adventurer's Guild|Adventurers Guild]], where he met the members of his band to leave Aralon.
 
-Started his group with [[Gruum]], [[Jerry the Bombadier]] and [[Test/ArtheriaInteractive/ArtheriaWiki/Characters and Groups/Fumir]].
+Started his group with [[Gruum]], [[Jerry the Bombadier]] and [[Fumir]].
 The group is often known as the [[Kazka's Band]].
 
 ## Curse
@@ -27,13 +27,13 @@ Fumir left Kazka in the middle of the night, when they were sharing a bed togeth
 Decline
 Kazka has since been a washed up hero. He is now around 39 years old and spends his time drinking and doing odd jobs. They became famous as "The Band," but bad luck from his patron caused the deaths of his teammates. Kazka realized his powers were a curse and stopped using them, becoming a drunk and wandering from town to town.
 
-A follower of [[EverythingArtheria.v2/Artheria.v2 Final Material/Gods and Legends/Petrichor]] introduced him to [[Ubuntuism]], and he trained as a Paladin to atone for his past. Dedicated to Petrichor but still occasionally drinking, Kazka is a cranky old man who helps others despite complaining. 
+A follower of [[Petrichor]] introduced him to [[Ubuntuism]], and he trained as a Paladin to atone for his past. Dedicated to Petrichor but still occasionally drinking, Kazka is a cranky old man who helps others despite complaining. 
 
 ## A Quest
 Kazka at age 38, was found by a pair of scholars, who employed him to find an elephantlike creature and collect its tusks. In return, he was given Fumir's location on a map. The scholars made it evident that Fumir would be there, no matter what. [[Cerwind]] and a child named [[Terry]], who need his help to retrieve [[Einkhala]]'s tusks. In exchange, Palladium offers information about Fumir, and Kazka reluctantly agrees.
 
 Raq
-Kazka is now caring for a teenage Orcish child named [[Test/ArtheriaInteractive/ArtheriaWiki/Characters and Groups/Rackyoshiet 'Raq']]. 
+Kazka is now caring for a teenage Orcish child named [[Rackyoshiet 'Raq']]. 
 
 
 
@@ -302,9 +302,9 @@ Reputation: An approachable man, but known to be antisocial.  1 in every 30 peop
 
 Residence: A small room in a cellar of a dangerous tavern on a bad side of town. It has a separate entrance for him.
 
-Backstory: He was a famous adventurer 25 years ago, but the magical cost of his patron gave him unforeseen pain and suffering with every use of the patron's powers, as per their unspoken contract. Childhood: He was raised in a small settlement, [[Test/Settlements and Locations/Aralon]]. To a former adventurer father (Kavik) and grew up wealthy. Teenage Years: When he was old enough, his father Kavik exposed him to [[Test/Lore of Creatures and Systems/The Patron]], the source of Kavik's power. Adventuring Years: Around the age of 18, Kazka joined the [[Test/ArtheriaInteractive/ArtheriaWiki/Characters and Groups/Adventurers Guild]], where he met the members of his band to leave Aralon. His bandmates slowly died out due to the patron's cost. Fumir left Kazka in the middle of the night, when they were sharing a bed together and looking out from a tower that overlooked a city. His Decline: Kazka has since been a washed up hero. He is now around 39 years old and spends his time drinking and doing odd jobs. They became famous as "The Band," but bad luck from his patron caused the deaths of his teammates. Kazka realized his powers were a curse and stopped using them, becoming a drunk and wandering from town to town.
+Backstory: He was a famous adventurer 25 years ago, but the magical cost of his patron gave him unforeseen pain and suffering with every use of the patron's powers, as per their unspoken contract. Childhood: He was raised in a small settlement, [[🌿 The Garden of the Soul|Aralon]]. To a former adventurer father (Kavik) and grew up wealthy. Teenage Years: When he was old enough, his father Kavik exposed him to [[The Patron]], the source of Kavik's power. Adventuring Years: Around the age of 18, Kazka joined the [[Adventurer's Guild|Adventurers Guild]], where he met the members of his band to leave Aralon. His bandmates slowly died out due to the patron's cost. Fumir left Kazka in the middle of the night, when they were sharing a bed together and looking out from a tower that overlooked a city. His Decline: Kazka has since been a washed up hero. He is now around 39 years old and spends his time drinking and doing odd jobs. They became famous as "The Band," but bad luck from his patron caused the deaths of his teammates. Kazka realized his powers were a curse and stopped using them, becoming a drunk and wandering from town to town.
 
-A follower of [[EverythingArtheria.v2/Artheria.v2 Final Material/Gods and Legends/Petrichor]] introduced him to [[Ubuntuism]], and he trained as a Paladin to atone for his past. Dedicated to Petrichor but still occasionally drinking, Kazka is a cranky old man who helps others despite complaining. 
+A follower of [[Petrichor]] introduced him to [[Ubuntuism]], and he trained as a Paladin to atone for his past. Dedicated to Petrichor but still occasionally drinking, Kazka is a cranky old man who helps others despite complaining. 
 
 A Quest
 Kazka at age 38, was found by a pair of scholars, who employed him to find an elephantlike creature and collect its tusks. In return, he was given Fumir's location on a map. The scholars made it evident that Fumir would be there, no matter what. [[Cerwind]] and a child named [[Terry]], who need his help to retrieve [[Einkhala]]'s tusks. In exchange, Palladium offers information about Fumir, and Kazka reluctantly agrees.
