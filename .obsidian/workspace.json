@@ -1,0 +1,261 @@
+{
+  "main": {
+    "id": "90e0c9b8f754b74a",
+    "type": "split",
+    "children": [
+      {
+        "id": "a31de1cf52e2942a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9884a74fa7bdcceb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Creatures/Goblins.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Goblins"
+            }
+          },
+          {
+            "id": "4f8d09d1194f1e39",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Creatures/Hags.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hags"
+            }
+          },
+          {
+            "id": "be4823c0e34c11db",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Songs/The Victis Blood Burns Twice.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Victis Blood Burns Twice"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fb8e404935358437",
+    "type": "split",
+    "children": [
+      {
+        "id": "f236a4b31f4f7fa5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2921b7d5b3a3beda",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c0e95cf765503a9a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "09edef208c1b42fa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b513ad4388c66a6d",
+    "type": "split",
+    "children": [
+      {
+        "id": "0cf835d43ba7e7f8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4169f8c07c8b0e00",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Songs/The Victis Blood Burns Twice.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c0a8b37e1a25d0c7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Songs/The Victis Blood Burns Twice.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "020ea14bd2fbe88f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3954737652e5878c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0434e3dc7eb02246",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Songs/The Victis Blood Burns Twice.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "2921b7d5b3a3beda",
+  "lastOpenFiles": [
+    "images/Artherian Unsorted Images/Blue.Princess/Gemini_Generated_Image_l7hon2l7hon2l7ho4.jpg",
+    "images/Artherian Unsorted Images/Blue.Princess/Gemini_Generated_Image_l7hon2l7hon2l7ho.jpg",
+    "images/Artherian Unsorted Images/Blue.Princess/Gemini_Generated_Image_l7hon2l7hon2l7ho3.jpg",
+    "images/Artherian Unsorted Images/Blue.Princess/Gemini_Generated_Image_l7hon2l7hon2l7ho2.jpg",
+    "images/Artherian Unsorted Images/Blue.Princess/BlueSolo.jpg",
+    "images/Artherian Unsorted Images/Blue.Princess/Blue.Emotions.png",
+    "images/Artherian Unsorted Images/Various_Types_of_Elves.png",
+    "images/Artherian Unsorted Images/Whitewash_River.png",
+    "images/Artherian Unsorted Images/Tiefling_Village.png",
+    "images/Artherian Unsorted Images/Tieflings2.webp",
+    "images/Artherian Unsorted Images/Tieflings.webp",
+    "images/Artherian Unsorted Images/Blue.Princess",
+    "images/Artherian Unsorted Images",
+    "Artifacts/Noctavel Artifact.md",
+    "Songs/The Victis Blood Burns Twice.md",
+    "Songs",
+    "Artifacts/Thonitus Seeds.md",
+    "Artifacts/Chalice of Godblood.md",
+    "Artifacts/Artifacts Main.md",
+    "Materials/Dragonglass.md",
+    "Materials/Main - Materials.md",
+    "Materials",
+    "Creatures/Desert Walukfins.md",
+    "Creatures/Demons/Main- Demons.md",
+    "Creatures/Automatons",
+    "Creatures/Demons",
+    "Creatures/Sea Serpents.md",
+    "Creatures/Serpents.md",
+    "Creatures/Delvemaws.md",
+    "Creatures/Hollows.md",
+    "Creatures/Webwraiths.md",
+    "Creatures/Hags.md",
+    "Creatures/Goblins.md",
+    "Creatures/Dragons.md",
+    "Creatures",
+    "Stories",
+    "Locations",
+    "Artifacts"
+  ]
+}
