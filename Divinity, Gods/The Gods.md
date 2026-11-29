@@ -1,3 +1,6 @@
+---
+type: overview
+---
 
 | Name   | God                                   | Associated Pantheon | Associated Church | Creature Type |                |
 | ------ | ------------------------------------- | ------------------- | ----------------- | ------------- | -------------- |

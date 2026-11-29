@@ -1,3 +1,7 @@
+---
+aliases:
+  - The Seed of Thithonus
+---
 # The Seed of Thithonus
 
 A seed said to grant **eternal life, but not eternal youth**.

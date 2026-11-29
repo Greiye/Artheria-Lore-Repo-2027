@@ -1,3 +1,6 @@
+---
+type: overview
+---
 Some of these beasts have been fought before, discovered by certain adventurers.
 
 Known
