@@ -9,6 +9,7 @@ Wizards can enchant gems. The wizard binds a spell or effect into the stone, alo
 ## Uses
 
 - Sewn or set into armor and clothing, where the wearer can reach it.
-- In [[Eylon]], one sat in the right interior pocket of Azurt's guard armor, giving the armor its magical properties. Azurt's father, the village toolsmith, is the likely source (see [[The Story of Zeph the Orphan]]).
+- **Courier keys.** [[Eylon]]'s couriers each carry one. A courier key pulls toward whatever its bearer truly chooses as home, and dulls Eylon's [[Eylon#The Avoidance Spell|Avoidance Spell]] on the way. A bearer whose heart is set elsewhere is led astray. The village clockwright, Azurt's father, makes and guards them.
+- One sat in the right interior pocket of Azurt's guard armor. [[Zerith]] took it the night he left Eylon, and it leaned west with him, away from home (see [[The Story of Zerith]]).
 
 See also: [[Main - Materials]], [[Artifacts Main]].

@@ -36,6 +36,8 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[The Herald Anna]] | Stub |
 | [[Torgon]] | Stub |
 | [[Yarl]] | Draft |
+| [[Zerith]] | Draft |
+| [[Zedana]] | Draft |
 
 ## Gods and Legends
 | Entity | Status |
@@ -84,6 +86,8 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 |---|---|
 | [[Black Bay]] | Stub |
 | [[Carmine Reach]] | Stub |
+| [[Eylon]] | Draft |
+| [[Hymlie Principality]] | Stub |
 | [[Caspa]] | Stub |
 | [[Sornes]] | Stub |
 | [[Virasana]] | Stub |
@@ -104,14 +108,14 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Mystical-Artifacts]], [[Pendragon Lineage]] | Draft |
 | [[Promise that Shattered the World]] | Stub (47 B) |
 | [[Telandor Savior]], [[The Alchemical Romance]], [[Tria-Prima]] | Stub |
-| 2018: [[The Story of Zeph the Orphan]] | Draft |
+| 2018: [[The Story of Zerith]] | Developed (canon) |
 | 2019: [[Ravnica Survivors]] | Developed |
 | 2021: [[St. Gabriel - Church of the First]] | Developed |
 | 2022: [[Biliran_Scorched Earth]], [[Newharf Diseased Goblins]], [[Sins_Of_The_Father]], [[Sornes Session]], [[Tale of Kazka]], [[The-Scorpion-and-the-Rancher]] | Draft / Developed |
 | 2023: [[Kazka_Raq_Tales-Of-A-Former-Hero]], [[Kori's Tale]], [[Tale_of_Veilo_Novel]] | Developed |
 | 2024: The Caerne's March novel, Act 0, Act 1 (cleaned: The-Caernes-March-Act-1), Act 1 Author | Developed |
 | 2025: [[Caspan Twenty Four - Mikey's Short Story (No AI)]] | Developed |
-| 2025: [[That RNG Session]] | Stub |
+| 2025: [[That Beastfolk RNG Session]] | Stub |
 
 ## Outside Final Material (working material)
 - **Dungeon Master Materials**:

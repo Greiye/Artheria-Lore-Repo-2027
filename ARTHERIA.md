@@ -39,7 +39,7 @@ Artheria’s history is told by many voices, and they don’t agree. Where they 
 | *Travellers’ journals* | Argo, Eli, Yoshua, St. Gabriel, Veilo, Kori, Raq | First-hand, but drunk, hurt, or biased. |
 | *Variegated* | Jason Molina’s novel of Aldos Podrigo’s school years in Ranlean (lore by Michael Go) | Close to Aldos. Sympathetic to the Unmorrowed, hard on the Council. |
 | *The Caerne’s March* novel | A rough novelisation of the band’s first act | The band’s own voices, close to events. |
-| *The drow of Eylon* | Zeph and the night watch of Eylon, in *Zeph Story* (Mikey, 2018) | Know the drow first-hand. Young, and out to prove themselves. |
+| *The drow of Eylon* | Zerith and the night watch of Eylon, in *The Story of Zerith* (Mikey, 2018) | Know the drow first-hand. Young, and out to prove themselves. |
 
 Spelling also varies by speaker: court and common speech, orcish and human script. This book uses one canonical spelling, and the variants are listed in the appendix.
 
@@ -104,7 +104,7 @@ See also: [Amethyst Peak](#amethyst-peak), [The Scale of Amethyst Peak](#the-sca
 - **Straphan Forest.** Home of a forest spirit seen as a white deer.
 - **Senland.** Razed in the current era.
 - **Aevelon.** Where the Chalice that ended the Era of Ice is said to rest. Nobody has found it.
-- **Eylon.** A hidden, stone-walled elven village in a forest glade, the only place where high elves and drow live side by side. High elves guard it by day, drow by night.
+- **Eylon.** A hidden, stone-walled elven village in a forest glade, the only place where high elves (Elvari) and drow (Umbra) live side by side, stacked canopy over cave. High elves guard it by day, drow by night. An ancient Avoidance Spell makes those who leave forget the way back. Its mixed crafts are sold through the Varrow Company of the Hymlie Principality.
 
 Most races also keep their own monocultural cities: a City of Elves, of Humans, of Orcs, of Infernlings, and beastmen villages.
 
@@ -362,7 +362,7 @@ The adventures played out at the table, written up as journals, recaps and sessi
 Novels set in Artheria, kept as their own files:
 
 - [The Caerne's March, Act 1: The Telandor Savior](Tales%20of%20Olde%20(Past%20Sessions)/2024/The-Caernes-March-Act-1.md), a rough novelisation of the sessions
-- [The Story of Zeph the Orphan](The%20Story%20of%20Zeph%20the%20Orphan.md) by Mikey (2018), a choose-your-path prologue: a young drow guard leaves Eylon
+- [The Story of Zerith](Tales%20of%20Olde%20(Past%20Sessions)/2018/The%20Story%20of%20Zerith.md) by Mikey (2018, adapted 2026): an Umbral orphan of Eylon is blamed for a goblin raid, chases the raiders out of the forest, and loses the way home
 - *Variegated* by Jason Molina, with lore by Michael Go: the making of Dr. Podrigo (not in this repo)
 
 ## Bestiary and Artifacts
@@ -424,7 +424,7 @@ The lore is told by in-world narrators who don't agree. Where they clash, pages 
 | Derby | Ex-Azulan medic | Brilliant, unstable |
 | Lay of Kavik's Band | A Ranlean ballad | Tragic |
 | Travellers' journals | Argo, Eli, Yoshua, St. Gabriel, and others | First-hand but biased |
-| The drow of Eylon | Zeph and the night watch of Eylon | Know the drow first-hand; young |
+| The drow of Eylon | Zerith and the night watch of Eylon | Know the drow first-hand; young |
 
 # Part I: The World
 
