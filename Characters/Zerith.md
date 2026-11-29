@@ -1,5 +1,7 @@
 # Zerith
 
+![[zerith-on-the-wall.webp]]
+
 **Also known as:** Zerry (Azurt's taunt), "the drow boy". Called *Zeph* in the 2018 original.
 
 An [[Drow|Umbral]] (drow) orphan of [[Eylon]], raised above ground among the [[The Elven|Elvari]] and belonging to neither people. He is the hero of [[The Story of Zerith]].
