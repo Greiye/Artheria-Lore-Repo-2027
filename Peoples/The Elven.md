@@ -1,3 +1,7 @@
+---
+aliases:
+  - Elves
+---
 ![[elves.webp]]
 
 ### The Elven

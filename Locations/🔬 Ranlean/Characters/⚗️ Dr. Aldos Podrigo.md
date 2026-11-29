@@ -1,3 +1,7 @@
+---
+aliases:
+  - Dr. Podrigo, the Rot Wizard
+---
 # _The Rot Wizard_
 
 **Race/Class**: Unmorrowed (non-magical), Alchemist  
