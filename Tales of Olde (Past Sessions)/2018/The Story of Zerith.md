@@ -30,6 +30,8 @@ The pact between the two peoples is some centuries old. To the Elvari, who may l
 
 By day, Elvari archers watch from the walls. By night, Umbral sentries rise from the cave mouths to take their place.
 
+![[eylon-two-layer-village.webp]]
+
 Elvari pilgrims used to pass through Eylon's gates. They brought trade and learning and news of the world to their sisters and brothers here: tales of human wars, of a green sickness spreading through the orc clans, of plague-beasts and dark magic loosed by careless hands. Such stories were a kind of currency among the guards at the gate.
 
 That was two centuries ago. No pilgrim has come since.
