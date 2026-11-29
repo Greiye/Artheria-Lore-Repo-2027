@@ -3,7 +3,7 @@
 **The Scale of Amethyst Peak**
 
 **The Founding**
-[[EverythingArtheria.v2/Artheria.v2 Final Material/Gods and Legends/Anarch|Anarch]] was a deity of [[Lachesism]]; a belief that one can be made better through a disaster that borders on traumatic. Thousands of years ago, during the Era of Ice, Anarch had traveled the continent of Caerne. On the Western part, along the mountain ranges, he hiked to the tallest mountain he could see, along with those who followed him. There, he drew inspiration from the tallest volcano nearby. It bled molten rock, red with the power to devastate anything in its flow. Anarch could not help but watch it.
+[[Anarch|Anarch]] was a deity of [[Lachesism]]; a belief that one can be made better through a disaster that borders on traumatic. Thousands of years ago, during the Era of Ice, Anarch had traveled the continent of Caerne. On the Western part, along the mountain ranges, he hiked to the tallest mountain he could see, along with those who followed him. There, he drew inspiration from the tallest volcano nearby. It bled molten rock, red with the power to devastate anything in its flow. Anarch could not help but watch it.
 
 **Flying Beasts of Magic**
 As he watched the magnificence of it, he was witness to giant reptiles that flew overhead. This is the first sighting of [[Dragons]]. These enormous beasts could only fly through magical means. Anarch was sure of it. He felt it.
@@ -22,7 +22,7 @@ dragonglass was always seen as just remnants of a dragon battle that ruined the 
 
 There is a settlement not far from Amethyst Peak named Dragonglass. It was called “The Town with Dragonglass” initially until people found it easier to just call it by the name of its chief export.
 
-The crystal known as dragonglass is an interesting material ,used to create magical swords for the [[Jagged Edge Knights]]. It is just as durable as any metal, with no mention of the weapon ever shattering. When these knight grabbed onto this colorless glass weapon its magic would interact with their baseline emotion which gave it color.
+The crystal known as dragonglass is an interesting material ,used to create magical swords for the [[Locations/🏰 Amethyst Peak/Characters/🛡️ The Jagged Edge Knights/📜 Lore|Jagged Edge Knights]]. It is just as durable as any metal, with no mention of the weapon ever shattering. When these knight grabbed onto this colorless glass weapon its magic would interact with their baseline emotion which gave it color.
 
 Dragonglass Swords vary in color and take on many different properties. They can be of different size and weight, length and decor. To save material, the blade’s handle, hilt and pommel are usually made of obsidian or another type of metal and not the dragonglass itself. Although some Jagged Edge Knights request for the entire weapon to be one unbroken piece of Dragonglass. The blade can be translucent with a dim, consistent glow to it. Some knights have swords that have a constant bright glow to it that can be just as bright as a lantern.
 Dragonglass also emerges from the hilt in various methods. Some blades may extend like a crystal suddenly growing, or shoot out in a beam of light.
@@ -49,7 +49,7 @@ dragonglass was always seen as just remnants of a dragon battle that ruined the 
 Then during the war, before he was king, he knew that he didn’t have the fighting skills to help win the war. But he was confident in his ability to see the best in people. So he created a team of who he personally thought would be a great aid to the fight and he equipped each of them with a unique dragon glass weapon
 
 **The Current Monarchy**
-The kingdom's current ruler is [[Teofilo Blackthorn]], known by various nicknames such as "The Bardic King" and "The Lute of Embers." However, his personal favorite is "Filo the Amereoux," bestowed upon him due to his reputation for engaging in playboy antics. His charismatic nature not only facilitated his romantic conquests, but it also played a pivotal role in rallying his army. King Filo's mastery of the rapier made him a formidable swordsman, yet his true gift lay in the art of Sword Dancing, which he used to inspire others. This exceptional talent, combined with his innate leadership abilities, led to his ascent as the king. Throughout his adventurous endeavors, he amassed a considerable number of lovers, demonstrating his broad-mindedness in his choices.
+The kingdom's current ruler is [[🎭 King Teofilo Blackthrone|Teofilo Blackthorn]], known by various nicknames such as "The Bardic King" and "The Lute of Embers." However, his personal favorite is "Filo the Amereoux," bestowed upon him due to his reputation for engaging in playboy antics. His charismatic nature not only facilitated his romantic conquests, but it also played a pivotal role in rallying his army. King Filo's mastery of the rapier made him a formidable swordsman, yet his true gift lay in the art of Sword Dancing, which he used to inspire others. This exceptional talent, combined with his innate leadership abilities, led to his ascent as the king. Throughout his adventurous endeavors, he amassed a considerable number of lovers, demonstrating his broad-mindedness in his choices.
 
 **The Firstborn: Son of the Dragon Mother.**
 The mother of his first child bore an extraordinary secret. [[Saphira Maleys]], a dragon who had been magically transformed into a human, became entwined in his life, leading to the birth of their son, [[Lance]]. Being the offspring of a unique union, Lance possessed the blood of both human and dragon, making him a formidable half-dragon. As he matured, his exceptional combat skills earned him the revered title of the Dragoon Knight of Amethyst Peak. Unbeknownst to many, Lance bore the rightful claim to the throne, yet he carried himself without airs of entitlement. Along his path as a warrior, he encountered Valka Tessarion, a skilled dragon rider, and their union gave rise to a daughter named Lancia, who would inherit the legacy of her remarkable lineage.
@@ -521,7 +521,7 @@ Whatever the King says goes.
 The dragon association is the final say in all things dragon related.
 
 
-### Relations with [[Ranlean]] and [[Aralon]]: The Alchemical Romance
+### Relations with [[🧠 The City of the Mind|Ranlean]] and [[🌿 The Garden of the Soul|Aralon]]: The Alchemical Romance
 Ranlean has been around for as long as Aralon and Amethyst Peak. With Ranlean being a leader in Magical Technology (Ranlean Tech), Amethyst usually trade with them for their innovations.
 
 

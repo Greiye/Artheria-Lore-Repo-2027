@@ -1,4 +1,4 @@
-An [[Elves|Elf]] Woman. She is the bard or spokesperson of [[The Caerne]]. She is in charge of organizing missions for the group with her noble contacts.
+An [[The Elven|Elf]] Woman. She is the bard or spokesperson of [[The Caerne]]. She is in charge of organizing missions for the group with her noble contacts.
 
 ### Appearance
 Platinum Blonde Hair. White pale skin. Waifish frame.

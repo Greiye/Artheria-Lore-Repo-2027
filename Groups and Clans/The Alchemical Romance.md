@@ -20,7 +20,7 @@ Also know as the Tria Prima. It is the triangular trade system between 3 settlem
 
 ---
 
-## 🌾 **[[Aralon]]** — _Salt (native), imports sulfur & mercury_
+## 🌾 **[[🌿 The Garden of the Soul|Aralon]]** — _Salt (native), imports sulfur & mercury_
 
 ### Native Use – **Salt**
 

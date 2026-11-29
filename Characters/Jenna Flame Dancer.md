@@ -2,7 +2,7 @@ An [[Emberkin_Lavakin]] woman who used to work as a carnival knife thrower.
 
 She says that her family came in through a portal with other Emberkin long ago. Seeing Emberkin is very rare.
 
-She has stated that her people use [[EverythingArtheria/Mikey Notes/Let-Mikey-Worry-About-That/Lore of Creatures and Systems/Pyroveil|a rare material]] to keep their hot bodies from burning everything around them.
+She has stated that her people use [[Pyroveil|a rare material]] to keep their hot bodies from burning everything around them.
 
 
 Personality
