@@ -1,3 +1,7 @@
+---
+symbol: "[[symbol-the-story-of-zerith.webp]]"
+frontispiece: "[[eylon-two-layer-village.webp]]"
+---
 # The Story of Zerith the Orphan
 
 ---
@@ -25,8 +29,6 @@ The [[Drow|Umbra]] below, silver-haired also, but ash-grey of skin and red of ey
 The pact between the two peoples is some centuries old. To the Elvari, who may live a thousand years, it is recent. A single year is a blink in time.
 
 By day, Elvari archers watch from the walls. By night, Umbral sentries rise from the cave mouths to take their place.
-
-![[eylon-two-layer-village.webp]]
 
 Elvari pilgrims used to pass through Eylon's gates. They brought trade and learning and news of the world to their sisters and brothers here: tales of human wars, of a green sickness spreading through the orc clans, of plague-beasts and dark magic loosed by careless hands. Such stories were a kind of currency among the guards at the gate.
 
