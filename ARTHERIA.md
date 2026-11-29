@@ -362,7 +362,7 @@ The adventures played out at the table, written up as journals, recaps and sessi
 Novels set in Artheria, kept as their own files:
 
 - [The Caerne's March, Act 1: The Telandor Savior](Tales%20of%20Olde%20(Past%20Sessions)/2024/The-Caernes-March-Act-1.md), a rough novelisation of the sessions
-- [Zeph Story](Tales%20of%20Olde%20(Past%20Sessions)/2018/Zeph%20Story.md) by Mikey (2018), a choose-your-path prologue: a young drow guard leaves Eylon
+- [The Story of Zeph the Orphan](The%20Story%20of%20Zeph%20the%20Orphan.md) by Mikey (2018), a choose-your-path prologue: a young drow guard leaves Eylon
 - *Variegated* by Jason Molina, with lore by Michael Go: the making of Dr. Podrigo (not in this repo)
 
 ## Bestiary and Artifacts

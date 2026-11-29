@@ -104,7 +104,7 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Mystical-Artifacts]], [[Pendragon Lineage]] | Draft |
 | [[Promise that Shattered the World]] | Stub (47 B) |
 | [[Telandor Savior]], [[The Alchemical Romance]], [[Tria-Prima]] | Stub |
-| 2018: [[Zeph Story]] | Draft |
+| 2018: [[The Story of Zeph the Orphan]] | Draft |
 | 2019: [[Ravnica Survivors]] | Developed |
 | 2021: [[St. Gabriel - Church of the First]] | Developed |
 | 2022: [[Biliran_Scorched Earth]], [[Newharf Diseased Goblins]], [[Sins_Of_The_Father]], [[Sornes Session]], [[Tale of Kazka]], [[The-Scorpion-and-the-Rancher]] | Draft / Developed |

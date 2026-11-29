@@ -25,4 +25,4 @@ Their great city, **Darkness**, draws its mana from a giant mushroom organism (s
 
 > ⚖ **Sources disagree.** The *Elven archivists* write that dark elves have poor eyesight and rely on a keen sense of touch and vibration. The same archives' subculture tables credit them with enhanced night vision and sensitivity to light. *The drow of [[Eylon]]* are prized as night guards for their eyes: "The only good thing about you is your eyes."
 
-See also: [[The Elven]], [[Eylon]], [[Zeph Story]].
+See also: [[The Elven]], [[Eylon]], [[The Story of Zeph the Orphan]].

@@ -25,6 +25,6 @@ Most of Artheria believes the drow were wiped out long ago. Eylon is part of why
 
 ## Appears in
 
-- [[Zeph Story]] (2018)
+- [[The Story of Zeph the Orphan]] (2018)
 
 See also: [[Drow]], [[The Elven]].

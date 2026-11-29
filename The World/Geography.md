@@ -1,8 +1,8 @@
 Each of the 7 Continents has a self contained ecosystem
 
 
-Silverpeak
-Hymlie Principality
+[[Silverpeak]]
+[[Hymlie Principality]]
 Starhaven
 Sylvena
 Northern, Central, and Southern Emeris
