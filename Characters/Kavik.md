@@ -1,3 +1,5 @@
+![[kavik.webp]]
+
 
 
 Kavik is a former adventurer who was the first warlock of [[The Patron]].

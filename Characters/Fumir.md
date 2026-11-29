@@ -1,3 +1,5 @@
+![[fumir.webp]]
+
 A lovely tiefling spellcaster who fell in love with [[Kazka]].
 
 Due to the unknown status of [[The Patron]], Fumir is not a warlock. At the moment, Warlocks are rare.

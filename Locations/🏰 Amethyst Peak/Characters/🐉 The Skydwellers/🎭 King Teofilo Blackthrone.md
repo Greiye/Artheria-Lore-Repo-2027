@@ -1,3 +1,5 @@
+![[teofilo-blackthrone.webp]]
+
 _“The kingdom didn’t need another sword. It needed a reason to wield one.”_
 
 ---

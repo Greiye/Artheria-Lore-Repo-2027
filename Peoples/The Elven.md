@@ -1,3 +1,5 @@
+![[elves.webp]]
+
 ### The Elven
 
 The elves originate from a primitive homeworld, where their long lives, spanning over a thousand years, have given them the privilege of witnessing countless events that shaped their history and culture. Among these pivotal moments is the creation of humans, a race whose uncanny resemblance to elves—aside from their ears and height—has left the elves both intrigued and unsettled.
