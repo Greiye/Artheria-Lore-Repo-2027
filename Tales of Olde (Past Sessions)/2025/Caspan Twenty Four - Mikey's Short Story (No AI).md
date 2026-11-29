@@ -1,7 +1,3 @@
-Not a single thing here is AI. I was tempted, but I want to have a chance CRIT awards 
-
-- It's just 24 hours from the eyes of Sol Darak
-
 ## Morning
 Darak Residence
 As the sun starts to set, a young Owlin boy in his 14th spring rises up from his bed. His blanket has fallen of the side of his nest bed down the 15 foot drop. *Another early day*.
@@ -955,3 +951,4 @@ Mr. Arthers - Elven professor who has watched over the Darak Family in all his c
 Aruma - Night in the Aymara Language
 Chamber of Darak - used the phrase for 'Echo Chamber'
 Blue Jhay - Jason Molina
+

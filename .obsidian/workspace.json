@@ -11,10 +11,14 @@
             "id": "b02e91e6b88ba202",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Tales of Olde (Past Sessions)/2018/Zeph Story.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Zeph Story"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Tales of Olde (Past Sessions)/2018/Zeph Story.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,6 +189,10 @@
   },
   "active": "b02e91e6b88ba202",
   "lastOpenFiles": [
+    "Tales of Olde (Past Sessions)/2025/Caspan Twenty Four - Mikey's Short Story (No AI).md",
+    "Tales of Olde (Past Sessions)/2019/Ravnica Survivors.md",
+    "Tales of Olde (Past Sessions)/2025/That RNG Session.md",
+    "Tales of Olde (Past Sessions)/2018/Zeph Story.md",
     "Story-Magicians-Tomes-DM/Dungeon Master Concepts/Soft System - Harry Potter.md",
     "Story-Magicians-Tomes-DM/Dungeon Master Concepts",
     "Story-Magicians-Tomes-DM",
@@ -212,11 +221,7 @@
     "Dungeon Master Tomes-DM/Dungeon Master Concepts/Hard System- 100 PT. Aether-System of Balance.md",
     "Dungeon Master Tomes-DM/Dungeon Master Concepts/Hard System - Geography and Resources.md",
     "Dungeon Master Tomes-DM/Dungeon Master Concepts/Dungeon Master - AI LLM Usage.md",
-    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Character Development Questions.md",
-    "Dungeon Master Tomes-DM/Drafts/Timeline.md",
     "Dungeon Master Tomes-DM/Drafts/Jason Notes",
-    "Dungeon Master Tomes-DM/Drafts/Canon Index.md",
-    "Dungeon Master Tomes-DM/Mikey - Convoluted Lore.md",
     "Dungeon Master Tomes-DM/Dungeon Master Ideas-Inspirations",
     "Dungeon Master Tomes-DM/Dungeon Master Concepts",
     "Dungeon Master Tomes-DM/Drafts",
