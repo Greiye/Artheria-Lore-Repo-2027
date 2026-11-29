@@ -1,3 +1,5 @@
+![[jenna-flame-dancer.webp]]
+
 An [[Emberkin_Lavakin]] woman who used to work as a carnival knife thrower.
 
 She says that her family came in through a portal with other Emberkin long ago. Seeing Emberkin is very rare.

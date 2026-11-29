@@ -1,3 +1,5 @@
+![[aralon.webp]]
+
 ### 🌀 Overview
 
 Aralon is the heart of **Soul** in Artheria’s mind/body/soul triad. Known for its harmony with nature and deep artistic roots, Aralon thrives on emotional truth, tradition, and expression. Where Ranlean seeks progress and Amethyst Peak pursues strength, Aralon reminds the world of peace, presence, and purpose.

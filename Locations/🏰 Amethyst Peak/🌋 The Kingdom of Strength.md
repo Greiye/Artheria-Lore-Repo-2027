@@ -1,3 +1,5 @@
+![[amethyst-peak.webp]]
+
 ### 🛡️ Overview
 
 Amethyst Peak represents the **Body** in the triad of Artheria. It is a proud, powerful military kingdom built atop the world’s tallest volcano. The region is steeped in ancient bloodlines, brutal trials, and divine combat. Every stone whispers the names of warriors past, and the skies burn with dragonfire.

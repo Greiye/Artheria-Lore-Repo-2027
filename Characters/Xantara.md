@@ -1,3 +1,5 @@
+![[xantara.webp]]
+
 Questions
 
 A couple are running through the woods, chased by something. It could be a village, it could be some sort of evil, a hungry beast. In the father’s arms, a bundle. He gets wounded, dropping it. In the bundle, a baby girl, with long, thick purple locks and pointy ears.
