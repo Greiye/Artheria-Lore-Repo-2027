@@ -10,12 +10,12 @@ Kori is a young rebellious student to Ranlean. Her parents are Magehands who wor
 
 
 # The Ranlean Research Facility
-During a field trip, [[Test/Characters and Groups/Kori of Ranlean|Kori]] joins her good friend [[Test/Characters and Groups/Rackyoshiet 'Raq'|Raq]] (Rackyoshiet) are witness to a contagion. Kori’s brother Konner is turned into a monster, and Kori is infected.
+During a field trip, [[Kori of Ranlean|Kori]] joins her good friend [[Rackyoshiet 'Raq'|Raq]] (Rackyoshiet) are witness to a contagion. Kori’s brother Konner is turned into a monster, and Kori is infected.
 
 ## Parasite
 Something latches on to Kori's back.
 
-Conner storms out. Kori’s mother says to follow him, as he’s most likely headed to [[Test/Characters and Groups/The Rot Wizard|Dr. Prodrigo]]’s house.
+Conner storms out. Kori’s mother says to follow him, as he’s most likely headed to [[The Rot Wizard|Dr. Prodrigo]]’s house.
 
 They are stopped by Ranlean officers. Konner has wrecked havoc in the Ranlean Streets. Kori uses her mock magic wand to put them to sleep.
 
@@ -34,7 +34,7 @@ Jason's 1st Campaign
 The two break out. They watch Conner take another life, the life of Saint Michael. He is decapitated, and Conner storms out, with miasma bleeding from his cut torso. Raq gains the object Project Raine (Rage Assisted Impact Nature  Engine)
 
 Kori takes St Michael’s Necklace, the sign of the Church of the First. They follow Connor to Aralon. A Salt Flats town.
-They grab food at the [[Test/Settlements and Locations/Ranlean#Nackle|(NaCl)]] Known for its deserts (Amethyst Peak Lava cake, Ranlean Rhambutan).
+They grab food at the [[🧠 The City of the Mind#Nackle|(NaCl)]] Known for its deserts (Amethyst Peak Lava cake, Ranlean Rhambutan).
 
 They stop a group, members of the church of the first. They accuse the two of killing St. Rafael. Kori charms the man, known to be [[St. Rafael]].
 
@@ -86,7 +86,7 @@ Law Court
 Court case of The People of Ranlean vs. Dr. Podrigo. In the case they examine the death of Konnor, a religious member of the First Faith known as St. Michael, and the events that have transpired as of late.
 
 Kori and Raq are invited to the court case with representation.
-They failed to see that the Jury that was present was actually [[Test/Characters and Groups/The Jury]]. 
+They failed to see that the Jury that was present was actually [[The Jury]]. 
 
 
 With the help of Ripley Darkwater, Podrigo wins the case.
@@ -225,7 +225,7 @@ Court case of The People of Ranlean vs. Dr. Podrigo. In the case they examine th
 
 Kori and Raq are invited to the court case with representation. 
 Ivan Darkwater
-They failed to see that the Jury that was present was actually ‘The Jury’. The Mafia of Ranlean. The case was rigged. Kori and Raq lose the case. With the help of Ripley [[Darkwater Family|Darkwater]], Podrigo wins the case.
+They failed to see that the Jury that was present was actually ‘The Jury’. The Mafia of Ranlean. The case was rigged. Kori and Raq lose the case. With the help of Ripley [[📜 Darkwater Family|Darkwater]], Podrigo wins the case.
 Podrigo is free to continue his research.
 Podrigo: "I'm gonna form a scholarship at the Ranlean Academy. The Konner Grant."
 

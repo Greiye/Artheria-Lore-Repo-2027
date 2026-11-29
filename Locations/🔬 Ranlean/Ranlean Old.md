@@ -3,11 +3,11 @@
 Ranlean is known in the Western Caerne as the progressive technological marvel of Artheria. It boasts to be the cutting edge of the world’s technology. The first settlement to have an official social-republic government.
 
 Citizens have access to the **Largest Library** in all of the Caerne continent. In the center of the library, there is a *Planetarium*. Protected by Ranlean’s Police Department (RPD). Has a hospital, and banking system. The streets are kept lit with lightbulbs, thanks to the mercury stores. They chiefly export technology and innovative products.
-Has a lot of Strixhaven Graduates. Has some corruption with the [[Darkwaters]].
+Has a lot of Strixhaven Graduates. Has some corruption with the [[📜 Darkwater Family|Darkwaters]].
 
 One of their rarer fruits that grow only in Ranlean is [[*Ranlean Rhambutan*]], a blue fruit with long hairlike growth. 
 
-They pay homage to [[**Vellichor**]], known by some as the great sage. 
+They pay homage to [[Vellichor]], known by some as the great sage. 
 The Town prizes education above all else.
 
 ## Ranlean’s Goal
@@ -44,4 +44,4 @@ Mercury used to make Lamps, Medical Supplies, Dental Supplies, Telescopes, Explo
 A nice restaurant. It served Ranlean Rhambutan.
 
 
-[[Test/Settlements and Locations/Cities-and-Towns]]
+[[ARTHERIA#Cities and Towns|Cities-and-Towns]]

@@ -1,4 +1,4 @@
-**Founders of “[[EverythingArtheria.v2/Artheria.v2 Final Material/Groups and Clans/⚖️ The Darkwaters/Characters/The Jury|The Jury]]” mafia syndicate.**  
+**Founders of “[[The Jury|The Jury]]” mafia syndicate.**  
 Born seconds apart but opposites in every way.
 
 - **Evie Darkwater** – The _cold strategist_.  

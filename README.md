@@ -1,9 +1,8 @@
 # Artheria Lore Repo
 
-This is the canon repo of **Artheria**, the world me and my friends created over years of tabletop play
- 
-Games and other spin-offs (the text game, the 3D game and anything after) are separate projects that draw from it.
+**Version 2** · 2026-11-28 (lore migrated from the previous iteration)
 
+The shared lore of **Artheria**—the text, images, and videos that tie together the worlds my friends and I have made over years of tabletop play. This repo is the canon. Games and other spin-offs (the text game, the 3D game, and anything after) are separate projects that draw from it.
 
 > **Repository purpose:** This is a lore-only repository. Do not convert it into an application, website, wiki implementation, or game project. Keep additions as Markdown lore or supporting place and scene art.
 >

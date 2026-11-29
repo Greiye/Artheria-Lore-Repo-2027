@@ -68,7 +68,7 @@ Artheria is a planet about the size of two Earths, split into **seven continents
 
 There are no "classes" in Artheria, only skills. Fighters are Soldiers or Savages; ranged fighters are Archers or **Crossbolters**. Paladins are "Soldiers of Faith"; clerics are "Divinists". **Tinkerwrights** work a thread of mana into ordinary objects.
 
-See also: [Places](#places), [History](#history).
+See also: [Places](#places), [History](#history), [Geography](#geography), [Regions](#regions), [The World, Expanded](#the-world-expanded), [Professions](#professions).
 
 ## Places
 
@@ -89,6 +89,8 @@ The town of arcanic development: electric streetlights, trolleys, a hospital, a 
 **Aralon**
 A rainy farming town and haven for artists, with the Hanging Gardens and nearby salt flats. Honours **Petrichor**, god of agriculture. Its market has Granny Smith, Magister Greer's magical wares, and Father Padre's Chapel of the First. Motto: *A peaceful life is its own reward.*
 
+See also: [Amethyst Peak](#amethyst-peak), [The Scale of Amethyst Peak](#the-scale-of-amethyst-peak), [Ranlean](#ranlean), [The Meridian Institute](#the-meridian-institute), [Aralon](#aralon), [Notes about Settlements](#notes-about-settlements).
+
 ### Elsewhere
 
 - **The Ruined Library.** Once the **Library of the Wise**, founded by humans and halflings after they discovered electricity. Orcs burned it in the Human–Orc War. An artifact from the Noctavel Portal is said to remain inside.
@@ -103,6 +105,8 @@ A rainy farming town and haven for artists, with the Hanging Gardens and nearby 
 - **Aevelon.** Where the Chalice that ended the Era of Ice is said to rest. Nobody has found it.
 
 Most races also keep their own monocultural cities: a City of Elves, of Humans, of Orcs, of Infernlings, and beastmen villages.
+
+See also: [Black Bay](#black-bay), [Caspa](#caspa), [Virasana](#virasana), [Sornes](#sornes), [Liv’s Town](#livs-town), [Other nondescript towns](#other-nondescript-towns), [The Ephemerals of Nepenthe](#the-ephemerals-of-nepenthe), [The Capital and its Secrets](#the-capital-and-its-secrets).
 
 ## Peoples
 
@@ -141,8 +145,12 @@ Most are feral, but a noble bloodline keeps its intellect and leads. Known clans
 **Infernlings**
 Horned, tailed, red-to-purple skin, highly resistant to fire. Every one descends from the **First Warlock**. Gifted casters; shunned by humans, attacked by orcs. *Leften* Infernlings embrace a pantheon and outsiders; *Denrite* Infernlings keep to one god and themselves.
 
+See also: [Races](#races), [Elves](#elves), [The Elves, Expanded](#the-elves-expanded), [Beastmen](#beastmen), [Halflings](#halflings), [Humans](#humans), [Orcs](#orcs), [Infernlings](#infernlings), [Infernlings, Expanded](#infernlings-expanded).
+
 ### Portalites
 Peoples who came through the portals opened by the Promise that Shattered the World. **Emberkin** are fire folk with orange hair and ashen skin who wear **Pyroveil** to contain their heat.
+
+See also: [Emberkin](#emberkin), [Other Races](#other-races).
 
 ### Lost races
 - **Giants.** Six-fingered, bark-skinned, warlike. Wiped out in the Frozen Struggle.
@@ -151,6 +159,8 @@ Peoples who came through the portals opened by the Promise that Shattered the Wo
 - **Spirits.** Beings of pure mana; ancestors of every race.
 
 > ⚖ **Sources disagree.** The elves declared giants extinct to mark their victory. King Breitling, Titankin, and a Frost Giant guarding a vault argue otherwise. Pallasite reports count ~50 changelings alive.
+
+See also: [Other Races](#other-races).
 
 ## History
 
@@ -164,6 +174,8 @@ Peoples who came through the portals opened by the Promise that Shattered the Wo
 7. **Pendragon.** An elf named Pendragon freed his people and became the first king. The **Elven-Fairy Collective** fought the **Beastman-Giant Aggregate** for ~800 years while pollution raised corrupted spirits.
 8. **Home Among the Stars.** The Collective fled the dying world by starship. The Aggregate followed, until only one ship was left: **the Ark**. The last pure spirits, the **Fey**, stowed away.
 
+See also: [1. The First World](#1-the-first-world-undated-pre-migration).
+
 ### Artheria
 9. **Landing.** The Collective named the new world **Artheria** and met the **Halflings**. Decades later the giants and beastmen landed, and the Great War resumed.
 10. **Era of Ice** (Y −2000 to ~2000). Four thousand years of cold.
@@ -175,6 +187,8 @@ Peoples who came through the portals opened by the Promise that Shattered the Wo
 16. **The Ephemerals.** On Nepenthe, three Lumari slaves, **Anarch**, **Vellichor** and **Petrichor**, drank immortal sap and leapt from a cliff, reborn as immortals. Anarch later founded **Amethyst Peak** and tamed dragons there.
 
 > ⚖ **Sources disagree.** Talar the Human rounds the Ice to −2000…2000. Halfling grandmothers say the thaw came in **1980**.
+
+See also: [The Promise that Shattered the World](#the-promise-that-shattered-the-world), [The First Pact](#the-first-pact), [The Ephemerals of Nepenthe](#the-ephemerals-of-nepenthe), [The Church of the First](#the-church-of-the-first), [2. Artheria](#2-artheria-caerne-continent).
 
 ### The Iceless Frontier (~Y1980 →)
 17. Someone reportedly found the Chalice; the Ice ended. The races traded across Caerne. The **Tria Prima** formed and the medieval age began.
@@ -191,6 +205,8 @@ Peoples who came through the portals opened by the Promise that Shattered the Wo
 - **Kazka and Raq.** A 38-year-old Kazka guards the young boxer Raq.
 
 > ⚖ **Sources disagree.** Natalie dates Kazka to **Y2000**. Gwanda and Pallasite records put him alive at 38 in the present, alongside the Y3020 events.
+
+See also: [Kazka Zamir: The Infernling Hero](#kazka-zamir-the-infernling-hero), [Biliran: Scorched Earth](#biliran-scorched-earth), [Follower of the First](#follower-of-the-first), [Kori: Vampiric Parasite](#kori-vampiric-parasite), [Kazka and Raq: The Tale of the Hero](#kazka-and-raq-the-tale-of-the-hero).
 
 ### Today
 The House of Basalt is dissolved. St. Gabriel purified Ein and became a Cardinal. Malachi retired, and his daughter Natalie began writing *Tales of Artheria*. The Possessor Demon is back, and wolves multiply. Senland is razed. The Infernling–Orc War displaces both peoples.
@@ -225,12 +241,18 @@ Some gods are willed into existence. Each rules a creature type.
 
 > ⚖ **Sources disagree.** Friar Birel's western sect calls Ein a demigod with a **blue** soul-flame. The mainstream Church says god, and **gold**.
 
+See also: [The Powerful Gods](#the-powerful-gods), [The Church of the First](#the-church-of-the-first), [The Ephemerals of Nepenthe](#the-ephemerals-of-nepenthe).
+
 ### The Patron
 A shapeshifting spirit from a realm of agony, summoned by **the Scholar** to save humanity in the Human–Orc War. The pact cursed the Scholar's bloodline, released a swarm of demons, and left two portals open. What became of the Patron is unknown. Its warlocks include the Scholar, **Kavik Zamir**, and later **Kazka**.
+
+See also: [The First Pact](#the-first-pact), [The Promise that Shattered the World](#the-promise-that-shattered-the-world).
 
 ## Magic
 
 Magic is in all things and still poorly understood. About **one in ten** can cast: elves most, then Infernlings, other races, humans, halflings, orcs. Overuse causes **mana burn**.
+
+See also: [Magic, Expanded](#magic-expanded), [Odd, Unusual Forms and Systems of Magic](#odd-unusual-forms-and-systems-of-magic).
 
 ### Where it comes from
 | Source | In short |
@@ -243,6 +265,8 @@ Magic is in all things and still poorly understood. About **one in ten** can cas
 | Magic-sensitive | Cantrip-level at most. |
 | Non-magical | Scrolls and enchanted items only. |
 
+See also: [Where Magic Comes From](#where-magic-comes-from).
+
 ### What it looks like
 | Kind | Colour | An elf's description |
 |---|---|---|
@@ -254,14 +278,20 @@ Magic is in all things and still poorly understood. About **one in ten** can cas
 
 Appearance also depends on the caster's **mentor** and **environment**. Elves can taste magic.
 
+See also: [What Magic Looks Like](#what-magic-looks-like).
+
 ### How strong
 Prestidigitation → Cantrip → I (mage armour) → II (invisibility) → III (call lightning) → IV (banishment) → V (scrying) → VI (walls of ice) → VII (teleport, resurrection) → VIII (earthquakes) → IX (meteors, stopped time) → **X (Wish)**.
 
 **Schools:** Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Transmutation, **Biomancy** (life), **Necromancy** (forbidden).
 **Components:** Somatic, Verbal, Material, Thought, Runes.
 
+See also: [How Much a Spell Matters](#how-much-a-spell-matters), [Fragments of Magic (Hard System)](#fragments-of-magic-hard-system).
+
 ### The Aether
 Artheria is a closed mana system: 100 points of aether circulate, never gained or lost. Entities rank from demi-god (1) to god (5). **Portals** are gateways made by entities who want their own dimension; they are temporary.
+
+See also: [The Aether System](#the-aether-system), [The World’s Resources](#the-worlds-resources).
 
 ### True Names
 Speaking a demon's true name counters its spells. A pact can bind the demon as much as the warlock.
@@ -276,9 +306,13 @@ Speaking a demon's true name counters its spells. A pact can bind the demon as m
 - **Belial the Hellflame.** Emberkin son of Filo; holds a weapon that can take a town alone.
 - **Biliran the Scorched Earth Soldier.** Belial's Cinderkin son; vanished through the Noctavel portal.
 
+See also: [Biliran: Scorched Earth](#biliran-scorched-earth), [Heroes and Villains Roster](#heroes-and-villains-roster).
+
 ### The Zamirs
 - **Kavik Zamir.** Infernling warlock of the Patron. His band: Hans "Hands", Blue, Bones. Passed his pact to his son.
 - **Kazka Zamir.** Infernling paladin of Petrichor. Former band: Gruum, Jerry, Fumir. Slew the Sea Serpent.
+
+See also: [Kazka Zamir: The Infernling Hero](#kazka-zamir-the-infernling-hero), [Kazka: The Tusks of the Einkhala](#kazka-the-tusks-of-the-einkhala), [Kazka and Raq: The Tale of the Hero](#kazka-and-raq-the-tale-of-the-hero), [Kavik's Band](#kaviks-band).
 
 ### The Band of the First Follower
 - **Elikaen (Eli).** Half-elf warlock of the fey **Bina**.
@@ -287,14 +321,20 @@ Speaking a demon's true name counters its spells. A pact can bind the demon as m
 - **St. Gabriel.** Human life cleric of the Church of the First.
 - **Malachi.** Ruin-seeker and artifact trader; **Natalie Bourbon's** father.
 
+See also: [Follower of the First](#follower-of-the-first).
+
 **Ranlean**
 - **Kori.** A girl who cannot use magic, infected by a parasite.
 - **Raq.** Half-orc boxer and Kori's closest friend.
 - **Dr. Podrigo, the Rot Wizard.** Lives in a mushroom garden near Ranlean in a leather plague suit.
 - **The Darkwaters.** Wealthy Infernling heirs of the Legislator; keepers of the **Legislator's Gavel**.
 
+See also: [Kori: Vampiric Parasite](#kori-vampiric-parasite), [Ranlean](#ranlean).
+
 ### The Caerne
 A medieval mercenary band, told by its own members: **Yarl** (captain), **Herald Anna**, **Kaelrith**, **Hawk**, **Onager**, **Iron-Tail**, **Dr. Derby**, **Jenna Flame Dancer**, **Gilda**. They found the **Telandor Savior** and disbanded.
+
+See also: [The Caerne's March](#the-caernes-march), [The Band](#the-band), [Former Members](#former-members), [The 'Disbanding'](#the-disbanding).
 
 ### Others
 - **Natalie Bourbon.** Explorer-cartographer, compiler of *Tales of Artheria*.
@@ -308,14 +348,16 @@ A medieval mercenary band, told by its own members: **Yarl** (captain), **Herald
 ### Groups
 **Adventurer's Guild**, **Pallasite** (formerly the Azure Concord), **Jagged Edge Knights**, **Paladin-Barbarians**, **the Arresters**, **the Azul Empire** and **the Red Kingdoms**.
 
+See also: [Kingdom Lore: The Red Kingdoms and the Azul Empire](#kingdom-lore-the-red-kingdoms-and-the-azul-empire).
+
 ## Tales and Campaigns
 
 The adventures played out at the table, written up as journals, recaps and session logs. Each is told by the people who were there, so expect gaps, grudges and tall tales.
 
 Novels set in Artheria, kept as their own files:
 
-- [The Caerne's March, Act 1: The Telandor Savior](The-Caernes-March-Act-1.md), a rough novelisation of the sessions
-- [Variegated](stories/Variegated.md) by Jason Molina, with lore by Michael Go: the making of Dr. Podrigo
+- [The Caerne's March, Act 1: The Telandor Savior](Tales%20of%20Olde%20(Past%20Sessions)/2024/The-Caernes-March-Act-1.md), a rough novelisation of the sessions
+- *Variegated* by Jason Molina, with lore by Michael Go: the making of Dr. Podrigo (not in this repo)
 
 ## Bestiary and Artifacts
 
@@ -334,6 +376,8 @@ Novels set in Artheria, kept as their own files:
 
 > ⚖ **Sources disagree.** Goblins: failed orc births (human folk), cast-out runts (Quimzy the Orc), the Biomancer of Nier's soldiers (*Farm Beasts*), or a Mad Tinkerwright's work (Derby's teachers).
 
+See also: [Monsters and Creatures](#monsters-and-creatures), [Unique Creatures](#unique-creatures), [Goblins, as Derby Knows Them](#goblins-as-derby-knows-them).
+
 ### Artifacts
 - **Dragonglass.** A colourless crystal that takes colour in the wielder's hand. Worked only with dragon scale or bone; a blade takes a week, two dragons, and a secret family method. Arms the Jagged Edge Knights.
 - **The Chalice of the Gods.** Holds godblood; said to have ended the Era of Ice. Lost in **Aevelon**.
@@ -345,6 +389,8 @@ Novels set in Artheria, kept as their own files:
 - **The Sacred Flame.** An unending fire of the Church of the First.
 - **Pyroveil.** Emberkin cloth that reflects body heat.
 - **Orcish Sword** (vibrates near elves) and **Elven Ring** (wakes the soul of an object), found in a dryad's ruin.
+
+See also: [Mystical Artifacts](#mystical-artifacts), [The Telandor Savior](#the-telandor-savior).
 
 ## Sources
 
@@ -5253,7 +5299,7 @@ Races are born from entities and inherit their traits. **Structures** built by r
 
 ### The Caerne's March
 
-*A medieval fantasy mecha adventure, told by the band's own members.* Act 1 is told in full in [The Caerne’s March, Act 1: The Telandor Savior](The-Caernes-March-Act-1.md).
+*A medieval fantasy mecha adventure, told by the band's own members.* Act 1 is told in full in [The Caerne’s March, Act 1: The Telandor Savior](Tales%20of%20Olde%20(Past%20Sessions)/2024/The-Caernes-March-Act-1.md).
 
 **The Caerne** is a mercenary band headed by **Yarl**. It is very old: Herald Anna says it existed long before Yarl led it, and some people have heard of the band, or of Yarl. The band votes on every initiate. Under Yarl it takes odd work: vanguard jobs for scholars over better-paying contracts, solo day jobs for coppers, ten hours a day of digging up old junk for "braniacs" at 30 gold when 200 was on offer. That made enemies inside the band.
 

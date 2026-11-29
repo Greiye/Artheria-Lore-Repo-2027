@@ -5,7 +5,7 @@ _A myth of youth, rebellion, and the eternal price of immortality._
 
 ### **Chapter 1: The Island of Nepenthe**
 
-There was once an island cloaked in wonder, a hidden haven called **Nepenthe**. It thrived in isolation — a place where life sparkled with vitality. Its people lived long, joyful lives, nourished by lush gardens and radiant fruit, seemingly untouched by the ravages of time. That was, until the **[[Arrestors]]** arrived.
+There was once an island cloaked in wonder, a hidden haven called **Nepenthe**. It thrived in isolation — a place where life sparkled with vitality. Its people lived long, joyful lives, nourished by lush gardens and radiant fruit, seemingly untouched by the ravages of time. That was, until the **[[The Arrestors|Arrestors]]** arrived.
 
 Driven by ambition, the Arrestors were conquistadors, merciless and hungry for power. They invaded the island, enslaving its native people in pursuit of an ancient legend: the **Seed of Tithonus** — a mythical relic believed to grant eternal youth.
 
@@ -23,11 +23,11 @@ The Arrestors believed that with the seed, they could achieve immortality and bu
 
 Amidst the chaos, three young Aasimars rose from among the enslaved:
 
-- **[[🔥 Anarch]]**, defiant and impulsive, who rejected the life forced upon him.
+- **[[Anarch|🔥 Anarch]]**, defiant and impulsive, who rejected the life forced upon him.
     
-- **[[EverythingArtheria.v2/Artheria.v2 Final Material/Gods and Legends/🌱 The Ephemerals of Nepenthe/Characters/Vellichor]]**, his quiet, logical companion and voice of reason.
+- **[[Vellichor]]**, his quiet, logical companion and voice of reason.
     
-- And **[[EverythingArtheria.v2/Artheria.v2 Final Material/Gods and Legends/🌱 The Ephemerals of Nepenthe/Characters/Petrichor]]**, Anarch’s sister, a radiant spirit full of compassion and wonder.
+- And **[[Petrichor]]**, Anarch’s sister, a radiant spirit full of compassion and wonder.
     
 
 They refused to accept a future written by the Arrestors. Inspired by the legend of the seed and a dream Petrichor held dear — of a glowing, immortal tree — the trio set out to find it, not for power, but for freedom.
@@ -113,5 +113,5 @@ Across time, a belief has grown in secret circles and fearful prayers: that one 
 ------------------
 Current Page Mikey wants Jason to see:
 [[EverythingArtheria/History Events and Recordings/CurrentEra|CurrentEra]]
-[[EverythingArtheria/Settlements and Locations/Amethyst Peak|Amethyst Peak]]
+[[🌋 The Kingdom of Strength|Amethyst Peak]]
 

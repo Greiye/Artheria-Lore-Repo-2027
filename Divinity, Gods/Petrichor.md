@@ -12,4 +12,4 @@ Open question: the "Pollution of Petrichor" hook in [[Artheria World Ideas]] des
 
 A gentle woman.
 
-Founded [[Aralon]], a calm peaceful settlement.
+Founded [[🌿 The Garden of the Soul|Aralon]], a calm peaceful settlement.

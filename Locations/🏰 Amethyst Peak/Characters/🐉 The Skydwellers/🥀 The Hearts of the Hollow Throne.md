@@ -15,7 +15,7 @@ They are known not merely as kings, but as echoes in the stone.
 
 ### 🖤 **The First Heart – The King Who Cared for No One**
 
-The first to wear the Sky Crown, [[EverythingArtheria.v2/Jason Notes/The Ephemerals of Nepenthe/Characters/Anarch|Anarch]] was no mere king—he was divine. Born of starlight and storm, he descended the volcano not to shepherd the people, but to **conquer the dragons**. He believed emotion was weakness, that empathy dulled the blade of rule.
+The first to wear the Sky Crown, [[Anarch|Anarch]] was no mere king—he was divine. Born of starlight and storm, he descended the volcano not to shepherd the people, but to **conquer the dragons**. He believed emotion was weakness, that empathy dulled the blade of rule.
 
 Anarch forged a kingdom in his image: **strong, cold, and beautiful**—like obsidian. He tamed wildfires and caged magic, but **never offered warmth** to the people beneath him.  
 He ruled with fire and **felt no flame**.
@@ -26,7 +26,7 @@ When Anarch vanished into the veil, he left behind a throne untouched by love—
 
 ### 💀 **The Second Heart – The King Who Cared Too Little** 
 
-Where Anarch ruled by distance, [[King Malrec Lazay]] ruled by disdain. He **inherited fire** and twisted it into shadow. He wore his crown like armor, his people like pawns. His heart was not cold, but **empty**, a vessel filled only by hunger for control.
+Where Anarch ruled by distance, [[💀 King Malrec Lazay|King Malrec Lazay]] ruled by disdain. He **inherited fire** and twisted it into shadow. He wore his crown like armor, his people like pawns. His heart was not cold, but **empty**, a vessel filled only by hunger for control.
 
 He became known as **"The Hand That Feeds"**, for he doled out just enough to keep the kingdom dependent, starved of affection yet addicted to order. But even a starving people know the taste of poison.
 
@@ -40,7 +40,7 @@ And in time, even fear abandoned him. The crown slid from his brow as easily as 
 
 ### 💔 **The Third Heart – The King Who Cared Too Much** 
 
-[[King Tristen Victorie]] rose in rebellion, sword in hand, grief in his eyes. He defeated Lazay in the **Battle for the Horizon**, and for the first time in generations, **Amethyst Peak had a king who loved his people** more than his legacy.
+[[⚔️ King Tristen Victorie|King Tristen Victorie]] rose in rebellion, sword in hand, grief in his eyes. He defeated Lazay in the **Battle for the Horizon**, and for the first time in generations, **Amethyst Peak had a king who loved his people** more than his legacy.
 
 He walked among soldiers, ate among commoners, and held his family close. Too close.
 

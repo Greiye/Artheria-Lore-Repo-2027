@@ -50,7 +50,7 @@ He seems to wear a leather suit that protects him from infectious diseases at al
 No one knows who this person really is. Just that they keep a fair distance from everyone in his mushroom garden. Nice enough, this wizard. He (Or she?) waves at passersby and gives directions towards Ranlean.
 
 ## Legislator’s Gavel
-The [[Legislator]]'s gavel. So the legislators gavel is an artifact currently in the possession of the Darkwaters. It belonged to their ancient ancestor, “The Legislator.”
+The [[The Legislator|Legislator]]'s gavel. So the legislators gavel is an artifact currently in the possession of the Darkwaters. It belonged to their ancient ancestor, “The Legislator.”
 
 ## Religions of Artheria
 The Religions of Artheria
