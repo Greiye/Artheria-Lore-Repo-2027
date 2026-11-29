@@ -176,6 +176,10 @@ Once the dominant line during the ancient purges, wood elves are adept at detect
 
 Living in the depths of caves, dark elves have developed a keen sense of touch and vibration, compensating for their poor eyesight. Their magic is exploratory, using magical tendrils to feel out their surroundings. They are expert spelunkers and hunters of cave-dwelling insects, surviving in a harsh and unforgiving environment.
 
+Dark elves are also called **drow**. Most of the world believes they were eradicated; see [[Drow]].
+
+> ⚖ **Sources disagree.** The *Elven archivists* record poor eyesight above, yet their own subculture table credits dark elves with enhanced night vision. *The drow of [[Eylon]]* are prized as night guards for their eyes.
+
 #### **City/Capital Elves**
 
 Capital Elves
