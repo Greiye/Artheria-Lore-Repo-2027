@@ -1,3 +1,7 @@
+---
+aliases:
+  - The Chalice of the Gods
+---
 # The Chalice of Godblood
 
 *Also: the Chalice of the Gods, the Godden Chalice.*

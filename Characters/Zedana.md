@@ -1,5 +1,7 @@
 # Zedana
 
+![[zedana.webp]]
+
 An [[The Elven|Elvari]] (high elf) orphan of [[Eylon]], [[Zerith]]'s closest friend from the orphanage, and apprentice to Ithriel Saelwyn in the apothecary. She is a healer, about Zerith's age.
 
 ## In Eylon

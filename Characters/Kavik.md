@@ -1,3 +1,5 @@
+![[kavik.webp]]
+
 **Kavik Zamir** is remembered as the first warlock of [[The Patron]].
 
 > ⚖ **Sources disagree.** *Kavik's admirers* call him the Patron's first warlock. The *Scroll of Infernling Origin* gives that title to the Scholar Pendragon, ages earlier. The admirers mean the first of this age, or never read the Scroll.

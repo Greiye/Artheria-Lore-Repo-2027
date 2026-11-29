@@ -1,3 +1,5 @@
+![[ranlean.webp]]
+
 ### 🏙️ Overview
 
 Ranlean is the most progressive and intellectually advanced region in Artheria. It represents the **Mind** in the triad of Mind, Body, and Soul. The city is known for its devotion to knowledge, innovation, and structured societal systems—but beneath its brilliance lies deep social inequality and subtle corruption.

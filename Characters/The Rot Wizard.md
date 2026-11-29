@@ -1,3 +1,7 @@
+---
+aliases:
+  - Dr. Podrigo, the Rot Wizard
+---
 Aka Dr. Podrigo
 
 Main villain in Kori's storyline

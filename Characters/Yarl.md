@@ -1,3 +1,5 @@
+![[yarl.webp]]
+
 Here's a character concept for Yarl, a Warcaster-type mercenary leader with Paladin-like qualities but without the traditional paladin theme:
 
 
