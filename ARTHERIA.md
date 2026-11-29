@@ -39,6 +39,7 @@ Artheria’s history is told by many voices, and they don’t agree. Where they 
 | *Travellers’ journals* | Argo, Eli, Yoshua, St. Gabriel, Veilo, Kori, Raq | First-hand, but drunk, hurt, or biased. |
 | *Variegated* | Jason Molina’s novel of Aldos Podrigo’s school years in Ranlean (lore by Michael Go) | Close to Aldos. Sympathetic to the Unmorrowed, hard on the Council. |
 | *The Caerne’s March* novel | A rough novelisation of the band’s first act | The band’s own voices, close to events. |
+| *The drow of Eylon* | Zeph and the night watch of Eylon, in *Zeph Story* (Mikey, 2018) | Know the drow first-hand. Young, and out to prove themselves. |
 
 Spelling also varies by speaker: court and common speech, orcish and human script. This book uses one canonical spelling, and the variants are listed in the appendix.
 
@@ -103,6 +104,7 @@ See also: [Amethyst Peak](#amethyst-peak), [The Scale of Amethyst Peak](#the-sca
 - **Straphan Forest.** Home of a forest spirit seen as a white deer.
 - **Senland.** Razed in the current era.
 - **Aevelon.** Where the Chalice that ended the Era of Ice is said to rest. Nobody has found it.
+- **Eylon.** A hidden, stone-walled elven village in a forest glade, the only place where high elves and drow live side by side. High elves guard it by day, drow by night.
 
 Most races also keep their own monocultural cities: a City of Elves, of Humans, of Orcs, of Infernlings, and beastmen villages.
 
@@ -157,8 +159,11 @@ See also: [Emberkin](#emberkin), [Other Races](#other-races).
 - **Fairies.** Palm-sized, four-winged, brilliant casters. Faded after the crossing.
 - **Changelings.** The first sentients; shapeshifters.
 - **Spirits.** Beings of pure mana; ancestors of every race.
+- **Drow.** Dark elves, believed eradicated and remembered as monsters. Some survive, openly in Eylon.
 
 > ⚖ **Sources disagree.** The elves declared giants extinct to mark their victory. King Breitling, Titankin, and a Frost Giant guarding a vault argue otherwise. Pallasite reports count ~50 changelings alive.
+
+> ⚖ **Sources disagree.** The *Elven archivists* call dark elves poor-sighted in one record and credit them with night vision in another. *The drow of Eylon* are prized as night guards for their eyes.
 
 See also: [Other Races](#other-races).
 
@@ -263,7 +268,7 @@ See also: [Magic, Expanded](#magic-expanded), [Odd, Unusual Forms and Systems of
 | Sorcerers | Power from within. |
 | Bloodwrights | Common folk given foreign mana by surgery or accident. |
 | Magic-sensitive | Cantrip-level at most. |
-| Non-magical | Scrolls and enchanted items only. |
+| Non-magical | Scrolls and enchanted items only, such as gems enchanted by wizards. |
 
 See also: [Where Magic Comes From](#where-magic-comes-from).
 
@@ -357,6 +362,7 @@ The adventures played out at the table, written up as journals, recaps and sessi
 Novels set in Artheria, kept as their own files:
 
 - [The Caerne's March, Act 1: The Telandor Savior](Tales%20of%20Olde%20(Past%20Sessions)/2024/The-Caernes-March-Act-1.md), a rough novelisation of the sessions
+- [Zeph Story](Tales%20of%20Olde%20(Past%20Sessions)/2018/Zeph%20Story.md) by Mikey (2018), a choose-your-path prologue: a young drow guard leaves Eylon
 - *Variegated* by Jason Molina, with lore by Michael Go: the making of Dr. Podrigo (not in this repo)
 
 ## Bestiary and Artifacts
@@ -418,6 +424,7 @@ The lore is told by in-world narrators who don't agree. Where they clash, pages 
 | Derby | Ex-Azulan medic | Brilliant, unstable |
 | Lay of Kavik's Band | A Ranlean ballad | Tragic |
 | Travellers' journals | Argo, Eli, Yoshua, St. Gabriel, and others | First-hand but biased |
+| The drow of Eylon | Zeph and the night watch of Eylon | Know the drow first-hand; young |
 
 # Part I: The World
 
@@ -5252,6 +5259,8 @@ Emberkin are fire people who constantly radiate heat. Most have orange hair and 
 **Schools** taught at dedicated facilities: Abjuration (warding), Conjuration (making), Divination (knowing), Enchantment (convincing), Evocation (energy), Illusion (tricking), Transmutation (changing), **Biomancy** (life magic) and Necromancy (the forbidden magic).
 
 **Components:** Somatic, Verbal, Material and **Thought** (mental focus).
+
+Wizards can enchant gems, binding a spell into the stone along with the condition that sets it off. The simplest is the touch gem, which releases its effect on an intentional touch. Because the magic lives in the stone, anyone can use one.
 
 #### What Magic Looks Like
 

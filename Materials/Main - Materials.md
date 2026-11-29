@@ -10,6 +10,9 @@ Raw and worked materials of Artheria, and the places they come from.
 | Mercury | Ranlean's stores | Ranlean's streetlights |
 | Salt | The salt flats near Aralon | Trade, and alchemy |
 | [[Pyroveil]] | The Emberkin, possibly their home plane | Cloth that holds in body heat |
+| [[Touch Gem]] | Any gem, enchanted by a wizard | Releases a magic effect on an intentional touch |
+
+Wizards can enchant gems, binding a spell into the stone along with the condition that sets it off.
 
 Sulfur, mercury and salt are the three basic ingredients of alchemy, one for each city of [[The Alchemical Romance]]: Amethyst Peak (Body), Ranlean (Mind) and Aralon (Soul).
 
