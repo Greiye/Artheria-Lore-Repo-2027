@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Songs/The Victis Blood Burns Twice.md",
+                "file": "Groups and Clans/Church of the First.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Victis Blood Burns Twice"
+              "title": "Church of the First"
             }
           }
         ],
@@ -128,7 +128,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Songs/The Victis Blood Burns Twice.md",
+                "file": "Groups and Clans/Church of the First.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +147,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Songs/The Victis Blood Burns Twice.md",
+                "file": "Groups and Clans/Church of the First.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -190,7 +190,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Songs/The Victis Blood Burns Twice.md",
+                "file": "Groups and Clans/Church of the First.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -219,6 +219,43 @@
   },
   "active": "2921b7d5b3a3beda",
   "lastOpenFiles": [
+    "Characters/Mikey Characters.md",
+    "Characters/Kaelrith.md",
+    "Characters/Jenna Flame Dancer.md",
+    "Characters/Iron-Tail.md",
+    "Characters/Derby.md",
+    "Characters/Yarl.md",
+    "Characters/Torgon.md",
+    "Characters/The Herald Anna.md",
+    "Characters/Rupert.md",
+    "Characters/Onager.md",
+    "Characters/Nezra.md",
+    "Characters/0. Characters - Main.md",
+    "Characters/Xantara.md",
+    "Characters/Veilo.md",
+    "Characters/The Rot Wizard.md",
+    "Characters/Ramssess.md",
+    "Characters/Rackyoshiet 'Raq'.md",
+    "Characters/Kori of Ranlean.md",
+    "Characters/Kazka.md",
+    "Characters/Kavik.md",
+    "Characters/Haeki the Barbarian Notes.md",
+    "Characters/Fumir.md",
+    "Characters/Elikaen.md",
+    "Characters/Candor Nockcrest.md",
+    "Characters/Biliran.md",
+    "Characters/Barathrum.md",
+    "Divinity, Gods",
+    "Groups and Clans",
+    "Tales of Olde (Past Sessions)/2025",
+    "Tales of Olde (Past Sessions)/2024/The Caernes March",
+    "Tales of Olde (Past Sessions)/2024",
+    "Tales of Olde (Past Sessions)/2023",
+    "Tales of Olde (Past Sessions)/2022",
+    "Tales of Olde (Past Sessions)/2021",
+    "Tales of Olde (Past Sessions)/2019",
+    "Tales of Olde (Past Sessions)/2018",
+    "images/Goblin1.bmp",
     "images/Artherian Unsorted Images/Blue.Princess/Gemini_Generated_Image_l7hon2l7hon2l7ho4.jpg",
     "images/Artherian Unsorted Images/Blue.Princess/Gemini_Generated_Image_l7hon2l7hon2l7ho.jpg",
     "images/Artherian Unsorted Images/Blue.Princess/Gemini_Generated_Image_l7hon2l7hon2l7ho3.jpg",
@@ -227,35 +264,6 @@
     "images/Artherian Unsorted Images/Blue.Princess/Blue.Emotions.png",
     "images/Artherian Unsorted Images/Various_Types_of_Elves.png",
     "images/Artherian Unsorted Images/Whitewash_River.png",
-    "images/Artherian Unsorted Images/Tiefling_Village.png",
-    "images/Artherian Unsorted Images/Tieflings2.webp",
-    "images/Artherian Unsorted Images/Tieflings.webp",
-    "images/Artherian Unsorted Images/Blue.Princess",
-    "images/Artherian Unsorted Images",
-    "Artifacts/Noctavel Artifact.md",
-    "Songs/The Victis Blood Burns Twice.md",
-    "Songs",
-    "Artifacts/Thonitus Seeds.md",
-    "Artifacts/Chalice of Godblood.md",
-    "Artifacts/Artifacts Main.md",
-    "Materials/Dragonglass.md",
-    "Materials/Main - Materials.md",
-    "Materials",
-    "Creatures/Desert Walukfins.md",
-    "Creatures/Demons/Main- Demons.md",
-    "Creatures/Automatons",
-    "Creatures/Demons",
-    "Creatures/Sea Serpents.md",
-    "Creatures/Serpents.md",
-    "Creatures/Delvemaws.md",
-    "Creatures/Hollows.md",
-    "Creatures/Webwraiths.md",
-    "Creatures/Hags.md",
-    "Creatures/Goblins.md",
-    "Creatures/Dragons.md",
-    "Creatures",
-    "Stories",
-    "Locations",
-    "Artifacts"
+    "images/Artherian Unsorted Images/Tiefling_Village.png"
   ]
 }

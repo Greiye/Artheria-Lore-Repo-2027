@@ -314,7 +314,7 @@ The adventures played out at the table, written up as journals, recaps and sessi
 
 Novels set in Artheria, kept as their own files:
 
-- [The Caerne's March, Act 1: The Telandor Savior](sessions/The-Caernes-March-Act-1.md), a rough novelisation of the sessions
+- [The Caerne's March, Act 1: The Telandor Savior](The-Caernes-March-Act-1.md), a rough novelisation of the sessions
 - [Variegated](stories/Variegated.md) by Jason Molina, with lore by Michael Go: the making of Dr. Podrigo
 
 ## Bestiary and Artifacts
@@ -5253,7 +5253,7 @@ Races are born from entities and inherit their traits. **Structures** built by r
 
 ### The Caerne's March
 
-*A medieval fantasy mecha adventure, told by the band's own members.* Act 1 is told in full in [The Caerne’s March, Act 1: The Telandor Savior](sessions/The-Caernes-March-Act-1.md).
+*A medieval fantasy mecha adventure, told by the band's own members.* Act 1 is told in full in [The Caerne’s March, Act 1: The Telandor Savior](The-Caernes-March-Act-1.md).
 
 **The Caerne** is a mercenary band headed by **Yarl**. It is very old: Herald Anna says it existed long before Yarl led it, and some people have heard of the band, or of Yarl. The band votes on every initiate. Under Yarl it takes odd work: vanguard jobs for scholars over better-paying contracts, solo day jobs for coppers, ten hours a day of digging up old junk for "braniacs" at 30 gold when 200 was on offer. That made enemies inside the band.
 
