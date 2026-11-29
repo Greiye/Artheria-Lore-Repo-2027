@@ -15,3 +15,5 @@ A Fun way to establish the world's country boundaries.
     *   **Dragon Units:** Talon Troopers, Jagged Edge Knights, Nightstalkers, Thunder Scouts, Brood Nurses.
     *   **Tiefling Army:** Bloodfiends, Shadow Spirits, Soul Eaters, Chaos Mages, Summoners.
     *   **Orcs:** Berzerk Battalion, Warboar Cavalry, Wardrum Shamans, Tusk Artillery, Stealtech Sappers.
+
+Linked to [[Video Game - Browser Artheria Web Application]]

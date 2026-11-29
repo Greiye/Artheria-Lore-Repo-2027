@@ -8,49 +8,16 @@
         "type": "tabs",
         "children": [
           {
-            "id": "9884a74fa7bdcceb",
+            "id": "b02e91e6b88ba202",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Creatures/Goblins.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Goblins"
-            }
-          },
-          {
-            "id": "4f8d09d1194f1e39",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Creatures/Hags.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Hags"
-            }
-          },
-          {
-            "id": "be4823c0e34c11db",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Groups and Clans/Church of the First.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Church of the First"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -128,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Groups and Clans/Church of the First.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +113,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Groups and Clans/Church of the First.md",
+                "file": "Story-Magicians-Tomes-DM/Dungeon Master Concepts/Video Game or Tool Application/Video Game - Concept War Game.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -190,7 +156,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Groups and Clans/Church of the First.md",
+                "file": "Story-Magicians-Tomes-DM/Dungeon Master Concepts/Video Game or Tool Application/Video Game - Concept War Game.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,8 +169,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -217,44 +182,44 @@
       "bases:Create new base": false
     }
   },
-  "active": "2921b7d5b3a3beda",
+  "active": "b02e91e6b88ba202",
   "lastOpenFiles": [
-    "Characters/Mikey Characters.md",
-    "Characters/Kaelrith.md",
-    "Characters/Jenna Flame Dancer.md",
-    "Characters/Iron-Tail.md",
-    "Characters/Derby.md",
-    "Characters/Yarl.md",
-    "Characters/Torgon.md",
-    "Characters/The Herald Anna.md",
-    "Characters/Rupert.md",
-    "Characters/Onager.md",
-    "Characters/Nezra.md",
-    "Characters/0. Characters - Main.md",
-    "Characters/Xantara.md",
-    "Characters/Veilo.md",
-    "Characters/The Rot Wizard.md",
-    "Characters/Ramssess.md",
-    "Characters/Rackyoshiet 'Raq'.md",
-    "Characters/Kori of Ranlean.md",
-    "Characters/Kazka.md",
-    "Characters/Kavik.md",
-    "Characters/Haeki the Barbarian Notes.md",
-    "Characters/Fumir.md",
-    "Characters/Elikaen.md",
-    "Characters/Candor Nockcrest.md",
-    "Characters/Biliran.md",
-    "Characters/Barathrum.md",
-    "Divinity, Gods",
-    "Groups and Clans",
-    "Tales of Olde (Past Sessions)/2025",
-    "Tales of Olde (Past Sessions)/2024/The Caernes March",
-    "Tales of Olde (Past Sessions)/2024",
-    "Tales of Olde (Past Sessions)/2023",
-    "Tales of Olde (Past Sessions)/2022",
-    "Tales of Olde (Past Sessions)/2021",
-    "Tales of Olde (Past Sessions)/2019",
-    "Tales of Olde (Past Sessions)/2018",
+    "Story-Magicians-Tomes-DM/Dungeon Master Concepts/Video Game or Tool Application/Video Game - Concept War Game.md",
+    "Dungeon Master Tomes-DM/Drafts/Jason Notes/💭Echoes of the Forgotten Past/🌫️ GREYHAVEN - The Village of Still Minds.md",
+    "Dungeon Master Tomes-DM/Drafts/Jason Notes/💭Echoes of the Forgotten Past/Campaign Module.md",
+    "Dungeon Master Tomes-DM/Drafts/Jason Notes/Quiet Moments/The Page She Left Blank.md",
+    "Dungeon Master Tomes-DM/Drafts/Jason Notes/Quiet Moments/Bitter Sweet.md",
+    "Dungeon Master Tomes-DM/Drafts/Jason Notes/Quiet Moments/Before the Rain.md",
+    "Dungeon Master Tomes-DM/Drafts/Jason Notes/dont worry about it for now/The Cult that came from The Grand Sonnerie.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Video Game or Tool Application/Video Game - TTRPG VTT Tool.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Video Game or Tool Application/Video Game - Concept War Game.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Video Game or Tool Application/Video Game - Browser Artheria Web Application.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Video Game or Tool Application/Tool - Artheria Compendium.md",
+    "Dungeon Master Tomes-DM/Drafts/Jason Notes/💭Echoes of the Forgotten Past",
+    "Dungeon Master Tomes-DM/Drafts/Jason Notes/Unsorted Mixed Lore.md",
+    "Dungeon Master Tomes-DM/Drafts/Jason Notes/Quiet Moments",
+    "Dungeon Master Tomes-DM/Drafts/Jason Notes/dont worry about it for now",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Dungeon Master - Magic and Systems.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Ideas-Inspirations/Friend Storytelling Request.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Ideas-Inspirations/Dramatic Monologues, One Liners or Quotes.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Ideas-Inspirations/DnD NPC Ideas.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Ideas-Inspirations/Artheria World Ideas.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Video Game or Tool Application",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Soft System - Harry Potter.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Hard System- 100 PT. Aether-System of Balance.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Hard System - Geography and Resources.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Dungeon Master - AI LLM Usage.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts/Character Development Questions.md",
+    "Dungeon Master Tomes-DM/Drafts/Timeline.md",
+    "Dungeon Master Tomes-DM/Drafts/Jason Notes",
+    "Dungeon Master Tomes-DM/Drafts/Canon Index.md",
+    "Dungeon Master Tomes-DM/Mikey - Convoluted Lore.md",
+    "Dungeon Master Tomes-DM/HistoryVarious.md",
+    "Dungeon Master Tomes-DM/Dungeon Master Ideas-Inspirations",
+    "Dungeon Master Tomes-DM/Dungeon Master Concepts",
+    "Dungeon Master Tomes-DM/Drafts",
+    "Dungeon Master Tomes-DM",
+    "Story-Magicians-Tomes-DM/Dungeon Master Concepts/Video Game or Tool Application",
     "images/Goblin1.bmp",
     "images/Artherian Unsorted Images/Blue.Princess/Gemini_Generated_Image_l7hon2l7hon2l7ho4.jpg",
     "images/Artherian Unsorted Images/Blue.Princess/Gemini_Generated_Image_l7hon2l7hon2l7ho.jpg",
