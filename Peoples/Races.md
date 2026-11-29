@@ -107,6 +107,21 @@ Tieflings on average, are humanoid.  Their height can be as tall as the elves, a
 
 In the dark, their eyes glow when exposed to light. Like how animals eyes glow in the dark, except more pronounced.
 
+Common traits: horns and tail (rarely one without the other), fire resistance and the demonic language.
+
+| Trait | Examples |
+| :-: | :-- |
+| Horns and tail | Ram spirals, antlers, straight, ibex, four horns, cattle U-horns; a few have only dots, some are all horns |
+| Fur | Short black, long red |
+| Extra ears or eyes | Four ears, rabbit ears; a third eye on the forehead |
+| Pupils | Slit, round, goat, several pupils |
+| Skin | Crimson to lavender; stony or mossy textures |
+| Multiple horns or tails | Two pairs of horns; twin snake tails; three short tails |
+| Hooves | Goat or cloven |
+| Other | Snake tongue; demonic mutations |
+
+Notable Infernling: [[Dovetail]], a monk of the House of Basalt.
+
 Random Traits of Birth
 
 Tieflings are born with various animal-like traits that appear demonic, adapted for a place of heat and/or combat. Their people see these as different signs, and closeness to certain demons that they believe in.
@@ -223,7 +238,9 @@ Wherever they find themselves, people usually form their opinions of them from t
 
 
 ## Other Races aka Portalites
-Fire Genasi - Also known as Emberkin.
+Peoples who came through the portals opened by the Promise that Shattered the World: **Emberkin**, **Lumari**, **Drakari**, **Titankin**, **Owlkin**, **Corvani** and others.
+
+Fire Genasi - Also known as [[Emberkin_Lavakin|Emberkin]].
 Bird People
 
 ## Extinct Races

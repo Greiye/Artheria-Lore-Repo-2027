@@ -86,3 +86,5 @@ Emeris - Dangerous lands where many settlers have died.
 	Northern - Known for large golems
 	Central - Land where dark magic is rife
 	Southern - Strange sentient beings that stay away from other societies using stranger technology.
+
+See also: [[Sources and Voices]], [[Names and Variants]], [[Professions]].

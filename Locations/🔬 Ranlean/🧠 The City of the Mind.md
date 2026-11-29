@@ -97,3 +97,5 @@ Despite its progressive exterior, Ranlean is **rife with quiet corruption**:
 - **Philosophy**: “The mind is a concealed blade.”
     
 - **Color Palette**: Mercury silver, glass blue, parchment beige, and arcane green.
+
+See also: [[The Meridian Institute]].
