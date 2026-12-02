@@ -1,3 +1,10 @@
+---
+schema_version: 1
+id: session.caernes-march-act-1
+type: session
+title: "The Caerne's March, Act 1: The Telandor Savior"
+---
+
 # The Caerne's March, Act 1: The Telandor Savior
 
 *A rough novelisation of the sessions. Player handles removed.*

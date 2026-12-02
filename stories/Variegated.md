@@ -1,3 +1,10 @@
+---
+schema_version: 1
+id: story.variegated
+type: story
+title: Variegated
+---
+
 # Variegated
 
 **By Jason Molina**, with lore by Michael Go.

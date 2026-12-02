@@ -1,3 +1,10 @@
+---
+schema_version: 1
+id: book.tales-of-artheria
+type: book
+title: Tales of Artheria
+---
+
 # Tales of Artheria
 
 *The public book of Artheria: world and chronology. The DM’s book is private and not in this repo.*
