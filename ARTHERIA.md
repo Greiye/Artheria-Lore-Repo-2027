@@ -1,3 +1,10 @@
+---
+schema_version: 1
+id: book.tales-of-artheria
+type: book
+title: Tales of Artheria
+---
+
 # Tales of Artheria
 
 *The master lore of Artheria: the shared world of a group of friends, and the canon every spin-off (games, stories, sessions) draws from. Edit this file to change canon. Other projects read it; they never write to it.*

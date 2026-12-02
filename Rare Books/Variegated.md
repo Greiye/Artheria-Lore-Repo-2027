@@ -1,4 +1,7 @@
 ---
+schema_version: 1
+id: story.variegated
+type: story
 title: Variegated
 author: Jason Roland
 credit: Lore by Michael Go

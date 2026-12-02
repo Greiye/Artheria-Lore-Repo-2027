@@ -29,6 +29,30 @@ The shared lore of **Artheria**—the text, images, and videos that tie together
 - Strip players' Discord handles (`@Name#1234`) from session text before adding it.
 - Where sources disagree, a **⚖ Sources disagree** note names who says what. No version is final.
 
+## Consuming lore from applications
+
+This repository is a read-only content source, not a hosted API. Applications may read its Markdown and images, but must keep generated indexes, caches, transformed data, and application-specific edits in their own project.
+
+Lore documents onboarded to app consumption use YAML front matter with these required fields:
+
+```yaml
+---
+schema_version: 1
+id: book.tales-of-artheria
+type: book
+title: Tales of Artheria
+---
+```
+
+- `schema_version` versions this metadata format, not the lore itself.
+- `id` is the permanent identity of the document. Use a unique, lowercase, dot-separated ID; never change or reuse an assigned ID, even if the file is renamed or moved.
+- `type` classifies the document. Current values are `book`, `session`, and `story`; add a type when new kinds of lore are introduced.
+- `title` is for display and may change without changing the ID.
+
+Adoption is incremental. Only documents with these fields are part of the stable-ID contract; existing lore without them is not yet addressable by a stable ID. Consumers can discover contract-ready documents by scanning Markdown front matter. Do not rely on filenames, titles, or headings as identifiers. Assign IDs to supporting lore documents as they are onboarded.
+
+For reproducible imports, fetch files at a specific commit SHA or release tag. The `main` branch and raw URLs pointing to `main` are convenient for latest content but can change. Consumers may build their own search indexes or APIs from the files; this repository does not promise hosted endpoints or a particular query API.
+
 ## Images
 
 `ARTHERIA.md` refers to 65 pictures, `images/imageN.webp`, that aren't in the repo yet. If images or video grow past a few hundred MB, move them to an object store (Cloudflare R2) and link them from there.
