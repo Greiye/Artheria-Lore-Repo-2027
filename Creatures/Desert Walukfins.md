@@ -1,0 +1,1 @@
+Earthen Description: Walking Catfish amphibians that cross sand.

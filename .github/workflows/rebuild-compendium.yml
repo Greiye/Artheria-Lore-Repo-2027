@@ -1,0 +1,33 @@
+name: Rebuild the Compendium
+
+# Every push to main starts the Compendium's "Build and publish" workflow right
+# away, instead of waiting for its daily run. Obsidian's own settings files
+# (.obsidian/) don't change the site, so pushes that touch only those are skipped.
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - ".obsidian/**"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: rebuild-compendium
+  cancel-in-progress: true
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start the Compendium build
+        env:
+          GH_TOKEN: ${{ secrets.COMPENDIUM_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::COMPENDIUM_DISPATCH_TOKEN is not set, so the Compendium was not rebuilt. It will still pick this up on its daily run."
+            exit 0
+          fi
+          gh workflow run pages.yml --repo Greiye/ArtheriaCompendium --ref main
+          echo "Started https://github.com/Greiye/ArtheriaCompendium/actions/workflows/pages.yml"
