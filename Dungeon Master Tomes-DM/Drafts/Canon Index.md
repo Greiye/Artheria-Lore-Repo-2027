@@ -38,6 +38,8 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Yarl]] | Draft |
 | [[Zerith]] | Draft |
 | [[Zedana]] | Draft |
+| [[Father Lirien Vence]] (idea) | Draft |
+| [[Devron Braayvin]] (idea) | Draft |
 
 ## Gods and Legends
 | Entity | Status |
@@ -80,6 +82,7 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[The Elven]] | Developed |
 | [[Emberkin_Lavakin]] | Stub |
 | [[Pyroveil]] | Stub |
+| [[Tillworms]] (idea) | Draft |
 
 ## The World
 | Entity | Status |
@@ -91,6 +94,8 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Caspa]] | Stub |
 | [[Sornes]] | Stub |
 | [[Virasana]] | Stub |
+| [[The Strange Windmill]] (idea) | Draft |
+| [[Ramalho]] (idea) | Draft |
 | Aralon: [[🌿 The Garden of the Soul]] | Draft |
 | Amethyst Peak: [[🌋 The Kingdom of Strength]] | Draft |
 | Amethyst Peak: [[🔥 Scorched Earth]] | Draft |
@@ -108,6 +113,7 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Mystical-Artifacts]], [[Pendragon Lineage]] | Draft |
 | [[Promise that Shattered the World]] | Stub (47 B) |
 | [[Telandor Savior]], [[The Alchemical Romance]], [[Tria-Prima]] | Stub |
+| [[What Is Love]] (idea) | Draft |
 | 2018: [[The Story of Zerith]] | Developed (canon) |
 | 2019: [[Ravnica Survivors]] | Developed |
 | 2021: [[St. Gabriel - Church of the First]] | Developed |
