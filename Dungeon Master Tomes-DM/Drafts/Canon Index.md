@@ -38,6 +38,7 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Yarl]] | Draft |
 | [[Zerith]] | Draft |
 | [[Zedana]] | Draft |
+| [[Father Lirien Vence]] (idea) | Draft |
 
 ## Gods and Legends
 | Entity | Status |

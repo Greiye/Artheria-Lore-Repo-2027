@@ -5,6 +5,7 @@ tags:
   - burrower
   - low-danger
 idea_from: Mike, 2026-12-12
+origin: "Mike built the windmill playing Vintage Story, 2025"
 ---
 # Tillworms
 

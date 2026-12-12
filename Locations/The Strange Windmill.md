@@ -6,6 +6,7 @@ tags:
   - rare-crop
   - low-danger
 idea_from: Mike, 2026-12-12
+origin: "Mike built the windmill playing Vintage Story, 2025"
 ---
 # The Strange Windmill
 
@@ -91,5 +92,7 @@ The rare wheat, and beneath it the tillworms. Small heaps of turned earth mark w
 > - The monsters are of little threat
 >
 > Areas: Home, Windmill, Grain Storage, Selling the Grain (Store), a side carpenter workshop, a few homes for the help, the field.
+>
+> Metadata: The Windmill was what I made from playing Vintage Story in 2025.
 
 See also: [[Tillworms]].
