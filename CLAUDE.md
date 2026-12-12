@@ -37,6 +37,20 @@ This is a **lore-only** repo: Markdown and art only. Never turn it into an app, 
 - Canon Index status is based on size (Empty / Stub under 500 B / Draft up to 10 KB / Developed over 10 KB). Update the row when a note crosses a threshold.
 - Prose: clear, concrete, in-world. Put each source's bias in attribution ("Talar claims…"), not in the narrator's voice.
 
+## Dropping in an idea
+
+Mike will sometimes paste a rough idea (a place, a creature, a character, an item, an event), often as a few bullets. Turn it into lore the same way every time, starting from `Dungeon Master Tomes-DM/Templates/Idea Note.md`:
+
+1. **Decide what it is and file it.** One note per entity in its folder (`Locations/`, `Creatures/`, `Characters/`, `Artifacts/`, ...). If the idea names a second entity (the creatures on a farm, say), give it its own note too and link the two.
+2. **Properties.** Every note made from an idea starts with front matter: `type` (location, creature, character, group, artifact, material, event), `status: idea`, a few `tags`, and `idea_from: Mike, <date>`. Only Mike moves `status` on to `draft` or `canon`.
+3. **Write only what the idea says.** Expand it into clear prose and sections (*At a glance*, *Areas* for a location), but don't invent names, places, history or rules it doesn't give. Where a link to existing lore fits, offer it as a question under *Open threads*, never as fact. A name you have to supply is marked *a working name*.
+4. **Roll tables.** Add two or three tables a game can roll on: who is there, what turns up, what goes wrong. Each is a `###` heading naming the question and die (`### Who is at the store today? (d6)`), then a table whose first header is the die (`| d6 | Result |`), one row per result (`1–2` for a range). Results describe the world, never game statistics. Use d4, d6, d8, d10, d12, d20 or d100.
+5. **Keep the original.** End with `## The idea, as first written`, quoting Mike's words exactly.
+6. **Index it.** Add a row to `Dungeon Master Tomes-DM/Drafts/Canon Index.md` under the right heading, with the size-based status.
+7. **Branch and PR** as below. Say in the PR which parts were invented to fill the template (roll table entries, working names), so Mike can strike them.
+
+The Compendium reads these properties and tables: notes with `status: idea` show as ideas, not canon, and every roll table is shown with a button that rolls it and is published as JSON for games.
+
 ## Git
 
 - Work on a branch and open a PR. Don't push straight to `main`, because that publishes the Compendium.
