@@ -39,6 +39,7 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Zerith]] | Draft |
 | [[Zedana]] | Draft |
 | [[Father Lirien Vence]] (idea) | Draft |
+| [[Devron Braayvin]] (idea) | Draft |
 
 ## Gods and Legends
 | Entity | Status |
@@ -94,6 +95,7 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Sornes]] | Stub |
 | [[Virasana]] | Stub |
 | [[The Strange Windmill]] (idea) | Draft |
+| [[Ramalho]] (idea) | Draft |
 | Aralon: [[🌿 The Garden of the Soul]] | Draft |
 | Amethyst Peak: [[🌋 The Kingdom of Strength]] | Draft |
 | Amethyst Peak: [[🔥 Scorched Earth]] | Draft |

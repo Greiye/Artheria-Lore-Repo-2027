@@ -1,4 +1,9 @@
+---
+created_by: Jaimee Lynn Domingo
+---
 ![[xantara.webp]]
+
+*Xantara was created by Jaimee Lynn Domingo.*
 
 Questions
 
