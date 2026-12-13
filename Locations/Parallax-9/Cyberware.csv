@@ -1,0 +1,474 @@
+category,subcategory,name,function
+BIOWARE,,Reinforced Bone Matrix (Grade I),Bones are infused with a lattice that lets the user lift and carry more and shrug off blunt impacts.
+BIOWARE,,Reinforced Bone Matrix (Grade II),A denser version of the bone lattice; much stronger frame at the cost of a slightly heavier and stiffer look.
+BIOWARE,,Alterable Prints,Nanotech in the fingertips can rewrite the user's fingerprints into a stored pattern in seconds.
+BIOWARE,,Altered DNA,A tailored retrovirus rewrites the user's genetic markers so DNA tests no longer match their old identity.
+BIOWARE,,Altered Fingerprints,A one-time surgical change that permanently gives the user new fingerprints.
+BIOWARE,,Erased Fingerprints,Fingertips are smoothed so they leave no prints at all.
+BIOWARE,,Altered Retinas,Retinal patterns are reshaped to defeat eye-scan identification.
+BIOWARE,,Programmable Retinas,Retinas can switch between several stored patterns to spoof different eye scanners.
+BIOWARE,,Anti-Plague Nanotech,Resident nanomachines hunt down pathogens and engineered bioweapons in the bloodstream.
+BIOWARE,,Nictitating Membrane,A clear inner eyelid protects the eyes from dust; glare; smoke and irritants.
+BIOWARE,,Anti-Flash Nictitating Membrane,A tinted inner eyelid that snaps shut against sudden flashes of light as well as irritants.
+BIOWARE,,Environmental Nictitating Membrane,A short-lived grown membrane that lets the user see clearly underwater and in harsh conditions; needs periodic regrowth.
+BIOWARE,,Diet Mites,Gut-dwelling microbes screen everything eaten; passing nutrients and discarding junk and toxins.
+BIOWARE,,Circulatory Sphincters,Valves in major vessels clamp down after a serious wound to slow blood loss and prevent shock.
+BIOWARE,,Neural Bridge,Rewires the link between brain hemispheres so the user is fully ambidextrous.
+BIOWARE,,Enhanced Antibodies,A boosted immune system that speeds up natural healing.
+BIOWARE,,Nano-Groomers,Microscopic machines keep skin; hair and nails perfectly maintained.
+BIOWARE,,Full-Spectrum Immune Booster,A comprehensive immune upgrade that resists disease; infection; poison and drugs and helps the body heal.
+BIOWARE,,Grafted Muscle,Lab-grown muscle tissue is layered onto the body for raw strength; available in increasing grades.
+BIOWARE,,Synthetic Blood,Engineered blood carries more oxygen; boosting stamina; breath-holding and resistance to toxins.
+BIOWARE,,Muscle Toning,Mild muscle enhancement that toughens the body without making it much stronger.
+BIOWARE,,Cold-Weather Adaptation,Tissue modifications help the body hold heat and function in freezing climates.
+BIOWARE,,Secondary Stomach,An extra stomach stores several days of food for slow release.
+BIOWARE,,Clotting Node,An implanted gland floods wounds with clotting agents so injuries bleed far less; small stroke risk.
+BIOWARE,,Night-Vision Nano Upgrade,Nanites retune the natural eye for better sight in low light.
+BIOWARE,,Nano-Auditory Rebuild,Nanites rebuild the inner ear for a wider hearing range and automatic protection from loud noise.
+BIOWARE,,Nanosurgeons,A swarm of medical nanites repairs damaged tissue and roughly doubles the healing rate.
+BIOWARE,,Survival Appendix,A redesigned appendix lets the user digest foods that would normally be inedible.
+BIOWARE,,Enhanced Lungs,Larger and more efficient lungs let the user hold their breath far longer.
+BIOWARE,,Nitrogen Binders,Blood additives bind excess nitrogen to prevent decompression sickness.
+BIOWARE,,Toxin Screen,The stomach detects poisons and triggers vomiting before they are absorbed.
+BIOWARE,,Bioluminescent Patch,A patch of engineered skin gives off a soft glow; usable as a short-range light.
+BIOWARE,,Venom Glands (Hands),Glands in the hands secrete poison that can coat blades or claws; available with lethal; hallucinogenic or nauseating venoms.
+BIOWARE,,Venom Glands (Fangs),Grown fangs inject venom with a bite.
+BIOWARE,,Pheromone Glands,Engineered glands release chemicals that make nearby people confused; trusting or attracted depending on the strain.
+BIOWARE,,Gene-Therapy Serum,An aggressive genetic treatment that boosts speed; toughness and healing after a long recovery period.
+BIOWARE,,Sinus Reconstruction,Rebuilt sinuses equalize pressure for deep diving.
+BIOWARE,,Sun-Shield Skin Treatment,Skin is modified to resist sunburn and UV damage.
+BIOWARE,,Water-Retention Siphon,A gut modification recycles water so the user can go a day or two without drinking.
+BIOWARE,,Toxin Binders,Blood-borne agents bind and neutralize poisons and drugs.
+BIOWARE,,UV Blockers,Eyes and skin are treated to resist ultraviolet and infrared exposure.
+BIOWARE,,Water Refiltration System,Internal filters recycle bodily fluids so the user survives much longer without water.
+BIOWARE,BIOTECH,Trauma Inhibitor,A temporary injection that helps the body survive otherwise fatal injuries.
+BIOWARE,BIOTECH,Endurance Booster,A temporary treatment that lets the user ignore fatigue for hours at the cost of hunger and some damage.
+BIOWARE,BIOTECH,Pain Blocker,A temporary treatment that dulls pain and keeps the user conscious through injury.
+BIOWARE,BIOTECH,Gene-Mapped Attribute Boost,Gene therapy tailored to the user's DNA that raises looks; toughness; speed or reflexes.
+BIOWARE,BIOTECH,DNA Mapping,A full genetic scan required before any tailored gene therapy.
+BIOWARE,BIOTECH,Reduced Oxygen Demand,Gene therapy that lets the body function on less oxygen; even breathing heavy smog.
+BIOWARE,BIOTECH,Skill Accelerant,A short-lived drug that sharpens a learned skill for a few hours; overuse risks memory loss.
+BIOWARE,BIOTECH,Toughened Skin,Gene therapy that makes skin as tough as light body armor while still looking normal.
+BIOWARE,BIOTECH,UV Resistance,Gene therapy that makes the skin immune to sunburn.
+BIOWARE,MUSCLE BONE LACE,Muscle and Bone Lace,Synthetic fibers woven through muscles and bones make the user stronger and tougher; available in several grades.
+BIOWARE,NEURAL ENHANCEMENT,Enhanced Hearing,Neural tuning of the ear for amplified hearing or a wider frequency range.
+BIOWARE,NEURAL ENHANCEMENT,Enhanced Sense of Smell,Neural tuning gives the user a tracking-dog sense of smell.
+BIOWARE,NEURAL ENHANCEMENT,Enhanced Sight,Neural tuning of the natural eye for color shifting; image sharpening; infrared; low-light; telescopic or UV vision.
+BIOWARE,NEURAL ENHANCEMENT,Reflex Boost,Rewired nerves make the user react faster; with some risk to resilience against stunning.
+BIOWARE,SKIN WEAVE,Chemical Weave,A pale skin weave that resists acids and chemical burns.
+BIOWARE,SKIN WEAVE,Radiation Weave,A silvery skin weave that blocks some radiation.
+BIOWARE,SKIN WEAVE,Thermal Weave,A silvery skin weave that lets the body tolerate extreme heat.
+BIOWARE,SKIN WEAVE,Vacuum Weave,A skin weave that protects against decompression; used with vacuum-proof eyes and lungs.
+BIOWARE,SKIN WEAVE,Healing Weave,A skin weave seeded with medical agents that speeds recovery.
+BIOWARE,SKIN WEAVE,Armored Skin Weave,Armor fibers woven under the skin; available from barely detectable light grades to heavy grades that make skin look waxy.
+BIOWARE,SKIN WEAVE,Thermal Skin,Insulating skin that keeps the user warm in the cold and sweats more efficiently in the heat.
+BODY PLATING,,Skull Cowl,An armored plate that covers the skull.
+BODY PLATING,,Partial Face Plates,Armored plates that replace part of the face; from a single eye cover to half the face.
+BODY PLATING,,Faceplate,A full armored plate that replaces the face.
+BODY PLATING,,Torso Plate,Armored plates bolted over the chest and back; heavy and limiting movement.
+BODY PLATING,,Total Body Plating,The whole body is encased in armor plates; very protective but slow and inhuman-looking.
+BODY PLATING,OPTION,Detachable Facemasks,Swappable cosmetic plates that clip over a faceplate.
+BODY PLATING,OPTION,Front Optic Mount,A plate-mounted cluster that holds several cybernetic eyes.
+BODY PLATING,OPTION,Reactive Plating,Plating that senses laser sights and targeting beams so a fast user can dodge.
+BODY PLATING,OPTION,Sensory Extensions,Antenna stalks carrying an extra camera eye and microphone.
+BODY PLATING,OPTION,Spiked Plating,Blade-like spikes added to plating on the head; arms; legs or torso for close combat.
+CHIPWARE,,Chip Socket,A neural socket that accepts skill and data chips; the user can run several at once.
+CHIPWARE,OPTION,Reflex Skill Chips,Chips that teach physical and technical skills such as driving; shooting; fencing; dance; piloting; repair; first aid; demolitions; lockpicking or disguise.
+CHIPWARE,OPTION,Knowledge Skill Chips,Chips that teach academic and mental skills such as languages; math; science; history; programming; accounting; finance or survival.
+CHIPWARE,OPTION,Adrenaline Surge Chip,Triggers a burst of adrenaline that blocks pain and exhaustion and adds strength a few times per day.
+CHIPWARE,OPTION,Ambidexterity Chip,Lets the user use both hands equally well.
+CHIPWARE,OPTION,Audio Recognition Chip,Works with enhanced hearing to identify voices and specific sounds.
+CHIPWARE,OPTION,Business Travel Chip,Packages a language; local customs and business law for a trip abroad.
+CHIPWARE,OPTION,Chip Lock,A mechanical lock that keeps chips from being removed.
+CHIPWARE,OPTION,Friendly-Fire Inhibitor,Linked to a smart weapon; it blocks the trigger when the gun is aimed at someone wearing a recognized badge.
+CHIPWARE,OPTION,Courier Chip,Writes data directly into the user's memory to be delivered and retrieved later.
+CHIPWARE,OPTION,Crypto Chip,Lets the user speak and understand a randomly generated code language.
+CHIPWARE,OPTION,Death Trance Chip,Puts the user into a coma so deep they appear dead to all but expert medics.
+CHIPWARE,OPTION,Phone Tone Reader,Identifies phone numbers from the tones of a dialed call.
+CHIPWARE,OPTION,Dream Suppressor,Gives dreamless sleep but slowly erodes empathy with long use.
+CHIPWARE,OPTION,Intimidation Chip,Helps the user hold their nerve in staredowns.
+CHIPWARE,OPTION,Appetite Control Chip,Suppresses hunger for dieting.
+CHIPWARE,OPTION,Homing Chip,A hard-to-resist compulsion chip that drives the user to return to a set location.
+CHIPWARE,OPTION,Personality Chips,Overlay chips that make the user act like a persona; such as a seductress; a suave spy; a perfect soldier; a cheerful optimist or a sadist.
+CHIPWARE,OPTION,Neural Feedback Booster,Halves the time to activate a chip but burns the chip out within a day.
+CHIPWARE,OPTION,Independent Action Chip,Lets each arm act independently.
+CHIPWARE,OPTION,Interrogation-Proof Chip,Blocks answers to specific questions when the user is questioned.
+CHIPWARE,OPTION,Memory Chips,General memory chips for storing knowledge-based skills.
+CHIPWARE,OPTION,Seduction Chip,Improves the user's charm and romantic technique.
+CHIPWARE,OPTION,Memory Compression Chip,Packs several skills onto one chip at reduced strength each.
+CHIPWARE,OPTION,Game Chips,Plays games inside the user's head.
+CHIPWARE,OPTION,Navigation Chip,Tracks the user's position to within a few meters using a radio or phone link.
+CHIPWARE,OPTION,Photographic Memory Chip,Lets the user recall specific memories in perfect detail.
+CHIPWARE,OPTION,Criminal ID Chip,Recognizes wanted faces and checks licenses on sight.
+CHIPWARE,OPTION,Impersonation Chip,Loads the knowledge and mannerisms needed to pass as a specific kind of person.
+CHIPWARE,OPTION,Procedure Chip,A cheap programmable chip that teaches one basic procedure.
+CHIPWARE,OPTION,Faulty Chip,A flawed or sabotaged chip that fails at the worst possible moment.
+CHIPWARE,OPTION,Self-Erasing Chips,Cheap chips that can be wiped or destroyed for security.
+CHIPWARE,OPTION,Shape Recognition Chip,Picks a chosen object out of a busy visual scene.
+CHIPWARE,OPTION,Grooming and Style Chips,Teach makeup; fashion and personal presentation.
+CHIPWARE,OPTION,Sleep Induction Chip,Puts the user to sleep on command; overuse makes natural sleep difficult.
+CHIPWARE,OPTION,Space Survival Chip,Teaches zero-gravity survival and orbital culture.
+CHIPWARE,OPTION,Special Operative Chip,A spy package of a language; geography and one field skill.
+CHIPWARE,OPTION,Speed Reading Chip,Works with a cyber-eye to read far faster.
+CHIPWARE,OPTION,Stress Chip,Keeps the user calm and better at reading people.
+CHIPWARE,OPTION,Friend-or-Foe Chip,Briefly prevents the user from firing on designated allies.
+CHIPWARE,OPTION,Hidden Chip Rack,A concealed subdermal rack that holds extra chips.
+CHIPWARE,OPTION,Tourism Chip,A language; local culture and trivia for a trip.
+CHIPWARE,OPTION,Visual Recognition Chips,Identify people; gang colors; corporate staff or equipment on sight.
+CHIPWARE,OPTION,Martial Arts Chips,Teach fighting styles.
+CYBERAUDIO,,Cyberaudio Module,A replacement inner ear with space for audio upgrades; available in budget; biomechanical and standard versions.
+CYBERAUDIO,,External Ear Array,Visible external ear hardware for sharper hearing; at the cost of balance and looks.
+CYBERAUDIO,OPTION,Amplified Hearing,Picks up faint sounds.
+CYBERAUDIO,OPTION,Bug Detector,Detects nearby wiretaps and listening devices.
+CYBERAUDIO,OPTION,Recording Link,Sends what the user hears to a recorder.
+CYBERAUDIO,OPTION,Extended Hearing Range,Hears ultrasonic and infrasonic sound.
+CYBERAUDIO,OPTION,Frequency Changer,Switches between several radio channels.
+CYBERAUDIO,OPTION,Homing Tracer,Follows the signal of a planted tracer.
+CYBERAUDIO,OPTION,Level Damper,Automatically shields the ear from loud noises.
+CYBERAUDIO,OPTION,Phone Splice,A built-in phone.
+CYBERAUDIO,OPTION,Radar Detector,Beeps when radar is sweeping the user and points toward the source.
+CYBERAUDIO,OPTION,Radio Link,Short-range built-in radio.
+CYBERAUDIO,OPTION,Scrambler,Encrypts outgoing transmissions.
+CYBERAUDIO,OPTION,Data Display Link,Sends audio information to an eye display.
+CYBERAUDIO,OPTION,Sound Editing,Filters out background noise to isolate one conversation.
+CYBERAUDIO,OPTION,Tight-Beam Radio,Line-of-sight radio that is nearly impossible to intercept.
+CYBERAUDIO,OPTION,Voice Stress Analyzer,Detects stress in a speaker's voice; useful for spotting lies.
+CYBERAUDIO,OPTION,Internal Music Player,Plays music directly in the ear.
+CYBERAUDIO,OPTION,Wideband Scanner,Listens to all radio frequencies.
+CYBERFOOT,,Anchoring Feet,Feet that lock to the ground for stability.
+CYBERFOOT,,Silent Foot,A padded foot that moves without a sound.
+CYBERFOOT,,Grip Foot,Prehensile toes that grip like hands for climbing.
+CYBERFOOT,,Skate Foot,Built-in wheels for high-speed skating.
+CYBERFOOT,,Spike Heel,A retractable heel spike for lethal kicks.
+CYBERFOOT,,Standard Cyberfoot,A replacement foot that looks normal.
+CYBERFOOT,,Talon Foot,Clawed toes for kicking.
+CYBERFOOT,,Tool Foot,Toes that hide small tools.
+CYBERFOOT,,Web Foot,Webbed feet for faster swimming.
+CYBERHAND,,Buzzsaw Hand,The hand opens to reveal a spinning blade.
+CYBERHAND,,Custom Cyberhand,A made-to-order replacement hand.
+CYBERHAND,,Webbed Hand,Webbed fingers for swimming that also give a clawed strike.
+CYBERHAND,,Grapple Hand,The hand fires on a rocket-propelled line for climbing.
+CYBERHAND,,Hammer Hand,A piston-driven fist for crushing blows.
+CYBERHAND,,Independent Cyberhand,A detachable hand that can crawl around and grip things on its own.
+CYBERHAND,,Medical Cyberhand,A hand with a built-in scalpel; injector; stapler and probes.
+CYBERHAND,,Modular Hand,A hand with swappable tools: injector; garrote; small blade or lockpick.
+CYBERHAND,,Ripper Hand,A hand with retractable finger blades.
+CYBERHAND,,Spike Hand,A hand that extends a piercing spike.
+CYBERHAND,,Standard Cyberhand,A replacement hand that looks normal.
+CYBERHAND,,Tool Hand,Fingers that hide small tools.
+CYBERHAND,OPTION,Finger Injector,A finger-mounted air injector that delivers a few doses.
+CYBERHAND,OPTION,Pen Finger,A finger that writes like a pen.
+CYBERHAND,OPTION,Hand Covering,Cosmetic skin or shell for a cyberhand.
+CYBERHAND,OPTION,Finger Dart Gun,A finger that fires darts.
+CYBERHAND,OPTION,Finger Pistol,A single-shot or two-shot gun built into a finger.
+CYBERHAND,OPTION,Extension Hand,The hand extends on a telescoping arm.
+CYBERHAND,OPTION,Finger Bomb,A detachable finger that explodes.
+CYBERHAND,OPTION,Finger Sprayer,A finger that sprays irritant.
+CYBERHAND,OPTION,Flare Finger,A finger that fires a signal flare.
+CYBERHAND,OPTION,Flash Finger,A finger that emits a blinding flash.
+CYBERHAND,OPTION,Flesh Mount,Lets cyber-fingers be attached to a natural hand.
+CYBERHAND,OPTION,IR/UV Flashlight,A finger light that shines in infrared or ultraviolet.
+CYBERHAND,OPTION,Laser Pointer,A finger laser pointer.
+CYBERHAND,OPTION,Light Pen,A finger stylus for touchscreens.
+CYBERHAND,OPTION,Lighter Finger,A finger with a lighter.
+CYBERHAND,OPTION,Lockpick Finger,A finger with lockpicks.
+CYBERHAND,OPTION,Mini Light,A small finger flashlight.
+CYBERHAND,OPTION,Parabolic Microphone,A hand-mounted directional microphone.
+CYBERHAND,OPTION,Probe Link,A finger plug for connecting to machines.
+CYBERHAND,OPTION,Quick-Change Mount,A mount for swapping hands; feet or fingers in seconds.
+CYBERHAND,OPTION,Grenade Finger,A self-propelled finger grenade.
+CYBERHAND,OPTION,Finger Compartment,A tiny hidden storage space in a finger.
+CYBERHAND,OPTION,Tentacle Fingers,Flexible tentacle fingers; some versions can extend.
+CYBERHAND,OPTION,Tracking Device,A finger that plants tracking bugs.
+CYBERHAND,OPTION,Finger Camera,A video camera in the hand.
+CYBERHAND,OPTION,Wirecutters,Fingers that cut wire.
+CYBERLIMB,,Biomechanical Limb,A part-flesh; part-machine arm or leg that is less vulnerable to electronic disruption.
+CYBERLIMB,,Sprinter Legs,Cyber-legs built for speed and agility.
+CYBERLIMB,,Early-Model Limb,An old; clunky cyber-arm or leg that slows the user down.
+CYBERLIMB,,Crystal-Composite Limb,An arm or leg made from a tough crystalline composite.
+CYBERLIMB,,Designer Legs,Luxury cyber-legs designed for beauty.
+CYBERLIMB,,Budget Limb,A cheap; strong but unreliable arm or leg that may fail.
+CYBERLIMB,,Standard Cyberlimb,A replacement arm or leg with space for upgrades.
+CYBERLIMB,,Oversized Arm,A massive arm with huge strength and armor but awkward to use.
+CYBERLIMB,,Tentacle Arm,A cluster of tentacles in place of an arm; some versions can extend.
+CYBERLIMB,BUILTIN,Audio/Video Recorder,Records from the user's eyes; ears or external devices.
+CYBERLIMB,BUILTIN,Arm Pillow,An inflatable pillow stored in the arm.
+CYBERLIMB,BUILTIN,Built-in Cyberdeck,A computer for hacking built into the arm; with or without wireless.
+CYBERLIMB,BUILTIN,Cutting Torch,A torch that can cut through armor.
+CYBERLIMB,BUILTIN,Palm Light,A light built into the palm.
+CYBERLIMB,BUILTIN,Stabilized Targeting,Arm stabilizers that let the user shoot accurately while moving.
+CYBERLIMB,BUILTIN,Digital Recorder,Records data to removable chips.
+CYBERLIMB,BUILTIN,Hidden Holster,A concealed compartment that holds a weapon.
+CYBERLIMB,BUILTIN,Freezer Spray,A short-range spray of supercooled gas.
+CYBERLIMB,BUILTIN,Screen Readout,A display screen in the arm.
+CYBERLIMB,BUILTIN,Laser Microphone,A laser that picks up conversations from vibrating windows.
+CYBERLIMB,BUILTIN,Magnetic Hands and Feet,Magnets for gripping metal surfaces in zero gravity.
+CYBERLIMB,BUILTIN,Micromanipulators,Tiny arms for detailed repair work.
+CYBERLIMB,BUILTIN,Pop-Up Camera,A camera that pops out of the arm.
+CYBERLIMB,BUILTIN,Quickdraw Holster,A holster that snaps a pistol into the hand.
+CYBERLIMB,BUILTIN,Weapon Link Plate,A palm plate that links the user to a smart weapon.
+CYBERLIMB,BUILTIN,Storage Space,A small locking compartment in the limb.
+CYBERLIMB,BUILTIN,Tech Scanner,A scanner that diagnoses faults in machines.
+CYBERLIMB,BUILTIN,Reel Antenna,A long reel antenna for radio range.
+CYBERLIMB,BUILTIN,Wrist TV,A small television screen in the arm.
+CYBERLIMB,BUILTIN,Winch,A built-in cable winch that can pull heavy loads.
+CYBERLIMB,OPTION,Rotating Joints,Joints that spin 360 degrees.
+CYBERLIMB,OPTION,Armor Covering,An armored shell for a limb.
+CYBERLIMB,OPTION,Extra Arm Mount,A shoulder mount for additional arms.
+CYBERLIMB,OPTION,Bar Leg,A leg with a built-in drinks bar.
+CYBERLIMB,OPTION,Double-Jointed Limbs,Extra joint flexibility for grappling and escaping.
+CYBERLIMB,OPTION,Extending Legs,Legs that change the user's height.
+CYBERLIMB,OPTION,Twist Joints,Joints with an extra range of motion.
+CYBERLIMB,OPTION,Flesh Covering,Real-looking tissue over the limb.
+CYBERLIMB,OPTION,Gas Jet,A jet that sprays gas.
+CYBERLIMB,OPTION,Hydraulic Rams,Pistons that greatly increase striking and crushing power.
+CYBERLIMB,OPTION,Leg Boosters,Boosters for long jumps.
+CYBERLIMB,OPTION,Weapon Link,Connects a pop-up gun to the user's targeting.
+CYBERLIMB,OPTION,Locking Joints,Joints that lock rigid in place.
+CYBERLIMB,OPTION,EMP Shielding,Protects the limb from electromagnetic pulses.
+CYBERLIMB,OPTION,Plastic Covering,A colored or transparent plastic shell.
+CYBERLIMB,OPTION,Pop-Up Needle Gun,A concealed gun that fires needles.
+CYBERLIMB,OPTION,Quick-Change Mount,Lets the user swap whole limbs in seconds.
+CYBERLIMB,OPTION,Realistic Skin,Synthetic skin that makes the limb look natural.
+CYBERLIMB,OPTION,Reinforced Joints,Strengthened joints for durability.
+CYBERLIMB,OPTION,Sectional Mount,A mount for hands and feet.
+CYBERLIMB,OPTION,Jump Legs,Legs built for speed and huge leaps.
+CYBERLIMB,OPTION,Spiked Covering,A spiky shell for grappling damage.
+CYBERLIMB,OPTION,Chrome Covering,A high-gloss metal finish.
+CYBERLIMB,OPTION,Shock Grip,A grip that delivers an electric shock.
+CYBERLIMB,OPTION,Tentacle Sheath,Hides tentacles inside a normal-looking arm.
+CYBERLIMB,OPTION,Remote Crawler Hand,A detachable hand for spying.
+CYBERLIMB,OPTION,Thickened Muscle,Synthetic muscle that adds strength and leaping.
+CYBERLIMB,WEAPON,Laser,A shoulder-mounted laser.
+CYBERLIMB,WEAPON,Flamethrower,A flamethrower in the arm.
+CYBERLIMB,WEAPON,Grenade Launcher,A single-shot grenade launcher.
+CYBERLIMB,WEAPON,Micro-Missile Launcher,Fires small missiles.
+CYBERLIMB,WEAPON,Pop-Up Gun,A gun hidden in the arm or leg.
+CYBERLIMB,WEAPON,Weapon Mount,Mounts an external weapon with a neural link.
+CYBERNETIC SYSTEM,OPTION,Radiation Shielding,Shields implants from radiation.
+CYBERNETIC SYSTEM,OPTION,Etched Design,Artwork engraved into cyberware.
+CYBERNETIC SYSTEM,OPTION,Implant Lighting,Programmable lights built into cyberware.
+CYBERNETIC SYSTEM,OPTION,Waterproofing,Makes implants watertight.
+CYBERNETIC SYSTEM,OPTION,Deep-Water Sealing,Protects implants at extreme depths.
+CYBEROPTIC,,Cybereye,A replacement eye with space for upgrades; available in budget; biomechanical and standard versions.
+CYBEROPTIC,,Bug Eye,A large compound eye with extra space for upgrades.
+CYBEROPTIC,,Single Lens Eye,A single wide lens replacing both eyes.
+CYBEROPTIC,,Third Eye,An extra eye mounted on the forehead.
+CYBEROPTIC,,Early-Model Eye,An old eye that sharpens perception but looks ugly.
+CYBEROPTIC,,Remote Eye,An eye that can be removed and still transmit what it sees.
+CYBEROPTIC,OPTION,Anti-Dazzle,Protects against blinding light and lasers.
+CYBEROPTIC,OPTION,Color Shift,Changes eye color for fashion.
+CYBEROPTIC,OPTION,Compass,A compass in the field of vision.
+CYBEROPTIC,OPTION,Eye Dart Gun,A dart gun inside the eye.
+CYBEROPTIC,OPTION,Eye Camera,Takes still photos.
+CYBEROPTIC,OPTION,Motion Prediction,Tracks movements to anticipate an opponent's attacks.
+CYBEROPTIC,OPTION,Dive Lenses,Protective lenses for underwater vision.
+CYBEROPTIC,OPTION,Image Enhancement,Sharpens vision for spotting details.
+CYBEROPTIC,OPTION,Infrared,Sees heat in total darkness.
+CYBEROPTIC,OPTION,Permanent Zoom,Constant long-distance vision.
+CYBEROPTIC,OPTION,Laser Communicator,Sends messages by laser; can also dazzle.
+CYBEROPTIC,OPTION,Live Feed,Broadcasts what the eye sees.
+CYBEROPTIC,OPTION,Low-Light,Sees in near darkness.
+CYBEROPTIC,OPTION,Micro-Optics,Microscope vision.
+CYBEROPTIC,OPTION,Video Recorder,Records video.
+CYBEROPTIC,OPTION,Dual-Focus Pupils,See clearly through the surface of water.
+CYBEROPTIC,OPTION,Optical Interface,A data plug behind the eye.
+CYBEROPTIC,OPTION,Targeting Scope,Improves aim with smart weapons.
+CYBEROPTIC,OPTION,Tear Gas Sprayer,Sprays tear gas from the eye.
+CYBEROPTIC,OPTION,Telescopic Vision,Zoom vision.
+CYBEROPTIC,OPTION,Thermograph,Reads heat patterns and temperatures.
+CYBEROPTIC,OPTION,Heads-Up Display,Shows messages and data in vision.
+CYBEROPTIC,OPTION,Ultraviolet,Sees by ultraviolet light.
+CYBEROPTIC,OPTION,Vacuum-Proof Eye,An eye that works in vacuum.
+CYBEROPTIC,OPTION,Visible Eye Display,The eye displays pictures or video that other people can see.
+CYBEROPTIC,OPTION,Video Transmitter,Sends live video.
+CYBEROPTIC,OPTION,Video Receiver,Receives video feeds.
+CYBERVOCAL,,Voice Amplifier,A voice box for special effects and performance.
+CYBERVOCAL,,Replacement Voice Box,An artificial voice box with space for upgrades.
+CYBERVOCAL,OPTION,Voice Altering,Changes the voice to a different identity.
+CYBERVOCAL,OPTION,Throat Armor,Armors the throat.
+CYBERVOCAL,OPTION,Voice Scrambler,Scrambles the voice to avoid identification.
+CYBERVOCAL,OPTION,Silver Tongue,Smooths speech to be more persuasive.
+CYBERVOCAL,OPTION,Subsonic Voice,Speaks at frequencies only special ears can hear.
+CYBERVOCAL,OPTION,Voice Mimic,Imitates recorded voices and sounds.
+CYBERVOCAL,OPTION,Volume Control,Ranges from a whisper to a deafening shout.
+CYBERWEAPON,,Knuckle Plates,Reinforced knuckles for punching.
+CYBERWEAPON,,Glass Blades,Retractable blades of hard glass that cut through armor but can shatter.
+CYBERWEAPON,,Arc Thrower,Fires electric arcs.
+CYBERWEAPON,,Bone Spike,A spike that grows out of the forearm.
+CYBERWEAPON,,Chain Blade,A hand blade with a moving chain edge.
+CYBERWEAPON,,Throat Serpent,A mechanical snake hidden in the throat that strikes from the mouth.
+CYBERWEAPON,,Venom Spitting Fangs,Fangs that spit poison a short distance.
+CYBERWEAPON,,Fangs,Elongated teeth for biting; some retractable.
+CYBERWEAPON,,Shark Teeth,Rows of shark-like teeth.
+CYBERWEAPON,,Flashbulb,A blinding flash implant.
+CYBERWEAPON,,Knuckle Shocker,Delivers an electric shock with a punch.
+CYBERWEAPON,,Palm Gun,A single-shot gun in the palm.
+CYBERWEAPON,,Hollow Claws,Claws that inject poison.
+CYBERWEAPON,,Venom Hand,A hand that injects drugs.
+CYBERWEAPON,,Mace Hand,A hand that turns into a spiked mace.
+CYBERWEAPON,,Mandibles,Insect-like jaws.
+CYBERWEAPON,,Ceramic Teeth,Hard ceramic teeth.
+CYBERWEAPON,,Pop-Up Crossbow,A hidden crossbow in the arm.
+CYBERWEAPON,,Power Jaw,Stronger jaw muscles for crushing bites.
+CYBERWEAPON,,Finger Blades,Short retractable blades under the fingernails.
+CYBERWEAPON,,Fingernail Scratchers,Sharp fingernails.
+CYBERWEAPON,,Monofilament Whip,An ultra-thin cutting wire whip.
+CYBERWEAPON,,Finger Stinger,A finger needle that injects drugs.
+CYBERWEAPON,,Dart Launcher,Fires small darts.
+CYBERWEAPON,,Forearm Claws,Long retractable claws from the knuckles.
+EXOTIC BODYSCULPT,,Bear Form,Transforms the user into a bear-like humanoid.
+EXOTIC BODYSCULPT,,Big Cat Form,Transforms the user into a feline humanoid with fur; claws; tail and animal legs.
+EXOTIC BODYSCULPT,,Dragon Form,Transforms the user into a reptilian dragon humanoid.
+EXOTIC BODYSCULPT,,Dwarf Form,Shorter and stockier body.
+EXOTIC BODYSCULPT,,Elf Form,Pointed ears and delicate features.
+EXOTIC BODYSCULPT,,Fish Form,Gills; webbing and scaled skin.
+EXOTIC BODYSCULPT,,Insect Form,A bug-like body with mandibles and an exoskeleton.
+EXOTIC BODYSCULPT,,Cat Features,Slit eyes; pointed ears; tail and claws.
+EXOTIC BODYSCULPT,,Wolf Form,Wolf-like features ranging from subtle to fully lupine.
+EXOTIC BODYSCULPT,,Merfolk Form,A fish tail and gills for underwater living.
+EXOTIC BODYSCULPT,,Orc Form,Broad features; long arms and tusks.
+EXOTIC BODYSCULPT,,Rabbit Features,Rabbit ears and tail.
+EXOTIC BODYSCULPT,,Reptile Features,Scaled skin; forked tongue and fangs.
+EXOTIC BODYSCULPT,,Rodent Features,Large ears and eyes.
+EXOTIC BODYSCULPT,,Shark Form,A shark-like humanoid built for the sea.
+EXOTIC BODYSCULPT,,Superhuman Form,An idealized physical form.
+EXOTIC BODYSCULPT,,Troll Form,A large; tusked body.
+EXOTIC BODYSCULPT,OPTION,Armored Hide,Thick armored skin.
+EXOTIC BODYSCULPT,OPTION,Combat Tail,A muscular tail for striking.
+EXOTIC BODYSCULPT,OPTION,Animal Legs,Legs with an extra joint like a dog or cat.
+EXOTIC BODYSCULPT,OPTION,Exoskeleton,A hard outer shell.
+EXOTIC BODYSCULPT,OPTION,Frame Alteration,Changes body size.
+EXOTIC BODYSCULPT,OPTION,Fur or Scales,Changes the skin texture.
+EXOTIC BODYSCULPT,OPTION,Heavy Scales,Armored scales.
+EXOTIC BODYSCULPT,OPTION,Facial Modification,Changes facial features.
+EXOTIC BODYSCULPT,OPTION,Mandibles,Grasping jaws.
+EXOTIC BODYSCULPT,OPTION,Muzzle,An animal snout.
+EXOTIC BODYSCULPT,OPTION,Claws,Natural or retractable claws.
+EXOTIC BODYSCULPT,OPTION,Fangs,Natural fangs.
+EXOTIC BODYSCULPT,OPTION,Tail,A tail; from a short fluffy one to a long mobile one.
+EXOTIC BODYSCULPT,OPTION,Speed Grafts,Faster legs.
+EXOTIC BODYSCULPT,OPTION,Stinger Tail,A tail with a poison stinger.
+FASHIONWARE,,Biomonitor,Displays the user's vital signs.
+FASHIONWARE,,Color-Shifting Skin,Skin that changes color or pattern.
+FASHIONWARE,,Logo Tattoo,A tattoo showing a logo.
+FASHIONWARE,,Mood Skin,Skin that changes color with emotion.
+FASHIONWARE,,Transparent Skin,See-through skin.
+FASHIONWARE,,Kill Counter,A small display that counts kills.
+FASHIONWARE,,Smart Nails,Fingernails that change color or pattern.
+FASHIONWARE,,Light Tattoo,A glowing tattoo.
+FASHIONWARE,,Screen Skin,Skin that acts as a video screen.
+FASHIONWARE,,Broadcasting Biomonitor,Transmits the user's vital signs.
+FASHIONWARE,,Color-Changing Contacts,Contact lenses that change eye color.
+FASHIONWARE,,Skin Watch,A watch under the skin.
+FASHIONWARE,,Synthetic Skin,Artificial skin that changes color or pattern; with chips for storing designs.
+FASHIONWARE,,Tech Hair,Artificial hair that glows or changes color.
+FULL CONVERSION,,Hazard Body,A full robotic body built for dangerous environments.
+FULL CONVERSION,,Netrunner Body,A full robotic body optimized for hacking.
+FULL CONVERSION,,Mars Body,A full robotic body built for Martian conditions.
+FULL CONVERSION,,Basic Robotic Body,A standard full-body conversion.
+FULL CONVERSION,,Underwater Body,A full robotic body built for deep-sea work.
+FULL CONVERSION,,Power Armor Body,A massive armored full-body conversion.
+FULL CONVERSION,,Firefighter Body,A full robotic body built for firefighting.
+FULL CONVERSION,,Space Body,A full robotic body built for space work.
+FULL CONVERSION,,Military Body,A heavily armed and armored full-body conversion.
+FULL CONVERSION,,Stealth Body,A full robotic body built for covert operations.
+FULL CONVERSION,,Security Body,A full robotic body built for security work.
+FULL CONVERSION,,Human-Looking Body,A full robotic body that passes as human.
+FULL CONVERSION,,Medical Body,A full robotic body built for emergency medicine.
+FULL CONVERSION,,Spider Body,A many-legged scouting body.
+FULL CONVERSION,,Industrial Body,A heavy-lifting full-body conversion.
+FULL CONVERSION,,Pilot Body,A full robotic body built for flying vehicles.
+FULL CONVERSION,OPTION,Power Boost,Overclocked muscles for more strength.
+FULL CONVERSION,OPTION,Shock Skin,An electrified outer skin.
+FULL CONVERSION,OPTION,Increased Strength,More lifting and striking power.
+FULL CONVERSION,OPTION,Increased Speed,Faster movement.
+FULL CONVERSION,OPTION,Increased Reflexes,Faster reactions.
+FULL CONVERSION,OPTION,Increased Durability,More resistance to damage.
+FULL CONVERSION,OPTION,Increased Armor,Thicker armor.
+FULL CONVERSION,OPTION,Swappable Brain Pod,The brain can be moved between bodies.
+FULL CONVERSION,OPTION,Longevity Module,Extends the body's lifespan.
+FULL CONVERSION,OPTION,Weapon Mounts,Mounts for heavy weapons.
+FULL CONVERSION,OPTION,Radiation Shielding,Shielding against radiation.
+FULL CONVERSION,OPTION,Custom Styling,Custom appearance for the body.
+IMPLANT,,Adrenal Booster,Boosts reaction speed for a short time.
+IMPLANT,,Audio/Video Recorder,Records what the user sees and hears.
+IMPLANT,,Autoinjector,Automatically injects drugs.
+IMPLANT,,Enhanced Heart,A heart that boosts endurance.
+IMPLANT,,Vein Clips,Clips that seal blood vessels during injury.
+IMPLANT,,Alcohol Filter,Reduces drunkenness.
+IMPLANT,,Camouflage Skin,Skin that blends into surroundings.
+IMPLANT,,Chemical Analyzer,Identifies chemicals.
+IMPLANT,,Contraceptive Implant,Long-term birth control.
+IMPLANT,,Cyber Lung,An artificial lung.
+IMPLANT,,Backup Heart,A second heart that keeps the user alive.
+IMPLANT,,Digital Recorder,Records digital data.
+IMPLANT,,Seismic Sensor,Senses ground vibrations.
+IMPLANT,,Internal Frame,An internal skeleton for strength.
+IMPLANT,,Environment Monitor,Detects changes in air pressure and air quality.
+IMPLANT,,Advanced Lungs,Lungs for holding breath at depth.
+IMPLANT,,Eye Color Control,Changes eye color.
+IMPLANT,,Face Changer,Changes facial features.
+IMPLANT,,Endorphin Trigger,Releases painkillers when injured.
+IMPLANT,,Body Valves,Seal body openings in vacuum.
+IMPLANT,,Flashlight,A light in the body.
+IMPLANT,,Strobe,A blinding strobe.
+IMPLANT,,GPS Module,Tracks the user's location; optionally with a screen.
+IMPLANT,,Gills,Breathes underwater.
+IMPLANT,,Gyro Stabilizer,Improves balance.
+IMPLANT,,Air Supply,An internal air supply.
+IMPLANT,,Body Monitor,Monitors health and assists first aid.
+IMPLANT,,Cell Phone,An implanted phone.
+IMPLANT,,Sexual Implant,Enhances sexual performance.
+IMPLANT,,Sonar,Detects objects underwater.
+IMPLANT,,Emergency Medkit,An internal medical kit.
+IMPLANT,,Motion Detector,Senses nearby movement.
+IMPLANT,,Nasal Filters,Filters gases and fumes.
+IMPLANT,,Ear Valve,Equalizes ear pressure.
+IMPLANT,,Eye Shield,An armored visor over the eyes.
+IMPLANT,,Pacemaker,Boosts heart function for speed and strength.
+IMPLANT,,Poison Gland,Produces poison.
+IMPLANT,,Poison Sac,Stores poison.
+IMPLANT,,Radar,Detects objects by radar.
+IMPLANT,,Radiation Detector,Detects radiation.
+IMPLANT,,Rebreather,Holds breath longer.
+IMPLANT,,Retractable Needle,A hidden needle.
+IMPLANT,,Hidden Pocket,A pocket under the skin.
+IMPLANT,,Subdermal Screen,A screen under the skin.
+IMPLANT,,Memory Storage,Internal data storage.
+IMPLANT,,Cyber Liver,A liver that filters toxins.
+IMPLANT,,Music Player,Plays music internally.
+IMPLANT,,Data Storage,Stores data in the body.
+IMPLANT,,Data Access Link,Connects to internal data storage.
+IMPLANT,,Body Computer,A computer in the body.
+IMPLANT,SUBDERMAL ARMOR,Subdermal Armor,Armor plates under the skin of the torso or skull; from light grades to heavy.
+LINEAR FRAMES,,Exoskeleton,An external frame for strength.
+LINEAR FRAMES,,Internal Frame,An internal frame for strength.
+NEURALWARE,,Cortical Implant,Enhances memory.
+NEURALWARE,,Hidden Neural Implant,A concealed neural implant.
+NEURALWARE,,Neural Implant,Connects the brain to devices.
+NEURALWARE,,Neural Processor,The base system for neural implants.
+NEURALWARE,OPTION,Heart Restarter,Restarts the heart if it stops.
+NEURALWARE,OPTION,Reflex Enhancer,Improves reflexes.
+NEURALWARE,OPTION,Sensory Recorder,Records and plays back sensory experiences.
+NEURALWARE,OPTION,Detection Computer,Detects threats.
+NEURALWARE,OPTION,Computer Link,Connects to a computer.
+NEURALWARE,OPTION,Terminal Link,Connects to data terminals.
+NEURALWARE,OPTION,Echolocation,Sees by sound.
+NEURALWARE,OPTION,Interface Plugs,Connects to machines.
+NEURALWARE,OPTION,Reflex Booster,Increases reaction speed.
+NEURALWARE,OPTION,Interface Cables,Flexible connection cables.
+NEURALWARE,OPTION,Sniper Locator,Locates snipers by sound.
+NEURALWARE,OPTION,Machine Link,Controls machines.
+NEURALWARE,OPTION,Skin Contacts,Connects to devices through the skin.
+NEURALWARE,OPTION,Chip Link,Connects to chips.
+NEURALWARE,OPTION,Neural Radio,Sends and receives messages.
+NEURALWARE,OPTION,Enhanced Smell,Improves smell.
+NEURALWARE,OPTION,Pain Editor,Blocks pain.
+NEURALWARE,OPTION,Speedware,A short burst of extreme speed.
+NEURALWARE,OPTION,Weapon Link,Connects to smart weapons.
+NEURALWARE,OPTION,Enhanced Touch,Improves touch.
+NEURALWARE,OPTION,Enhanced Taste,Improves taste.
+NEURALWARE,OPTION,Universal Link,Connects to anything.
+NEURALWARE,OPTION,Vehicle Link,Controls vehicles.
+NEURALWARE,OPTION,Pleasure Stimulator,Stimulates pleasure centers.

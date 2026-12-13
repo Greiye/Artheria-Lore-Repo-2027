@@ -1,0 +1,594 @@
+category,name,function
+ARMOR/CLOTHING,Coveralls,Durable one-piece work suit.
+ARMOR/CLOTHING,Armor Inserts,Slip-in plates that harden one area of existing armor.
+ARMOR/CLOTHING,Armored Fur Hat,A fur hat with a hidden ballistic liner.
+ARMOR/CLOTHING,Armored Stockings,Sheer legwear woven with protective fiber.
+ARMOR/CLOTHING,Battle Gauntlets,Heavy gloves that carry the same weapons and tools as a cyber-arm; no surgery required.
+ARMOR/CLOTHING,Stealth Armor Suit,Light sound-dampening armor with a short life-support supply that hides the wearer from radar.
+ARMOR/CLOTHING,Ballistic Mesh Overlay,A mesh layer worn over a bodysuit for extra protection.
+ARMOR/CLOTHING,Designer Gloves,Luxury gloves.
+ARMOR/CLOTHING,Fashion Contact Lenses,Cosmetic lenses in styles from business to street flash.
+ARMOR/CLOTHING,Shock Clothing,Shirts; jackets or jumpsuits that zap anyone who grabs the wearer; some lined with armor; battery powered.
+ARMOR/CLOTHING,Door Gunner's Vest,A heavy front-and-back vest built for gunners firing from open vehicle doors.
+ARMOR/CLOTHING,Duster Coat,A long frontier-style coat.
+ARMOR/CLOTHING,Light-Panel Cloak,An armored full-length cloak covered in glowing display panels.
+ARMOR/CLOTHING,Designer Jeans,Expensive brand-label jeans.
+ARMOR/CLOTHING,Wool Sweater,A heavy real-wool sweater.
+ARMOR/CLOTHING,Powered Soft Shell,A flexible armored suit with a built-in strength frame that runs for two days.
+ARMOR/CLOTHING,Flak Pants,Padded ballistic pants.
+ARMOR/CLOTHING,Flak Vest,A padded ballistic vest.
+ARMOR/CLOTHING,Fashion Footwear,Shoes and boots in styles from business to street flash.
+ARMOR/CLOTHING,Bolt-On Plates,Rigid armor plates strapped over one body area.
+ARMOR/CLOTHING,Arctic Combat Gear,Self-heating cold-weather military clothing rated for extreme cold.
+ARMOR/CLOTHING,Gas-Proof Designer Helmet,A stylish armored helmet that filters gas; some include smart goggles.
+ARMOR/CLOTHING,Sneak Suit,Armored clothing that blurs the wearer's outline so they are hard to notice; space versions carry air.
+ARMOR/CLOTHING,Armored Casualwear,Ordinary-looking T-shirts; denim jackets and jeans lined with ballistic fiber.
+ARMOR/CLOTHING,Thermal Cloak,A cloak that hides the wearer's body heat from infrared sensors.
+ARMOR/CLOTHING,Fashion Glasses,Eyeglasses in styles from business to street flash.
+ARMOR/CLOTHING,Armor Jacket,A ballistic jacket covering torso and arms; available in light; medium and heavy grades.
+ARMOR/CLOTHING,Heavy Leather,Thick leather jacket and pants with light protection.
+ARMOR/CLOTHING,Western Wear Line,Frontier-themed hats; dusters; boots; gun belts and skirts.
+ARMOR/CLOTHING,Info Helmet,An armored helmet with a two-way radio and optional sensors.
+ARMOR/CLOTHING,IR Camouflage Clothing,Garments that mask body heat from infrared sensors.
+ARMOR/CLOTHING,IR Belt-Buckle Light,An infrared flashlight hidden in a belt buckle.
+ARMOR/CLOTHING,IR Poncho,A poncho that masks body heat.
+ARMOR/CLOTHING,Fashion Jacket,Jackets in styles from business to street flash.
+ARMOR/CLOTHING,Jewelry,Rings; necklaces and statement pieces in any size.
+ARMOR/CLOTHING,Kevlar Shirt or Vest,Light ballistic undergarment.
+ARMOR/CLOTHING,Armored Coveralls,Work coveralls with full-body ballistic lining.
+ARMOR/CLOTHING,Light-Enhancing Mirrorshades,Mirrored glasses with anti-glare and infrared vision.
+ARMOR/CLOTHING,Mesh Body Armor,Flexible mesh armor for upper or lower body.
+ARMOR/CLOTHING,Strength Frame,A worn exoskeleton that greatly increases strength but slows reactions.
+ARMOR/CLOTHING,Military Personal Armor,Issue T-shirts; jackets and vests in graded protection.
+ARMOR/CLOTHING,Combat Helmet,A military helmet with face shield; navigation and computer assistance.
+ARMOR/CLOTHING,Enhanced Combat Helmet,A top-tier helmet with armored visor; zoom optics and targeting.
+ARMOR/CLOTHING,Adaptive Camouflage Suit,Armor that shifts its pattern to match the surroundings.
+ARMOR/CLOTHING,Chameleon Suit,Clothing and helmet that blend almost perfectly into the background.
+ARMOR/CLOTHING,Riot Armor,Heavy armor for crowd-control officers.
+ARMOR/CLOTHING,Combat Medic Armor,Armor with built-in medical aids for treating wounded under fire.
+ARMOR/CLOTHING,Metal Armor Suit,Full-body metal armor.
+ARMOR/CLOTHING,Military Assault Armor,Sealed armor with chemical protection; radio; gas mask and night vision; optional air tank.
+ARMOR/CLOTHING,Fashion Mirrorshades,Mirrored sunglasses in styles from business to street flash.
+ARMOR/CLOTHING,Motocross Armor,Padded off-road riding armor.
+ARMOR/CLOTHING,Motorcycle Gear,Helmet; jacket; pants and armored jacket for riders.
+ARMOR/CLOTHING,Naval Armor,Buoyant armor for sea operations.
+ARMOR/CLOTHING,Nomad Gloves,Tough padded road gloves.
+ARMOR/CLOTHING,Video Clothing,Jackets and skirts whose fabric plays video.
+ARMOR/CLOTHING,Nylon Helmet,A lightweight ballistic helmet.
+ARMOR/CLOTHING,Fashion Pants,Pants in styles from business to street flash.
+ARMOR/CLOTHING,Patrol Armor,Police-grade full armor; optionally reinforced with alloy plates.
+ARMOR/CLOTHING,Armored Boots,Boots that protect feet and ankles.
+ARMOR/CLOTHING,Police Shield,A handheld protective shield; riot versions add a blinding strobe.
+ARMOR/CLOTHING,Police Helmets,Paramedic; patrol; riot and traffic helmets with radio; lights and optional targeting; camera or air supply.
+ARMOR/CLOTHING,Helmet Liner,A protective insert for hats and helmets.
+ARMOR/CLOTHING,Powered Inline Skates,Motorized skates for high-speed street travel.
+ARMOR/CLOTHING,Polymer Boots,Rubberized waterproof boots; some with hidden compartments.
+ARMOR/CLOTHING,Skate Attachments,Hydraulic or snap-on skates that attach to boots.
+ARMOR/CLOTHING,Skintight Bodysuit,A thin form-fitting armor layer.
+ARMOR/CLOTHING,Smart Helmet,A helmet with built-in night vision; infrared; targeting and comms.
+ARMOR/CLOTHING,Smart Goggles,Goggles with slots for vision upgrades and a smart-weapon link.
+ARMOR/CLOTHING,Socialite Armor,Formal wear with discreet armor lining.
+ARMOR/CLOTHING,Armored Greatcoat,A military winter greatcoat with armor.
+ARMOR/CLOTHING,Fireproof Suit,A firefighting suit with air supply that survives intense heat for a short time.
+ARMOR/CLOTHING,Field Armor,Military armor that seals airtight in seconds; optional inserts.
+ARMOR/CLOTHING,Cooling Vest,Regulates body temperature in heat.
+ARMOR/CLOTHING,Tactical Nylon Helmet,A helmet with binoculars; radio; vision filters; gas mask and optional targeting.
+ARMOR/CLOTHING,Steel Helmet,A plain metal helmet.
+ARMOR/CLOTHING,Executive Wear Line,Luxury business clothing; capes; ties and armored opera cloaks and topcoats.
+ARMOR/CLOTHING,Fashion Tops,Shirts in styles from business to street flash.
+ARMOR/CLOTHING,Utility Wear Line,Basic everyday clothing; armored trenchcoats; jackets; pads and utility belts.
+BRAINDANCE,Recorded Experience Chip,A chip holding a recorded sensory experience.
+BRAINDANCE,Experience Player,Plays recorded sensory experiences in the user's mind.
+BRAINDANCE,Experience Recorder,Records everything the wearer sees; hears and feels.
+BRAINDANCE,Experience Vending Machine,A public kiosk that sells recorded experiences.
+COMMUNICATION,Communications Case,A briefcase holding a full comms suite; optionally shortwave.
+COMMUNICATION,Satellite Uplink Pack,A backpack satellite link for remote communication.
+COMMUNICATION,Car Fax,An in-vehicle fax and messaging unit.
+COMMUNICATION,Cell Phone,A standard or miniature mobile phone.
+COMMUNICATION,Public Net Terminal Time,Paid access to a public data terminal.
+COMMUNICATION,Video Phone,Laptop or wall-mounted video phone.
+COMMUNICATION,Family Radio Set,Short-range radios for family contact.
+COMMUNICATION,Portable Fax,A battery fax machine.
+COMMUNICATION,Fiber-Optic Cable,High-speed data cable.
+COMMUNICATION,Cable Junctions,Connectors for joining fiber cables.
+COMMUNICATION,Laser Beam Comm,A line-of-sight laser communicator.
+COMMUNICATION,Bone-Conduction Radio,A radio worn behind the ear.
+COMMUNICATION,Pager,A pager and its central broadcast system.
+COMMUNICATION,Encryption Chip,Makes radio transmissions impossible to eavesdrop on.
+COMMUNICATION,News Viewer,A handheld news reader.
+COMMUNICATION,Tie Phone,A phone disguised as a necktie.
+COMMUNICATION,Office Comms Suite,A complete office phone and intercom system.
+COMMUNICATION,Pay Phone Call,A call from a public phone.
+COMMUNICATION,Personal Communicator,A short-range personal radio.
+COMMUNICATION,Pocket Radio,A pocket-sized long-range radio.
+COMMUNICATION,Postage,Physical mail service.
+COMMUNICATION,Military Radio,A rugged two-way field radio with optional encryption.
+COMMUNICATION,Signal Repeater,Boosts network signals.
+COMMUNICATION,Shortwave Radio,A used shortwave set.
+COMMUNICATION,Holographic Phone,Projects 3D images of callers; icon chips add avatars.
+COMPUTER OPTION,Chip Reader,Reads data chips.
+COMPUTER OPTION,Bug Detector Module,Software that finds bugs nearby.
+COMPUTER OPTION,Bug Jammer Module,Software that jams nearby listening devices.
+COMPUTER OPTION,Payment Module,Software for credit transactions.
+COMPUTER OPTION,Drug Analyzer Module,Identifies drugs.
+COMPUTER OPTION,Lie Detector Module,Analyzes speech for lies.
+COMPUTER OPTION,Medical Scanner Module,Assists diagnosis.
+COMPUTER OPTION,Radar Detector Module,Detects radar.
+COMPUTER OPTION,Signal Tracker Module,Tracks signals.
+COMPUTER OPTION,Tech Scanner Module,Diagnoses machine faults.
+COMPUTER OPTION,Voice Stress Module,Analyzes voice stress.
+COMPUTER OPTION,Reference Database,Expert reference libraries in increasing depth.
+COMPUTER OPTION,Extra Data Ports,Adds connection ports.
+COMPUTER OPTION,Data Shielding,Protects a computer from EMP.
+COMPUTER OPTION,Firewall Upgrade,Strengthens computer defenses.
+COMPUTER OPTION,Expert Skill Programs,Software that performs a skill at a set level.
+COMPUTER OPTION,External Memory,Extra storage.
+COMPUTER OPTION,Flexible Screen,A thin roll-up display.
+COMPUTER OPTION,Handheld Accessories,Cartridges; touchpads and drives for a handheld computer.
+COMPUTER OPTION,Hologram Driver,Connects a computer to a hologram display.
+COMPUTER OPTION,Memory Upgrade,More memory.
+COMPUTER OPTION,Modem,Cellular or fiber network modem.
+COMPUTER OPTION,Surge Protector,Protects a hacker from electrical feedback attacks.
+COMPUTER OPTION,Processor Upgrade,Faster processing.
+COMPUTER,Armored Microcomputer,A rugged pocket computer with EMP shielding.
+COMPUTER,Pocket Microcomputer,A small electronic book computer.
+COMPUTER,Handheld Computer,A personal handheld with cartridge slots.
+COMPUTER,Wearable Computer,A computer worn on the body; medical versions include scanners.
+COMPUTER,Workstation,A powerful desktop; optionally with a neural interface.
+COMPUTER,Minicomputer,A portable computer; optionally with neural interface.
+COMPUTER,Laptop,A portable laptop.
+COMPUTER,Personal Data Assistant,A handheld organizer.
+COMPUTER,Portable Workstation,An armored portable workstation; optionally with cyberdeck control.
+CYBERDECK OPTION,Auto Disconnect,Automatically disconnects the hacker when danger is detected.
+CYBERDECK OPTION,Deck Battery,Portable power for a deck.
+CYBERDECK OPTION,Dead Man's Switch,A safety switch that pulls the hacker out before lethal attacks.
+CYBERDECK OPTION,Deck Security,Thumbprint or retina locks for a deck.
+CYBERDECK OPTION,Deck Organizer,Adds pocket-computer functions.
+CYBERDECK OPTION,Diagnostic Software,Tests decks and programs.
+CYBERDECK OPTION,Memory Isolator,Separates memory to protect programs.
+CYBERDECK OPTION,Gloves and Goggles Interface,Hacking without implants; slower but immune to brain-damaging attacks.
+CYBERDECK OPTION,Hotkey Pad,A keypad interface; slower but safer.
+CYBERDECK OPTION,Reality Window,Opens a view from the net into the physical world.
+CYBERDECK OPTION,Shielded Cables,Protects the hacker from some attacks.
+CYBERDECK OPTION,Long-Range Relay,A radio relay for remote hacking.
+CYBERDECK OPTION,Session Recorder,Records a hacking session.
+CYBERFORM,Spider Drone,A small eight-legged scout robot.
+CYBERFORM,Beetle Drone,A durable armored scout robot; space versions have thrusters.
+CYBERFORM,Centipede Drone,A heavier multi-legged scout robot; space versions have thrusters.
+CYBERFORM OPTION,Neural Drone Controller,Controls drones by thought.
+DEMOLITION,Blasting Cap,Sets off explosives.
+DEMOLITION,Chemical Timer Fuse,A delay fuse.
+DEMOLITION,Detonating Cord,A cutting explosive cord.
+DEMOLITION,Detonation Wire,Wire for triggering charges.
+DEMOLITION,Detonator,Triggers explosives.
+DEMOLITION,Explosives Kit,A field demolition kit.
+DEMOLITION,Burning Fuse,A slow-burning fuse.
+DEMOLITION,Pressure Trigger,A pressure-plate trigger.
+DEMOLITION,Smart Mine Triggers,Triggers that fire on friend-or-foe; temperature; voice or weight.
+DEMOLITION,Thermite Tube,A tube of burning thermite that cuts through metal.
+DEMOLITION,Waterproof Charges,Underwater explosive charges.
+DRUGS,Pain Damper,Dulls pain for a short time.
+DRUGS,Rage Drug,Makes the user stronger; tougher and faster for a few minutes.
+DRUGS,Combat Stimulant,Boosts resistance to pain and fear for hours.
+DRUGS,Drug License,A legal permit for alcohol; tobacco and medicine.
+DRUGS,Mild Hallucinogen,Causes brief hallucinations.
+DRUGS,Focus Drug,Sharpens thinking for an hour.
+DRUGS,Cold Drug,Calms nerves and numbs empathy.
+DRUGS,Antidote Compound,Speeds healing and fights infection and poison.
+DRUGS,Drug Analyzer,Identifies drugs.
+DRUGS,Fearlessness Drug,Removes fear and boosts awareness.
+DRUGS,Euphoric Painkiller,Increases endurance and resistance to pain.
+DRUGS,Battle Drug,Boosts reflexes and toughness while reducing the effects of wounds; harms the mind.
+DRUGS,Reflex Drug,Boosts reflexes and confidence.
+DRUGS,Aphrodisiac,Euphoric and romantic effects.
+DRUGS,Speed Booster,Greatly speeds reactions for a few minutes.
+DRUGS,Endurance Drug,Increases endurance over days.
+DRUGS,Anesthetic,Blocks pain.
+DRUGS,Stabilizer Spray,Helps keep wounded patients alive.
+DRUGS,Alertness Drug,Increases awareness and confidence.
+DRUGS,Super Soldier Drug,Strengthens body and reflexes briefly.
+DRUGS,Sedative,Puts the user to sleep.
+DRUGS,Intelligence Drug,Increases intelligence and awareness.
+DRUGS,Party Drug,Euphoric and energizing.
+DRUGS,Euphoric Drink,A mild recreational drink.
+DRUGS,Truth Serum,Makes the subject answer questions truthfully.
+DRUGS,Healing Accelerant,Speeds healing but slows reflexes.
+DRUGS,Awareness Drug,Increases awareness.
+DRUGS,Stimulant,Boosts endurance or blocks wound effects.
+DRUGS,Antitoxin,Counters poison.
+DRUGS,Synthetic Stimulant,Boosts endurance briefly.
+DRUGS,Thrill Drug,A brief euphoric high.
+DRUGS,Time Dilation Drug,Makes the user feel time slowing down; speeding reactions.
+DRUGS,Trauma Drug,Helps the user survive fatal injuries.
+DRUGS,Twitch Drug,Euphoria at the cost of reflexes.
+ENTERTAINMENT,Concert Ticket,Entry to a live concert.
+ENTERTAINMENT,Data Terminal Use,Public data terminal access.
+ENTERTAINMENT,Printouts,Printed pages from a public terminal.
+ENTERTAINMENT,Pocket TV,A small portable television.
+ENTERTAINMENT,Virtual Reality Console,A home VR game system with multiplayer and full-immersion options.
+ENTERTAINMENT,Newssheets,Cheap printed news from vending boxes.
+ENTERTAINMENT,Sports Ticket,Entry to a sporting event.
+ENTERTAINMENT,Historical VR Experiences,Immersive virtual trips to famous historical events and places.
+ENTERTAINMENT,Pleasure Implant Service,Installation and control of a brain pleasure implant.
+FOOD & DRINK,Energy Drink,Boosts stamina.
+FOOD & DRINK,Fast Food,A cheap meal.
+FOOD & DRINK,Fresh Food,A week of real food.
+FOOD & DRINK,Prepackaged Food,A week of processed meals.
+FOOD & DRINK,Field Rations,Military meals.
+FOOD & DRINK,Kibble,Cheap processed food bars.
+FOOD & DRINK,Nutrient Supplement,A meal replacement that weakens the body with long use.
+FOOD & DRINK,Restaurant Meal,Dining out at various quality levels.
+FOOD & DRINK,Protein Vats,Tanks that grow edible single-cell protein from a starter culture.
+FOOD & DRINK,Home Drink Dispenser,A machine that mixes drinks from flavor cartridges.
+FOOD & DRINK,Bar Drink,A drink at a bar.
+FURNITURE,Apartment Cube,A tiny furnished living module.
+FURNITURE,Cushions,Floor cushions.
+FURNITURE,Futon,A folding bed.
+FURNITURE,Hammock,A hanging bed.
+FURNITURE,Folding Chair,A camping chair.
+FURNITURE,Inflatable Bed,An air mattress.
+FURNITURE,Lamp,A light fixture.
+FURNITURE,Carry Bag,A nylon bag.
+FURNITURE,Wood Furniture,Real wood furniture.
+FURNITURE,Rug,A small rug.
+FURNITURE,Sleeping Bag,A cold-rated sleeping bag.
+FURNITURE,Synthetic Furniture,Plastic furniture.
+FURNITURE,Memory Foam Furniture,Shape-adjusting furniture.
+FURNITURE,Voice Switch System,Voice-controlled lights and appliances.
+HOUSING,Apartment,A one-room apartment; rent depends on the neighborhood's safety.
+HOUSING,Capsule Hotel,A sleeping pod rented by the night.
+HOUSING,House,A one-room house; rent depends on the neighborhood.
+LIFESTYLE,Bottled Air,A minute of clean oxygen from a public booth.
+LIFESTYLE,Auto Tanner,A machine that gives a quick tan.
+LIFESTYLE,Briefcase Bar,A portable bar that serves a small party.
+LIFESTYLE,Face Masks,Breathing masks that flatter the face; some filter smog.
+LIFESTYLE,Cable TV,Television subscription.
+LIFESTYLE,Phone Service,Monthly mobile service.
+LIFESTYLE,Child Care,Daycare services of varying security.
+LIFESTYLE,Credit Account,A bank account with read-write or write-once credit chips.
+LIFESTYLE,Implant Pillowcases,Covers for an arm pillow implant.
+LIFESTYLE,Smart Home System,Home automation.
+LIFESTYLE,Driving Test,A license exam.
+LIFESTYLE,Credit Transfer Device,Moves money between accounts; executive and vendor models.
+LIFESTYLE,Flavored Cigarettes,Novelty-flavored cigarettes.
+LIFESTYLE,Health Plan,Monthly medical coverage.
+LIFESTYLE,Fashion Body Paint,Body decorations that change color or display shapes and logos.
+LIFESTYLE,Exercise Machine,A home gym; deluxe versions add virtual trainers.
+LIFESTYLE,Armored Backpack,A ballistic backpack that protects the back.
+LIFESTYLE,Medieval Armor,Decorative plate armor.
+LIFESTYLE,Blender,A kitchen blender.
+LIFESTYLE,Pheromone Perfume,Fragrance that makes the wearer more persuasive.
+LIFESTYLE,Shower in a Can,Disinfectant and deodorant spray.
+LIFESTYLE,Sin Card,A card for paying adult services.
+LIFESTYLE,Cleaning Nanites,Microscopic cleaners for a few uses.
+LIFESTYLE,Executive Briefcase,A luxury briefcase.
+LIFESTYLE,Designer Cologne,Luxury fragrance.
+LIFESTYLE,Emergency Medical Subscription,An armed paramedic team that comes when you are hurt.
+LIFESTYLE,Travel Kit,Toiletries and disposable pajamas.
+LIFESTYLE,Vehicle Registration,Registering a car or aircraft.
+LIFESTYLE,Robot Car Rental,Renting a self-driving car.
+MEDIA EQUIPMENT,Audio Editing Console,For editing audio.
+MEDIA EQUIPMENT,Audio Hardware,Supporting audio equipment.
+MEDIA EQUIPMENT,Experience Editing Unit,Edits recorded sensory experiences.
+MEDIA EQUIPMENT,Live-Editing Camera,A camera that edits footage as it records.
+MEDIA EQUIPMENT,Digital Camera,A still camera.
+MEDIA EQUIPMENT,Chip Player,Plays media chips.
+MEDIA EQUIPMENT,HUD Eyewear,Goggles; mirrorshades or a monocle that display data.
+MEDIA EQUIPMENT,Holographic Camera,Records 3D images.
+MEDIA EQUIPMENT,Mini Camera,A tiny camera that records or transmits.
+MEDIA EQUIPMENT,News Camera,A long-range broadcast camera.
+MEDIA EQUIPMENT,Armored Camera Pod,A protected remote camera.
+MEDIA EQUIPMENT,Interview Camera,A camera for reporters.
+MEDIA EQUIPMENT,Portable Editing Lab,Field editing equipment.
+MEDIA EQUIPMENT,Remote Camera,A remote camera that feeds directly to a cyber-eye.
+MEDIA EQUIPMENT,Subcarrier Radio,Hidden-frequency transmitters and receivers.
+MEDIA EQUIPMENT,Broadcast Transmitter,Broadcasts signals.
+MEDIA EQUIPMENT,Video Camera,Records video.
+MEDIA EQUIPMENT,Video Editing Console,Edits video; optionally monitors live feeds.
+MEDIA EQUIPMENT,Tape Media,Video tape and players.
+MEDIA EQUIPMENT,Virtualizer,Turns images into virtual environments.
+MEDICAL,Air Injector,A needle-free injector.
+MEDICAL,Diagnostic Aid,A tool that improves diagnosis and treatment.
+MEDICAL,Armor Repair Drink,A drink that repairs armored skin implants.
+MEDICAL,Auto Medic,A robotic medical unit that treats wounds; from basic to deluxe.
+MEDICAL,Blood Substitute,Artificial blood.
+MEDICAL,Appearance Surgery,Changes a person's look; from a light disguise to a new face.
+MEDICAL,Exotic Body Surgery,Adds animal features such as muzzles; whiskers; tails; fur; scales; hooves or claws.
+MEDICAL,Beauty Surgery,Increases attractiveness.
+MEDICAL,Bone Glue,Repairs broken bones.
+MEDICAL,Clinic Visit,A visit to a clinic or small mini-clinic.
+MEDICAL,Cloned Limb,A replacement limb grown from the patient's cells.
+MEDICAL,Cryotank,Freezes a dying person until help arrives.
+MEDICAL,Smart Cast,A cast that heals a limb faster; can be rented.
+MEDICAL,Skin Stapler,Closes wounds with staples.
+MEDICAL,Powered Crutch,A powered walking aid.
+MEDICAL,First Aid Kit,Basic first aid; some include snakebite treatment.
+MEDICAL,Portable Cryo Case,A cooled case for organs or limbs.
+MEDICAL,Accelerated Healing Treatment,Nanite or drug treatments that speed healing.
+MEDICAL,Hospital Stay,A day in hospital or intensive care.
+MEDICAL,Life Support,Keeps a patient alive for days.
+MEDICAL,Limb Preservation Unit,Keeps severed limbs viable.
+MEDICAL,Forensics Kit,Equipment for examining bodies.
+MEDICAL,Medkit,A standard or military medical kit.
+MEDICAL,Medical Scanner,Assists diagnosis.
+MEDICAL,Spray Skin,Spray-on artificial skin to seal wounds.
+MEDICAL,Portable Diagnostic Unit,A handheld medical assistant.
+MEDICAL,Rapid Detox,Neutralizes drugs quickly.
+MEDICAL,Skin Foam,A foam that seals wounds.
+MEDICAL,Drug Patch,A skin patch that delivers a drug.
+MEDICAL,Surgery,Operations from minor to critical.
+MEDICAL,Surgical Kit,Tools for surgery.
+MEDICAL,Rehabilitation Therapy,Recovery therapy as outpatient; inpatient or intensive care.
+MEDICAL,Tissue Glue,Seals wounds.
+MEDICAL,Toxin Blockers,Helps resist poison.
+MILITARY EQUIPMENT,Gyro Weapon Mount,Stabilizes a weapon fired on the move.
+MILITARY EQUIPMENT,Artillery Computer,Calculates artillery fire; optionally with a rangefinder.
+MILITARY EQUIPMENT,Laser Rangefinder,Measures distance to a target.
+MILITARY EQUIPMENT,Target Designator,Marks targets for guided weapons.
+MILITARY EQUIPMENT,Powered Weapon Frame,A frame that lets a soldier carry heavy weapons.
+MUSICAL EQUIPMENT,Amplifier,Amplifies instruments; from mini to full stack.
+MUSICAL EQUIPMENT,Vocal Synthesizer,A synthesizer for voices.
+MUSICAL EQUIPMENT,Dance Rhythm Bracelets,Bracelets that turn dance moves into music through an amp.
+MUSICAL EQUIPMENT,Wireless Microphone,A cordless mic.
+MUSICAL EQUIPMENT,Cyber MIDI Controller,Controls music effects by thought.
+MUSICAL EQUIPMENT,Smart Guitar,Guitars that assist the player.
+MUSICAL EQUIPMENT,Recording Studio,A digital studio.
+MUSICAL EQUIPMENT,Drum Synthesizer,Electronic drums.
+MUSICAL EQUIPMENT,Guitars and Basses,Electric guitars and basses.
+MUSICAL EQUIPMENT,Drum Kit,Standard or electronic drums.
+MUSICAL EQUIPMENT,Keyboard,An electronic keyboard.
+MUSICAL EQUIPMENT,Exotic Percussion,Unusual percussion instruments.
+MUSICAL EQUIPMENT,Smart Drumsticks,Drumsticks that help the drummer.
+MUSICAL EQUIPMENT,Ultra Synthesizer,A top-end synthesizer.
+MUSICAL EQUIPMENT,Sound Optimizer,Improves live performance sound.
+MUSICAL EQUIPMENT,Wall Speakers,Speakers.
+NAUTICAL GEAR,Scuba Tank,Air tanks for diving.
+NAUTICAL GEAR,Marine Survival Vest,An armored vest that inflates as a life jacket.
+NAUTICAL GEAR,Beacon Transponder,A locator beacon.
+NAUTICAL GEAR,Rebreather,Recycles air for long dives.
+NAUTICAL GEAR,Underwater Cutting Torch,Cuts metal underwater; uses fuel slugs.
+NAUTICAL GEAR,Multi-Role Dive System,An advanced diving rig.
+NAUTICAL GEAR,Diving Suit,A deep-sea diving suit; heavy versions last hours.
+NAUTICAL GEAR,Emergency Beacons,A set of rescue beacons.
+NAUTICAL GEAR,Suit Maintenance Kit,Tools for maintaining dive suits.
+NAUTICAL GEAR,Gas Mix Tanks,Specialized breathing gas mixtures.
+NAUTICAL GEAR,Liquid Breathing Fluid,Oxygen-rich fluid for breathing at extreme depths.
+NAUTICAL GEAR,Underwater Radio,A short-range underwater communicator.
+NAUTICAL GEAR,Shark Cage,A one-use shark protection cage.
+NAUTICAL GEAR,Portable Sonar,Detects underwater objects.
+NAUTICAL GEAR,Hardshell Dive Suit,An armored deep-diving suit.
+NAUTICAL GEAR,Surveillance Buoy,A robotic sea monitoring buoy.
+PERSONAL ELECTRONICS,Cab Hailer,Summons a taxi.
+PERSONAL ELECTRONICS,Armored Data Cache,A tough data storage unit.
+PERSONAL ELECTRONICS,Data Chip,A storage chip.
+PERSONAL ELECTRONICS,Data Watch,A watch with data storage.
+PERSONAL ELECTRONICS,Hologram Tank,A 3D display tank in several sizes.
+PERSONAL ELECTRONICS,Prayer Software,Spiritual guidance software.
+PERSONAL ELECTRONICS,Music Chip,A music recording.
+PERSONAL ELECTRONICS,Digital Recorder,Records audio.
+PERSONAL ELECTRONICS,Echolocation Goggles,See by sound in darkness.
+PERSONAL ELECTRONICS,Gun Camera,A weapon-mounted camera with optional zoom; night vision and cyber link.
+PERSONAL ELECTRONICS,Hologram Projector,Creates holograms.
+PERSONAL ELECTRONICS,Holo Display,Holographic TVs; players and billboards.
+PERSONAL ELECTRONICS,Photo Wallet,A digital picture wallet.
+PERSONAL ELECTRONICS,Interface Cables,Cables for connecting to machines; low-resistance versions improve the link.
+PERSONAL ELECTRONICS,Computer Keyboard,A keyboard.
+PERSONAL ELECTRONICS,Laptop,A laptop computer.
+PERSONAL ELECTRONICS,Life Support Machine,Medical life support.
+PERSONAL ELECTRONICS,Electronic Notebook,A rugged notepad.
+PERSONAL ELECTRONICS,Holo Art Tool,Creates holographic art.
+PERSONAL ELECTRONICS,Mini Printer,A portable printer.
+PERSONAL ELECTRONICS,Mini Copier,A pocket copier.
+PERSONAL ELECTRONICS,Net Vision Glasses,Show the virtual network overlaid on the real world; can hide the wearer's online presence.
+PERSONAL ELECTRONICS,Eye Remote,A remote controlled by eye movement.
+PERSONAL ELECTRONICS,Tactical Computer,A field computer with GPS and data cards.
+PERSONAL ELECTRONICS,Pocket Computer,A small computer.
+PERSONAL ELECTRONICS,Portable Radar,Detects objects by radar.
+PERSONAL ELECTRONICS,Solar Panel,Portable solar power.
+PERSONAL ELECTRONICS,AI Home,Housing hardware for a small artificial intelligence.
+PERSONAL ELECTRONICS,Disposable Printer,A one-use printer.
+PERSONAL ELECTRONICS,Home Learning System,Teaches skills through study sessions.
+PERSONAL ELECTRONICS,VR Game,A virtual reality villain game.
+PERSONAL ELECTRONICS,Sleep Inducer,Induces deep sleep.
+PERSONAL ELECTRONICS,Smart Glove,A glove that controls devices.
+PERSONAL ELECTRONICS,Smart Mirrorshades,Mirrored glasses with vision upgrades.
+PERSONAL ELECTRONICS,Net Terminal,Basic network access.
+PERSONAL ELECTRONICS,Electrode Set,A headset for connecting to the net without implants.
+PERSONAL ELECTRONICS,Video Wall,A large display wall or board.
+PERSONAL ELECTRONICS,Vision Goggles,Goggles with night vision; thermal or targeting options.
+PHONE UPGRADES,Cyber Interface,Connects a phone to implants.
+PHONE UPGRADES,Call Recorder,Records calls.
+PHONE UPGRADES,Call Scrambler,Encrypts calls.
+PHONE UPGRADES,Emergency Dialer,Automatically calls preset numbers.
+PHONE UPGRADES,Fax Interface,Sends faxes from a phone.
+PHONE UPGRADES,Privacy Package,Anti-bugging and scrambling with a contact memory.
+PHONE UPGRADES,Split Line,Two numbers on one phone.
+PHONE UPGRADES,Tight-Beam Phone,Line-of-sight secure calls.
+PHONE UPGRADES,Video Screen,Adds video calling.
+REMOTE/DRONES,Rotor Drone,A fast long-range flying drone.
+REMOTE/DRONES,Cleaning Robot,Robots that clean rooms or wash dishes.
+REMOTE/DRONES,Spy Drone,A small drone for spying and assassination.
+REMOTE/DRONES,Assassination Drone,A flying weaponized drone.
+REMOTE/DRONES,Remote Control System,Controls drones by hand; heads-up display or neural link.
+REMOTE/DRONES,Repeater Station,Extends drone range.
+REMOTE/DRONES,Wheeled Drone,An armored ground drone.
+REMOTE/DRONES,Combat Tiltrotor Drone,An armed flying combat drone.
+REMOTE/DRONES,Robot Controller,Controls work robots.
+SECURITY,Anti-Pursuit Liquids,Spills that coat the ground with choking fumes; fire or glue.
+SECURITY,Ballistics Kit,Forensic tools for analyzing bullets.
+SECURITY,Blood Tester,Tests blood samples.
+SECURITY,Window Vibrator,Stops laser microphones from eavesdropping through glass.
+SECURITY,Weapon Sabotage Chip,A hidden chip that bugs or sabotages a smart weapon.
+SECURITY,Locks,Card; key; voice and smart locks in graded security levels.
+SECURITY,Lock Decryptors,Devices that crack card or voice locks.
+SECURITY,Cyber Scanner,Detects implants.
+SECURITY,Cyber-Leg Restraint,Disables cybernetic legs.
+SECURITY,Detection Wand,A handheld scanner.
+SECURITY,Detention Collar,A collar that shocks or drugs a prisoner.
+SECURITY,DNA Scanner,Reads and records DNA.
+SECURITY,Comm Scrambler,Blocks communications.
+SECURITY,Evidence Bags,Forensic bags.
+SECURITY,Explosive Collar,A collar that explodes if the wearer leaves an area.
+SECURITY,Panic Room,An armored hiding space.
+SECURITY,Palm Scanner,Reads palm prints.
+SECURITY,Handcuffs,Restraints; including plastic; binding tape; nano and cyber-disabling cuffs.
+SECURITY,Badge Maker,Creates ID badges.
+SECURITY,Signal Jammer,Blocks transmissions.
+SECURITY,Secure Briefcase,An armored locking briefcase with optional alarm and gas trap.
+SECURITY,Line Tap,Taps phone lines; detectors find taps.
+SECURITY,Magnetic Lock,A powered door lock; optional camera.
+SECURITY,Motion Tracker,Detects movement.
+SECURITY,Motion Sensor,Detects intruders.
+SECURITY,Dissolving Paper,Paper that disappears under a special light.
+SECURITY,Pain Inducer,A torture device.
+SECURITY,Paper Shredder,Destroys documents.
+SECURITY,Pass Card,An access card.
+SECURITY,Personal Alarm,A body alarm with monitoring service.
+SECURITY,Pleasure Inducer,A device that overwhelms the mind with pleasure.
+SECURITY,Air Foulers,Plug-in diffusers that fill a room with poison; sleep gas; nausea or hallucinogens.
+SECURITY,Poison Sniffer,Detects poisons.
+SECURITY,Shock Field,A personal electric field that shocks anyone approaching.
+SECURITY,Lie Detector,Detects lies.
+SECURITY,Retina Scanner,Scans eyes.
+SECURITY,Identity Scanner,Full identity scanning.
+SECURITY,Scanner Gate,A walk-through security scanner.
+SECURITY,Guard Explosive,A defensive explosive trap.
+SECURITY,Signal Tracker,Tracks signals.
+SECURITY,Security Scanner,Scans for weapons.
+SECURITY,Voice Stress Analyzer,Detects stress in speech; optionally linked to implants.
+SECURITY,Thermal Decoys,Heat decoys to fool sensors.
+SECURITY,Tracer Buttons,Small tracking devices.
+SECURITY,Tracking Device,Tracks location.
+SECURITY,White Noise Generator,Masks conversations.
+SERVICE,Taxi Subscription,Monthly taxi service.
+SERVICE,Phone Services,Call forwarding; waiting; conferencing and voicemail.
+SERVICE,Mercenary Hire,Hired soldiers; advisors and rapid-deployment teams.
+SERVICE,Pager Service,Monthly paging.
+SERVICE,News Viewer Rental,Hourly rental.
+SERVICE,Tech Scanner Subscription,Updates for a diagnostic scanner.
+SERVICE,Alarm Service,Monthly personal alarm monitoring.
+SERVICE,Utilities,Monthly power and water; cost depends on neighborhood.
+SPACE GEAR,Space Battlesuit,Armored suit for combat in space.
+SPACE GEAR,Breathers,Breathing masks.
+SPACE GEAR,Bubble Shelter,An inflatable emergency shelter with beacon and air.
+SPACE GEAR,Combo Flashlight,A multi-function light.
+SPACE GEAR,Drink Bottle,A zero-gravity bottle.
+SPACE GEAR,Sticky Pad,Holds items in zero gravity.
+SPACE GEAR,Maneuvering Unit,Thrusters for spacewalks; from handheld to manned.
+SPACE GEAR,Radiation Shelter,Protects against solar flares.
+SPACE GEAR,Patch Balls,Seals small hull breaches.
+SPACE GEAR,Grip Slippers,Footwear for gripping surfaces.
+SPACE GEAR,Hands-Free Headset,A communication headset.
+SPACE GEAR,Lap Pad,A data tablet; optionally linked to a habitat computer.
+SPACE GEAR,Lunar Tent,An inflatable lunar shelter.
+SPACE GEAR,Micro Tools,Precision tools.
+SPACE GEAR,Mini Vacuum,A small vacuum cleaner.
+SPACE GEAR,Radiation Meter,Measures radiation.
+SPACE GEAR,Portable Power,A portable generator.
+SPACE GEAR,Power Driver,A powered screwdriver.
+SPACE GEAR,Pressure Alarm,Detects pressure loss.
+SPACE GEAR,Radiation Suit,A radiation-protective suit.
+SPACE GEAR,Sandstorm Shelter,A shelter against Martian sandstorms.
+SPACE GEAR,Skinsuit,A light pressure suit.
+SPACE GEAR,Sealant Concrete,A versatile sealing compound.
+SPACE GEAR,Slap Patches,Large patches for sealing leaks.
+SPACE GEAR,Zero-G Shower,A bag shower for zero gravity.
+SPACE GEAR,Gas Sniffer,Detects gases.
+SPACE GEAR,Spacesuit,A standard pressure suit.
+SPACE GEAR,Tech Scanner,Diagnoses equipment.
+SPACE GEAR,Vacuum Soldering Iron,Solders in vacuum.
+SPACE GEAR,Hook-and-Loop Strips,Fasteners for zero gravity.
+SURVEILLANCE,Alarm Bypass Kit,Tools for defeating locks and sensors.
+SURVEILLANCE,Battlefield Sensors,Audio; visual and radio sensors with base stations and uplinks.
+SURVEILLANCE,Binoculars,Binoculars with a rangefinder; some with zoom; night vision and compass.
+SURVEILLANCE,Bug Detector,Finds listening devices.
+SURVEILLANCE,Bug Jammer,Jams listening devices.
+SURVEILLANCE,Code Breaker,Cracks card locks.
+SURVEILLANCE,Fake Fingerprints,Slip-on fingertips with false prints.
+SURVEILLANCE,Investigation Kit,Specialized scanners and spider drones for crime scenes.
+SURVEILLANCE,IR Flashlight and Goggles,Infrared light and goggles to see it.
+SURVEILLANCE,Surprise Box,A concealed surveillance device.
+SURVEILLANCE,Laser Microphone,Listens to conversations from a distance; fixed or handheld.
+SURVEILLANCE,Light Booster Goggles,Night vision goggles.
+SURVEILLANCE,Magnifying Viewer,A zoom viewer with camera; night vision or infrared options.
+SURVEILLANCE,Signal Detector,Detects transmissions.
+SURVEILLANCE,Phone Tap,Taps multiple phone lines.
+SURVEILLANCE,IR Laser Sight,Invisible laser sights and glasses to see them.
+SURVEILLANCE,Sonar Scanner,Detects objects by sound.
+SURVEILLANCE,Surveillance Kit,Cameras; microphones and tracers.
+SURVEILLANCE,Camera Adapters,Lenses for infrared; night; zoom or UV.
+SURVIVAL GEAR,Fire Starter,Starts fires in any weather.
+SURVIVAL GEAR,Auto Mapper,Maps terrain automatically; optional implant link.
+SURVIVAL GEAR,Camp Stove,A backpack stove.
+SURVIVAL GEAR,Canteen,Water containers of various sizes.
+SURVIVAL GEAR,Climbing Spikes,Spikes for climbing; optionally implant controlled.
+SURVIVAL GEAR,GPS Mapmaker,A mapping device with satellite location.
+SURVIVAL GEAR,Water Distiller,Purifies water; personal or large.
+SURVIVAL GEAR,Environment Suit,Protects against toxic chemicals.
+SURVIVAL GEAR,Field Pack,A military backpack.
+SURVIVAL GEAR,Gas Mask,Filters toxic gases; smart versions adapt.
+SURVIVAL GEAR,Backpack,A framed backpack.
+SURVIVAL GEAR,Grapple Line,A climbing rope with hook.
+SURVIVAL GEAR,Water Heater,Heats water.
+SURVIVAL GEAR,Compass,An inertial or digital compass.
+SURVIVAL GEAR,IR Combat Cloak,Hides body heat.
+SURVIVAL GEAR,Personal Kit,Basic survival supplies.
+SURVIVAL GEAR,Sleeping Bag,Standard or military bags.
+SURVIVAL GEAR,Sunblock,Sun protection.
+SURVIVAL GEAR,Multi-Tool Knife,A folding multi-tool.
+SURVIVAL GEAR,Tent,Tents from two-person to circus size.
+SURVIVAL GEAR,Tent Stove,Heats a tent.
+SURVIVAL GEAR,Tire Chains,Traction chains.
+SURVIVAL GEAR,Water Purification Kit,Purifies water.
+TOOLS,Designer Tool Kit,Stylish tool kits that also impress people.
+TOOLS,Tech Scanner,Diagnoses mechanical and electronic faults; designer and military versions.
+TOOLS,Engine Hoist,A frame for lifting engines.
+TOOLS,Air Compressor,Powers air tools.
+TOOLS,Arc Furnace,Melts metal.
+TOOLS,Burglary Tools,Break-in tools.
+TOOLS,Tech Kit,Basic or master tool kits.
+TOOLS,Breathing Mask,A dust mask with filters.
+TOOLS,Bungee Cords,Elastic straps.
+TOOLS,Cutting Torch,Handheld; backpack or thermite lance torches.
+TOOLS,Electronics Kit,Electronics tools.
+TOOLS,Shovel,A folding entrenching tool.
+TOOLS,Environment Scanner,Monitors surroundings.
+TOOLS,Flashlight,Pocket; standard or military.
+TOOLS,Glowing Paint and Tape,Paint and tape that glow for hours.
+TOOLS,Glow Stick,A chemical light.
+TOOLS,Gun Cleaning Kit,Maintains weapons.
+TOOLS,Generator,Hand crank; small or large.
+TOOLS,Air Pump,A manual pump.
+TOOLS,Cyber Diagnostic Monitor,Assists implant repair.
+TOOLS,Vehicle Lift,Lifts cars for repair.
+TOOLS,Magnetic Field Detector,Detects magnetic fields.
+TOOLS,Micro Manipulator Rig,Tiny robotic hands for precision work.
+TOOLS,Mine Detector,Finds buried mines.
+TOOLS,Diagnostic Bot,A tiny camera robot for inspecting machinery.
+TOOLS,Plasma Torch,Cuts metal.
+TOOLS,Portable Power Pack,Portable electricity.
+TOOLS,Safety Goggles,Eye protection.
+TOOLS,Rope,Strong rope.
+TOOLS,Smart Grapple,A powered winch grapple; optionally with camera.
+TOOLS,Sonic Sensors,Sound sensors.
+TOOLS,Waldo Set,Robotic extra hands.
+TRANSPORT,Ski Poles,Extendable poles.
+TRANSPORT,Cyber Glider,A wearable glider.
+TRANSPORT,Transit Ticket,Train; bus or maglev tickets.
+TRANSPORT,Parking,Car or aircraft parking.
+TRANSPORT,Motorized Skateboard,A powered skateboard.
+TRANSPORT,Skateboard Parts,Decks; motors; wheels; brakes and remote controls.
+TRANSPORT,Taxi,Ground or air taxi.
+TRANSPORT,Orbital Travel,Passenger or cargo flights to orbit; space stations or the moon.
+TRANSPORT,Car Rental,A daily rental.
+VEHICLE ACCESSORY,Pedal Booster,Powers pedal vehicles.
+WEAPON ACCESSORY,Weapon Uplink,Links a weapon to a computer.
+WEAPON ACCESSORY,Voice Smartgun Control,Controls a smart weapon by voice.
+WEAPON ACCESSORY,Gun Camera,Records when the trigger is pressed.
+WEAPON ACCESSORY,Holster,Carries a weapon; smart and speed versions allow fast draws.
+WEAPON ACCESSORY,Emergency Chip,Calls police when a weapon is fired.
+WEAPON ACCESSORY,Weapon Lock Chip,Locks a weapon to authorized users.
+WEAPON ACCESSORY,Shoulder Sling,Carries a rifle.
+WEAPON ACCESSORY,Silencer,Quiets a gun.
+WEAPON ACCESSORY,Smart Glove Mod,Links a glove to a smart weapon.
+WEAPON ACCESSORY,Sword Case,A luxury case for a sword.
