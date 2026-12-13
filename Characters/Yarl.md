@@ -1,4 +1,4 @@
-![[yarl.webp]]
+![[yarl.webp|Yarl, a scarred man with slicked-back black hair, in studded leather, with a round wooden shield]]
 
 Here's a character concept for Yarl, a Warcaster-type mercenary leader with Paladin-like qualities but without the traditional paladin theme:
 
@@ -85,3 +85,12 @@ Yarl grew up in the harsh realities of a war-torn region, where survival often m
 ---
 
 This build presents Yarl as a strategic and resilient leader, capable of standing on the front lines and using both martial and magical abilities to dominate the battlefield. As an Eldritch Knight with War Caster, he can switch between swordplay and spellcraft seamlessly, embodying the essence of a Warcaster and a mercenary captain.
+
+## Appearance
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **Face and hair:** a weathered man with slicked-back black hair, stubble, scars across his face, and lines tattooed on his neck.
+- **Armour:** dark studded leather over a brown shirt, crossed with straps and buckles; leather knee guards.
+- **Gear:** belts with pouches and a holster, a sword at his hip, and a round wooden shield with an iron boss.
+- **Below:** olive-brown trousers and worn, buckled boots.
+- **Colours:** dark leather browns and iron.

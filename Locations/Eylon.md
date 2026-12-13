@@ -1,10 +1,18 @@
 # Eylon
 
-![[eylon-two-layer-village.webp]]
+![[eylon-two-layer-village.webp|Eylon in cross-section: treehouses above the wall, gardens in the glade, and cave doors and vents in the rock below]]
 
 A small, walled elven village hidden in a forest glade, in lands the [[Hymlie Principality]] does not map. It is the only place in Artheria where [[The Elven|high elves]] and [[Drow|drow]] live side by side. In Eylon the high elves are called the **Elvari** and the drow call themselves the **Umbra**; "drow" is the Elvari's old word for them, and never quite a kind one.
 
 "Eylon keeps only what it loves; it lets go freely those that wish to leave." (the Elvari and Umbral elders)
+
+## What it looks like
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **Above:** round wooden treehouses high in tall trees, linked by rope bridges hung with small red lights.
+- **The middle:** a mossy stone wall, and before it the glade: fenced garden beds, a lantern-lit shop with crates, and a row of sharpened stakes.
+- **Below:** grey rock carved with arched doorways and barred windows, pipes running along it, and a smoking tree stump that serves as a vent, spilling sparks.
+- **Colours:** grey, moss green, and points of red light.
 
 ## The village
 

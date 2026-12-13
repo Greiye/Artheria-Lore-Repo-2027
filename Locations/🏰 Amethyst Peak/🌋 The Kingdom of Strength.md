@@ -1,4 +1,4 @@
-![[amethyst-peak.webp]]
+![[amethyst-peak.webp|Amethyst Peak: a black fortress city climbing a smoking volcano at red sunset, with dragons overhead]]
 
 ### 🛡️ Overview
 
@@ -119,3 +119,13 @@ Amethyst Peak represents the **Body** in the triad of Artheria. It is a proud, p
 - Ancient pride clashes with **modern vulnerability**—dragons are fewer, bloodlines thinner, and past glories fading.
     
 - **Ideal vs. Reality**: Bon is idolized for strength, but Cela is passed over due to court prejudice. Filo fights to maintain morale as legacy collapses around him.
+
+## What it looks like
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **The mountain:** a volcano of black rock, smoking and seamed with lava, with a fortress city of towers and walls built up its slopes.
+- **At its heart:** a round building with a gleaming purple dome.
+- **Below:** walls ringing a green field or arena, and a town of small houses at the foot.
+- **The land:** dark plains crossed by rivers of lava, and red mountains.
+- **The sky:** a blood-red sunset, with dragons flying around the peak.
+- **Colours:** black, red, orange and purple.

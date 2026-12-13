@@ -1,7 +1,7 @@
 ---
 created_by: Jaimee Lynn Domingo
 ---
-![[xantara.webp]]
+![[xantara.webp|Xantara, an elf with long curly violet hair and freckles, in a black corset and purple skirt]]
 
 *Xantara was created by Jaimee Lynn Domingo.*
 
@@ -78,3 +78,12 @@ Time constraint: The Dragon is on its way to return to it’s master. When reuni
 
 COMBAT
 Mantis Warrior attacks after casting illusory and charming spells. They have been watching Rams and Rajhers, making illusions of dragons flying overhead, landing nearby. And groups of people wearing the same blue/white as Rams.
+
+## Appearance
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **Face and hair:** warm brown skin with freckles, violet eyes, pointed ears, a small nose ring, and long, thick, curly violet hair. She is smiling.
+- **Clothing:** an off-the-shoulder white blouse with black puffed sleeves, a black corset laced over it, a black choker and a pendant necklace, and a layered skirt of purple and white with long black panels.
+- **Gear:** a brown leather belt and pouch, and black fingerless arm wraps.
+- **Below:** thigh-high black laced boots with heels.
+- **Colours:** violet, black, white and brown.

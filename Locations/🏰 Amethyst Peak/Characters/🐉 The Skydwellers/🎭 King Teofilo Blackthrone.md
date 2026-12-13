@@ -1,4 +1,4 @@
-![[teofilo-blackthrone.webp]]
+![[teofilo-blackthrone.webp|King Teofilo, a smiling bearded man with long dark hair, arms crossed, in a brown leather doublet]]
 
 _“The kingdom didn’t need another sword. It needed a reason to wield one.”_
 
@@ -90,3 +90,12 @@ And when the court bickers, or the army hesitates, or an assassin lowers their b
 
 And somehow, even in stillness,  
 **Filo still dances.**
+
+## Appearance
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **Face and hair:** a handsome man with long, wavy dark brown hair, a short beard and moustache, dark eyes, a small earring, and a confident half-smile.
+- **Clothing:** a fitted brown leather doublet with gold buttons and embossed patterns and a high collar, over a loose white shirt; leather gloves and bracers.
+- **Gear:** a sword at his hip.
+- **Bearing:** arms crossed, at ease, before grey mountain crags and pines.
+- **Colours:** brown leather, white and gold.

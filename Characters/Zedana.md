@@ -1,8 +1,16 @@
 # Zedana
 
-![[zedana.webp]]
+![[zedana.webp|Zedana, an elf with long silver hair and freckles, in a grey cloak, holding herbs and carrying vials]]
 
 An [[The Elven|Elvari]] (high elf) orphan of [[Eylon]], [[Zerith]]'s closest friend from the orphanage, and apprentice to Ithriel Saelwyn in the apothecary. She is a healer, about Zerith's age.
+
+## Appearance
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **Face and hair:** pale skin with freckles, brown eyes, pointed ears and long silver hair. She is smiling gently.
+- **Clothing:** a grey hooded cloak tied at the throat with red cord, over a grey tunic and trousers.
+- **Gear:** a bundle of herbs and wildflowers (lavender, chamomile) tied with red cord in her arms, a patched brown satchel with red stitching, and a belt of small corked vials capped with red cloth.
+- **Colours:** grey, silver and red.
 
 ## In Eylon
 
