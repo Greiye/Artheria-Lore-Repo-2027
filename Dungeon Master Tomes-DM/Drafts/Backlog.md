@@ -8,7 +8,6 @@ The aim: every note can be read the same way by a person, by the Compendium and 
 
 1. **A text description for every picture of an entity.**
    - Any note with a portrait or scene gets an `## Appearance` section (for a place, *What it looks like*) describing what the picture shows: build, face, hair, clothing, gear, colours, setting. It should be complete enough to redraw from, so that the entity can still be pictured if the image is lost, and so screen readers and games have it.
-   - Each picture's embed also carries a short alt text. Obsidian's `![[file.webp]]` has no alt text, so use the Markdown form, `![Father Lirien Vence, a horned priest with a lantern staff](images/portraits/father-lirien-vence.webp)`, or an `image_alt` property.
    - **Alt text:** write it after the `|` in Obsidian's embed, `![[file.webp|Short description]]`. Obsidian reads it as the picture's alt text, and the Compendium uses it too. A number there is a width, not alt text.
    - **Done:** 22 entity pictures (the 16 portraits from Drive, Kazka, the Patron, Zerith, Zedana, Eylon and Father Lirien), and alt text on the 9 plates in *The Story of Zerith*.
    - **Next:** the pictures in `ARTHERIA.md` (see *Found in the audit*), and *Variegated*'s five scenes, whose captions already describe them.
@@ -30,7 +29,7 @@ The aim: every note can be read the same way by a person, by the Compendium and 
    - Lowercase-hyphenated file names, one folder per set under `images/`, webp at 1200 px or less.
    - Each picture is named after what it shows, never left with a generator's name.
    - Keep a record of where each came from (Drive folder, artist, generator) in the note's `origin` or a credits line.
-7. **Links.** Fix or write the notes for the 25 wiki links that point at nothing (Gruum, Cerwind, Terry, Hands, St. Rafael, ...). Link a place's main note, not its folder.
+7. **Links.** Fix or write the notes for the 22 wiki links that point at nothing (listed under *Found in the audit*). Link a place's main note, not its folder.
 8. **Credits.** Every character played or made by someone other than Mike gets `created_by`. Every story from a session gets its author and source in the sources table of `ARTHERIA.md`.
 
 ## Found in the audit (2026-12-13)
