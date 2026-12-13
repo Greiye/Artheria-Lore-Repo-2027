@@ -19,7 +19,7 @@ This is a **lore-only** repo: Markdown and art only. Never turn it into an app, 
 | `Characters/`, `Locations/`, `Peoples/`, `Creatures/`, `Groups and Clans/`, `Divinity, Gods/`, `Artifacts/`, `Materials/`, `The World/` | Per-entity Obsidian notes |
 | `Stories and Lore/`, `Rare Books/`, `Songs/` | Standalone fiction and in-world texts (the README calls this `stories/`) |
 | `Tales of Olde (Past Sessions)/<year>/` | Session novels and recaps (the README calls this `sessions/`) |
-| `Dungeon Master Tomes-DM/` | DM concepts, systems, drafts, `Drafts/Canon Index.md`, `Drafts/Timeline.md` |
+| `Dungeon Master Tomes-DM/` | DM concepts, systems, drafts, `Drafts/Canon Index.md`, `Drafts/Timeline.md`, `Drafts/Backlog.md` (work to do, including the standardization plan) |
 | `images/` | Place, scene, portrait and symbol art, one subfolder per place or set |
 | `.obsidian/` | Vault settings. Don't edit |
 | `.github/workflows/rebuild-compendium.yml` | Every push to `main` triggers the ArtheriaCompendium site rebuild |
