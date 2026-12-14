@@ -124,6 +124,17 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | 2025: [[Caspan Twenty Four - Mikey's Short Story (No AI)]] | Developed |
 | 2025: [[That Beastfolk RNG Session]] | Stub |
 
+## Documents (ideas, read in the Compendium's document viewer)
+| Entity | Status |
+|---|---|
+| [[The Tablets of the Sulfur Caverns]] (stone) | Draft |
+| [[The Drowned Ledger of Black Bay]] (water) | Draft |
+| [[The Red Mire Oath]] (mud) | Draft |
+| [[The Lampwright's Primer]] (light) | Draft |
+| [[The Orchard Letter]] (sun) | Draft |
+| [[The Ember Treaty]] (burn) | Draft |
+| [[The Banner of the Jagged Edge]] (cloth) | Draft |
+
 ## Outside Final Material (working material)
 - **Dungeon Master Materials**:
   - Concepts: Board Game Incorporation, Character Development Questions, AI LLM Usage, Magic and Systems, Hard System (Geography and Resources), Hard System (100 PT. Aether), Soft System (Harry Potter).
