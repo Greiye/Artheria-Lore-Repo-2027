@@ -6,6 +6,8 @@ tags:
   - document
   - mud-ink
   - boilmarsh
+featured: true
+cover_color: "#5e1a12"
 idea_from: Mike, 2026-12-14
 origin: "Random lore written by Claude for Mike's interactive documents"
 ---

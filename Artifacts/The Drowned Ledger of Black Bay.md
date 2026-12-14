@@ -6,6 +6,8 @@ tags:
   - document
   - water-ink
   - black-bay
+featured: true
+cover_color: "#2f5470"
 idea_from: Mike, 2026-12-14
 origin: "Random lore written by Claude for Mike's interactive documents"
 ---

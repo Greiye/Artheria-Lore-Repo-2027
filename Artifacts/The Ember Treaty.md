@@ -7,6 +7,8 @@ tags:
   - document
   - fire-ink
   - treaty
+featured: true
+cover_color: "#3a2418"
 idea_from: Mike, 2026-12-14
 origin: "Random lore written by Claude for Mike's interactive documents"
 ---

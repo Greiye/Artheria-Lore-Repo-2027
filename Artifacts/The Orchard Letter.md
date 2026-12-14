@@ -6,6 +6,8 @@ tags:
   - document
   - sun-ink
   - aralon
+featured: true
+cover_color: "#8a6a2a"
 idea_from: Mike, 2026-12-14
 origin: "Random lore written by Claude for Mike's interactive documents"
 ---

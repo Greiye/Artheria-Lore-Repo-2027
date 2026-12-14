@@ -6,6 +6,8 @@ tags:
   - document
   - banner
   - jagged-edge-knights
+featured: true
+cover_color: "#7d1a1a"
 idea_from: Mike, 2026-12-14
 origin: "Random lore written by Claude for Mike's interactive documents"
 ---

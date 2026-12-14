@@ -6,6 +6,8 @@ tags:
   - document
   - light-ink
   - ranlean
+featured: true
+cover_color: "#1c1816"
 idea_from: Mike, 2026-12-14
 origin: "Random lore written by Claude for Mike's interactive documents"
 ---

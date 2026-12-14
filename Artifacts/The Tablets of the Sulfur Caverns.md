@@ -6,6 +6,8 @@ tags:
   - document
   - stone-tablet
   - amethyst-peak
+featured: true
+cover_color: "#8a8378"
 idea_from: Mike, 2026-12-14
 origin: "Random lore written by Claude for Mike's interactive documents"
 ---
