@@ -295,3 +295,13 @@ Whoever loses their lore due to destruction gets the available points to introdu
 |                 | Belial’s Weapon                                                         | 1          |                                                                                                                                                                                                                                                                                                         |        |                   |
 |                 | Library of the Wise                                                     | 1          |                                                                                                                                                                                                                                                                                                         |        |                   |
 | **TOTAL**       | **TOTAL**                                                               | 100        | **TOTAL**                                                                                                                                                                                                                                                                                               |        |                   |
+
+## Past points
+
+Entries destroyed in play. Their points return to the pool and can fund new entries, per *Fair Reintroduction*.
+
+| Entry | Type | Points freed | Died in (source) | Points now |
+| --- | --- | --- | --- | --- |
+| The Last Einkhala | Creature | 1 | *To be filled in* | Free |
+
+**Pool:** 1 point free, 99 still allocated.
