@@ -114,6 +114,7 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Promise that Shattered the World]] | Stub (47 B) |
 | [[Telandor Savior]], [[The Alchemical Romance]], [[Tria-Prima]] | Stub |
 | [[What Is Love]] (idea) | Draft |
+| [[The Colossus Mech]] (idea, working name) | Draft |
 | [[The Phone Mages]] (idea, story in progress) | Draft |
 | 2018: [[The Story of Zerith]] | Developed (canon) |
 | 2019: [[Ravnica Survivors]] | Developed |
