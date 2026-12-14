@@ -60,6 +60,13 @@ In this system, the universe is in a constant state of equilibrium. Entities are
 
 Magic in this world behaves similarly to the law of energy conservation. It cannot be destroyed, only transformed. The key difference is that magic can be converted over vast distances, even across the globe. This principle forms the backbone of the world’s magical ecosystem.
 
+**The rules, in plain terms:**
+
+1. **The total is always 100.** Points are never created or destroyed. Only moved.
+2. **Destroying an entity moves its points.** They go to whatever entity or pool absorbs them. A destroyed entity's points are never lost.
+3. **Points decide strength.** An entity with N points can contend with another entity of up to N points. A 2-point entity can stand against another 2-point entity, but not a 3-point one.
+4. **Moving points always costs something.** Whatever takes points from one entity gives them to another, so a gain on one side is a loss on the other.
+
 ### **Entities**
 
 There are 100 limited entities in this world. When an entity is destroyed, it reappears in another form. Entities are ranked by points, which represent their significance and influence.
