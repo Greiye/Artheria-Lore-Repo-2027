@@ -1,10 +1,19 @@
 # Zerith
 
-![[zerith-on-the-wall.webp]]
+![[zerith-on-the-wall.webp|Zerith, a grey-skinned drow boy with white hair and red eyes, in worn leather, leaning on the wall at night]]
 
 **Also known as:** Zerry (Azurt's taunt), "the drow boy". Called *Zeph* in the 2018 original.
 
 An [[Drow|Umbral]] (drow) orphan of [[Eylon]], raised above ground among the [[The Elven|Elvari]] and belonging to neither people. He is the hero of [[The Story of Zerith]].
+
+## Appearance
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **Face and hair:** a young drow with ash-grey skin, red eyes, long pointed ears and messy white hair.
+- **Armour:** worn grey leather armour with shoulder plates, a little too big for him (Rhazek's), crossed with straps; leather bracers.
+- **Gear:** a bow and arrows on his back, and a belt of pouches with a knife bound in red cord.
+- **The scene:** leaning on Eylon's stone wall at night, with treehouses and rope bridges behind him and smoke rising.
+- **Colours:** grey, blue night, and red.
 
 ## Early life
 

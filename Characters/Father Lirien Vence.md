@@ -9,7 +9,7 @@ origin: "A character Mike played online on StartPlaying.games"
 ---
 # Father Lirien Vence
 
-![[father-lirien-vence.webp]]
+![[father-lirien-vence.webp|Father Lirien Vence, a horned, hoofed priest in white and red vestments, with a lantern staff and a cigarette]]
 
 > "I hear my flock's confessions in the morning and chase the wolves away at night. Sometimes they're the same people."
 

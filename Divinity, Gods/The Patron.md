@@ -1,6 +1,6 @@
 
 
-![[ThePatron 1.jpg]]
+![[ThePatron 1.jpg|A vast dark tentacled thing with many glowing blue eyes and a fanged mouth, above a small robed figure]]
 The Patron is a demonic entity that is responsible for The [[Promise that Shattered the World]]. In this event, countless demons from another realm of existence was brought into the world.
 
 ## Appearance
@@ -9,6 +9,16 @@ The Patron is only known to 3 people; The Warlock, [[Kavik]], and [[Kazka]].
 The patron from written descriptions, is a mass of black tentacles like that of a common octopus. This is the only constant in the being's appearance.
 
 At times the patron appears demonic with sharp teeth and countless eyes. Sometimes it resembles a giant humanoid face with the tentacles acting as a beard. Sometimes it appears friendly and cute, or simply an indescribable mass of black tentacles.
+
+## What the picture shows
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **The thing:** an enormous dark shape of coiling, spiralling tentacles and thorny fronds, with a gaping mouth full of long teeth and many glowing blue eyes set across its body. One tentacle ends in a pair of jaws.
+- **Below it:** churning water, and a single small robed figure standing at the edge, facing it.
+- **The frame:** a border of curling tentacles set with more eyes.
+- **Colours:** black, deep blue and pale glowing blue.
+- *This describes the picture only; what the Patron is, is left unsaid on purpose.*
+
 ## A Source of Power to some
 Warlocks are very few in method. While druidic spellcasters pay homage to old gods and paladins to the new celestial, The Patron was the first to communicate with a sentient to act as their lens of influence.
 

@@ -1,4 +1,4 @@
-![[kavik.webp]]
+![[kavik.webp|Kavik, purple-skinned with small horns and a topknot, in a tan wrap and magenta sash, front and back]]
 
 **Kavik Zamir** is remembered as the first warlock of [[The Patron]].
 
@@ -6,6 +6,16 @@
 
 ## Appearance
 He is a male Infernling. During his time as an adventurer, he is regarded as strikingly handsome by almost every person he has come across. He has long, shaggy brown hair, and a fitted robe that exposes his body. He wears leather bracers and a red sash that keeps his robe from flowing.
+
+## The picture
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **Face and hair:** purple skin, amber eyes, pointed ears, two small curved horns, and brown hair tied up in a topknot.
+- **Build:** tall and muscular.
+- **Clothing:** a sleeveless tan wrap top open at the chest, a magenta sash tied in a knot at the front and a bow at the back, a layered purple apron, baggy tan trousers, purple patterned bracers, purple shin wraps and sandals.
+- **The picture:** a 3D-style render, showing him from the front and the back.
+- **Colours:** purple, tan and magenta.
+- ⚖ **Sources disagree:** the written Appearance above gives him long, shaggy brown hair and a red sash; the picture ties his hair up in a topknot and makes the sash magenta, and gives him purple skin and horns, which the text doesn't mention.
 
 ## Adventuring Years
 He followed a group into a dungeon and there met the Patron. After some rehabilitation, he set out to adventure, and became the de facto leader of a band whose every member met an untimely end.

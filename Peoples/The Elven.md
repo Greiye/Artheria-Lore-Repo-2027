@@ -2,7 +2,7 @@
 aliases:
   - Elves
 ---
-![[elves.webp]]
+![[elves.webp|An illustrated chart of the kinds of elves, each labelled]]
 
 ### The Elven
 
@@ -246,3 +246,9 @@ Elven Cities
 | Volcano Elves            |                                                                                                                  | Fire and heat manipulation: lava shaping, heat resistance, volcanic ash control                       | Heat-resistant, lightweight garments in fiery colors             | Protective clothing against heat and lava; minimalistic designs for freedom of movement in volcanic regions                                                                      |
 | Dark Elves (Underground) |                                                                                                                  | Shadow magic: enhanced night vision, rock melding, darkness manipulation                              | Tight-fitting, reinforced climbing gear with harnesses and belts | Durable fabrics that allow flexibility for spelunking and vertical climbs; dark, muted colors to blend with caves, often with protective goggles or visors for light sensitivity |
 
+## What the picture shows
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **The picture:** a chart of elves of different kinds, painted in muted browns and greens on parchment, each labelled (some labels are garbled).
+- **The kinds shown:** Wooden Elves in leaves and moss, climbing trees; Darker Elves in dark furs; City Elves, including a purple-skinned, white-haired elf; Tundra Elves crowned with leaves; Water Elves by the sea; and others labelled Dirty, Ooter and Soter Elves.
+- **Their look:** long pointed ears on all, hair from black to blond to white, and clothing from fur collars to bare skin.
