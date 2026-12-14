@@ -63,11 +63,11 @@ Magic in this world behaves similarly to the law of energy conservation. It cann
 **The rules, in plain terms:**
 
 1. **The total is always 100.** Points are never created or destroyed, only moved. The point limit is the binding limit; the entity count follows from it, so a 1-point entity is one entity and a 5-point entity is one entity worth five.
-2. **Destroying an entity moves its points.** They go to whatever entity absorbs them. Points nobody absorbs stay in the pool, and only the pool can fund new entries.
-3. **Points decide strength.** An entity with N points can contend with an entity of up to N points. The outcome of a contest is left to the story; contending does not by itself move any points.
-4. **Joining and separating cost one point.** Two entities that join hold the sum of their points, less 1, which goes to the pool. Separating works the same way: the entity loses 1 point to the pool. Rule 3 applies to the total after joining.
+2. **Destroying an entity moves its points.** They go to whatever entity absorbs them. Points nobody absorbs stay in the pool. Only the DM draws from the pool, and only the pool can fund new entries.
+3. **Points decide strength.** An entity with N points can contend with an entity of up to N points. The outcome of a contest is left to the story, but every contest moves at least 1 point from the loser to the winner.
+4. **Joining and separating cost one point. Each entity may join or separate once per session.** Two entities that join hold the sum of their points, less 1, which goes to the pool. Separating works the same way: the entity loses 1 point to the pool. Rule 3 applies to the total after joining.
 5. **Reintroduction is paid from the pool.** An entity brought back through an artifact, such as Dragon Eggs, draws its points from the pool, so it can return only when the pool holds enough. The artifact does not add points.
-6. **Every gain has a loss, where it happened.** Points moved over distance leave their origin at the moment of the move. There is no extra cost for distance.
+6. **Every gain has a loss, where it happened.** Points moved over distance leave their origin at the moment of the move. Each move costs 1 point, which goes to the pool.
 
 ### **Entities**
 
