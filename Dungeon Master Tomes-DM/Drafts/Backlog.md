@@ -55,6 +55,21 @@ A comparison of every file in the lore repo with what the Compendium shows.
 - **22 wiki links point at nothing** (down from 25), all to notes that don't exist yet: Gruum, Cerwind, Terry, Hands, Jerry the Bombadier, Bonn, Hawke, St. Rafael, Alpas Urere, Eros Nefeli, Kazka's Band, Lachesism, Ubuntuism, Einkhala, Orcishkind, Sorcerers, Alloyed Forces, Boilmarsh, The Grande Sonnerie, Dhampicillin, *Ranlean Rhambutan*, CurrentEra.
 - **Nothing is left out.** All 180 Markdown files appear in the Compendium: 147 as entries or stories, 29 as the DM's sealed tomes, 2 as rare books, plus the master and the repo's own guides.
 
+## Compendium features (in the ArtheriaCompendium repo, not here)
+
+Ideas Mike has picked out for the Compendium, newest first.
+
+- **Fabric artifacts, shown as cloth.**
+  - Cloth artifacts (tapestries, banners, robes and stoles like Father Lirien's, embroidered maps) shown as real fabric. Its picture or text is woven or knitted into cloth that hangs and moves, and can be unravelled by pulling a loose thread.
+  - Seen in Mike's reference artifact, *Knitted Page* (https://claude.ai/artifact/Y8uZf2xz48joUiM1nPhxLW).
+  - **The catch:** the reference uses HTML-in-Canvas, an experimental Chrome feature that only works with a setting switched on.
+  - **What works everywhere:** a hanging, swaying cloth with the artifact's picture on it, drawn in three.js, which the Compendium already loads for the 3D shelf. Knitting and unravelling can follow once HTML-in-Canvas ships in normal Chrome.
+  - **In the lore:** a cloth artifact would need a property marking it as fabric (for example `material: cloth`), and a picture.
+- **Video figures, set into the page.**
+  - A short video in a note or book, shown like a printed figure (*Fig. 1*) with its own play and pause, as in Mike's reference artifact *The Paper Desk* (https://claude.ai/artifact/BKGBk584YpYtxBebEQsYSm).
+  - Mike wants it for use with explorer mode's **magelight**, so a clip should still read in the dark mode and under the light.
+  - **In the lore:** embedded like a picture, `![[clip.mp4|description]]`, with the same text description as a picture, in case the video is lost. Videos are large, so per `CLAUDE.md` they may need object storage (Cloudflare R2) rather than the repo.
+
 ## Checks the Compendium could run (in the ArtheriaCompendium repo, not here)
 
 At build time, warn without failing on:
