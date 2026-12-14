@@ -65,8 +65,8 @@ Magic in this world behaves similarly to the law of energy conservation. It cann
 1. **The total is always 100.** Points are never created or destroyed, only moved. The point limit is the binding limit; the entity count follows from it, so a 1-point entity is one entity and a 5-point entity is one entity worth five.
 2. **Destroying an entity moves its points.** They go to whatever entity absorbs them. Points nobody absorbs stay in the pool, and only the pool can fund new entries.
 3. **Points decide strength.** An entity with N points can contend with an entity of up to N points. The outcome of a contest is left to the story; contending does not by itself move any points.
-4. **Joining sums the points.** Two entities that join hold the sum of their points, and rule 3 applies to that total. Joining costs nothing beyond the points themselves.
-5. **Reintroduction returns the same points.** An entity brought back through an artifact, such as Dragon Eggs, takes the points it had before. The artifact does not add points, and no points are drawn from the pool.
+4. **Joining and separating cost one point.** Two entities that join hold the sum of their points, less 1, which goes to the pool. Separating works the same way: the entity loses 1 point to the pool. Rule 3 applies to the total after joining.
+5. **Reintroduction is paid from the pool.** An entity brought back through an artifact, such as Dragon Eggs, draws its points from the pool, so it can return only when the pool holds enough. The artifact does not add points.
 6. **Every gain has a loss, where it happened.** Points moved over distance leave their origin at the moment of the move. There is no extra cost for distance.
 
 ### **Entities**
