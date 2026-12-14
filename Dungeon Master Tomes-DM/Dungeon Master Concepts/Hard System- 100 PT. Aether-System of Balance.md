@@ -302,6 +302,8 @@ Entries destroyed in play. Their points return to the pool and can fund new entr
 
 | Entry | Type | Points freed | Died in (source) | Points now |
 | --- | --- | --- | --- | --- |
-| The Last Einkhala | Creature | 1 | *To be filled in* | Free |
+| The Last Einkhala | Creature | 1 | Killed; parts harvested. Kazka was involved in the harvest. | Free |
+
+**Harvested from The Last Einkhala:** Einkhala Earring, Einkhala Bone Mace (to confirm).
 
 **Pool:** 1 point free, 99 still allocated.
