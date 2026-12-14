@@ -13,7 +13,7 @@ There are 8 scores etched by the hilt of the blade.
 
 Destroyed by Elves as an offering to their Elven God. Yoshua lost it. Stated by Mikey since the campaign was on indefinite hiatus.
 Elven Ring
-(Elikaen)
+([[Elikaen]])
 Taken from the Dryad (S2)
 Spirit of the Tool
 

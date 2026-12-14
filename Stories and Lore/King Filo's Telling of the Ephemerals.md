@@ -2,7 +2,7 @@ _A tale spoken in the glow of torchlight to a circle of velvet-robed women, wine
 
 > “Ah, my darlings... lean close. I will tell you a story few dare to whisper on these cliffs, for fear the wind might carry their words to a god who listens from beneath the stone.
 > 
-> The story of **Anarch the Ephemeral** — the first king, the founder of this very peak, and the one who may yet burn it all to ash.”
+> The story of **[[Anarch]] the Ephemeral** — the first king, the founder of this very peak, and the one who may yet burn it all to ash.”
 
 He paces slowly, rapier at his hip, voice warm and haunting.+
 

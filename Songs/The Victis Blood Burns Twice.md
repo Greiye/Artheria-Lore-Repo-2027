@@ -5,7 +5,7 @@ _As sung in the Whispering Mug, a tavern near the border of Amethyst Peak and Ar
 > _From the peak of the world where the dragons once bowed,_  
 > _Rose a line of kings—both broken and proud.”_
 
-> __"First came Anarch, the god with no heart,_  
+> __"First came [[Anarch]], the god with no heart,_  
 > Who ruled with a fire that tore peace apart.  
 > His curse took root in the mountain stone,_  
 > Where power would rot if it stood alone."**

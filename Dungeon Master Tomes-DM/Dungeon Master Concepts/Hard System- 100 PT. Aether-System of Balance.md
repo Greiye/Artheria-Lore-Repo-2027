@@ -302,7 +302,7 @@ Entries destroyed in play. Their points return to the pool and can fund new entr
 
 | Entry | Type | Points freed | Died in (source) | Points now |
 | --- | --- | --- | --- | --- |
-| The Last Einkhala | Creature | 1 | Killed; parts harvested. Kazka was involved in the harvest. | Free |
+| The Last Einkhala | Creature | 1 | Killed by [[Kazka]]; tusks harvested ([[Einkhala]]). | Free |
 
 **Harvested from The Last Einkhala:** Einkhala Earring, Einkhala Bone Mace.
 

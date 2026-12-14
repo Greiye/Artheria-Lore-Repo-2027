@@ -15,7 +15,7 @@ Driven by ambition, the Arrestors were conquistadors, merciless and hungry for p
 
 Long ago, a mortal man named **[[Thithonus]]** was granted eternal life, but not eternal youth. Time ravaged his body, trapping his mind in a decaying shell. In a desperate effort to undo his curse, he created a seed rumored to reverse aging — a seed said to be hidden on Nepenthe.
 
-The Arrestors believed that with the seed, they could achieve immortality and build an empire without end. And so, they tore across the island in search of it, leaving ruin in their wake.
+[[The Arrestors]] believed that with the seed, they could achieve immortality and build an empire without end. And so, they tore across the island in search of it, leaving ruin in their wake.
 
 ---
 
@@ -27,7 +27,7 @@ Amidst the chaos, three young Aasimars rose from among the enslaved:
     
 - **[[Vellichor]]**, his quiet, logical companion and voice of reason.
     
-- And **[[Petrichor]]**, Anarch’s sister, a radiant spirit full of compassion and wonder.
+- And **[[Petrichor]]**, [[Anarch]]’s sister, a radiant spirit full of compassion and wonder.
     
 
 They refused to accept a future written by the Arrestors. Inspired by the legend of the seed and a dream Petrichor held dear — of a glowing, immortal tree — the trio set out to find it, not for power, but for freedom.
