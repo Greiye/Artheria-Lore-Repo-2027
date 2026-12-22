@@ -2,7 +2,9 @@ The Vigilantes of Ravnica
 
 A DnD Adventure Novel started on 19th Sept 2019. Put on hiatus on 17th April 2020
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfMFOwybk6PL_9u-cwEVcvYMQaicl_Lhg9Dz7tAQEJIiGrwO2lZIN4c50VaTSa3ki4pC9R74Le7v5sPA_6UnZIIJ9gwGkuZZg7wWzJvqXnUajZCOSuflrg1CLGU74snGLGhf-_EsV8Ov0Xh1dns9BL51rM?key=twOZZfRHoV7T8K23gabWBg)
+![[ravnica-survivors-party.webp|Eight pixel-art adventurers in a row before a cliff of waterfalls and jungle: fighters with spears and staves, a hooded figure, a red-skinned warrior and a beast-headed one]]
+
+*Picture: from the story's original Google Doc.*
 
 Authors
 
@@ -8023,7 +8025,6 @@ The two keys point North, but North is a a 30ft wall of rubble, between two towe
 
 1x
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe_Pdf-LGgWk4bu_rJ3pxX4rIJmI-pZDK-q1eGERBAYYwxz37vCVtz8Khb_rS6hEiCFYl4Er7yXMhLPhh5nXyXcmTOuvepqSRCEILkwSIH-n214h_yKqUBwv2SCU15Gi_bAcf6p7nbelbvEAT2-Ed7XyZnt?key=twOZZfRHoV7T8K23gabWBg)
 
 A person
 
@@ -11730,7 +11731,6 @@ Tranquil Pond [foodpoodle]03/04/2020
 
 Pond yawns broadly at the statement, rough tongue lolling out. "Oh, thank you for that astute observation. I am certain none of us would have thought of checking had you not been here to organise us. I am not available to come when you bid me... What was your name again? Never mind." His tone is sarcastic and exaggerated.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfuvq3_yCueIVGW9Ohh27BbHiTX7cYyA1e1oxH7VbLS9FHc2cseh3S4gIuWBf1QSShAGXT5p_qM5RDAN7Ump1l2ze7L88rbcioIiwFmEEavxmhut13QGoSZfo8WH-uPsST5QyU6Jo0VUVOkf0vU_2mRDSTv?key=twOZZfRHoV7T8K23gabWBg)
 
 Kail [gmouser]03/04/2020
 
@@ -11740,7 +11740,6 @@ Tranquil Pond [foodpoodle]03/04/2020
 
 It's hard to tell whether the feline chuckle is tinged with a purr or a growl. "Surely you can do better than that."
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe0_WkC39Dcd2dBrVL8icXhNzbVb0eiNo4WHn6Hhi7jMvhxEwFGyZel6-RLbeo4TbmwBdwbZGmyb6vrmAW3jwehEW1CS4mDg4x2qJN80mszXJpWIlMuy860fpDl0CLBbX1BjabIs_nuq_t0ABnnayzkIcye?key=twOZZfRHoV7T8K23gabWBg)
 
 Kail [gmouser]03/04/2020
 
