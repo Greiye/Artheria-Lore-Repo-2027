@@ -11,7 +11,7 @@ details:
   - Kindle ebook
 link: https://www.amazon.com/dp/B0FS38ZJWC
 link_label: Get it on Amazon
-shelf: Rare books of great renown
+shelf: Rare books and curious documents
 cover: "[[variegated-cover.webp]]"
 cover_color: "#2b2440"
 cover_veins:
@@ -32,8 +32,8 @@ Aldos Podrigo is Unmorrowed: a boy with no mana in Ranlean, a city where mana is
 
 ## Visions
 
-![[variegated-ranlean.svg]] Ranlean, beneath the Mercury Flame
-![[variegated-meridian-institute.svg]] The Meridian Institute
-![[variegated-alchemy.svg]] A third language: alchemy
-![[variegated-three-friends.svg]] Aldos, Bren and Meli
-![[variegated-mushroom-wood.svg]] The lab in the mushroom wood
+![[variegated-ranlean.svg|A night city of tall pointed towers with lit windows, a bright white flame glowing on a spire above it]] Ranlean, beneath the Mercury Flame
+![[variegated-meridian-institute.svg|A domed, columned hall at night, with golden orbits of planets circling in the sky above it]] The Meridian Institute
+![[variegated-alchemy.svg|A glass flask of pale liquid with rainbow threads of smoke rising from it, ringed by alchemical symbols]] A third language: alchemy
+![[variegated-three-friends.svg|Three dark silhouettes standing together on a hill under a band of rainbow light in the night sky]] Aldos, Bren and Meli
+![[variegated-mushroom-wood.svg|A small cabin with one lit window among dark tree trunks, glowing mushrooms of many colours on the ground]] The lab in the mushroom wood

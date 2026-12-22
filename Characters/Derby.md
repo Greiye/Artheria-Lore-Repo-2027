@@ -786,7 +786,9 @@ You regain all expended uses of this feature after you finish a long rest.
 
 Starting at 5th level, you can attack twice, rather than once, whenever you take the Attack action on your turn.
 
-![](https://i.pinimg.com/originals/e4/c4/6a/e4c46a7270fb8271b8958359b35140b0.png)
+![[derby.webp|A young woman with short brown hair and a small blue cap, in a white and gold cloak over a dark blue coat with gilded armour at the shoulders, carrying a leather satchel marked with a cross, in tall black boots]]
+
+*Picture: found on Pinterest, artist unknown.*
 
 ### Veteran Medic
 

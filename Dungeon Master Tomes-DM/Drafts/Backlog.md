@@ -53,6 +53,15 @@ A comparison of every file in the lore repo with what the Compendium shows.
   - Decide which category each belongs in. The second entry can then become an `aliases` link.
 - **Parallax-9's catalogues aren't shown.** `Locations/Parallax-9/` holds three CSV files (cyberdecks, cyberware, gear; about 1,100 rows). The Compendium reads only Markdown, so it shows the folder's index note as a place but none of the catalogue. It could list them as tables, and publish them as JSON for the character generator.
 - **22 wiki links point at nothing** (down from 25), all to notes that don't exist yet: Gruum, Cerwind, Terry, Hands, Jerry the Bombadier, Bonn, Hawke, St. Rafael, Alpas Urere, Eros Nefeli, Kazka's Band, Lachesism, Ubuntuism, Einkhala, Orcishkind, Sorcerers, Alloyed Forces, Boilmarsh, The Grande Sonnerie, Dhampicillin, *Ranlean Rhambutan*, CurrentEra.
+- **Since then (2026-12-22):**
+  - Two dangling links fixed: Kazka's *Einkhala* and the Origin Story's *CurrentEra* now point at their sections of `ARTHERIA.md`. The other 19 name notes that don't exist yet, and are left for Mike to write or unlink.
+  - The hotlinked pictures are fixed:
+    - Discord's emoji icons in *Ravnica Survivors* and *Barathrum* are plain emoji now.
+    - The Ravnica party picture and Derby's portrait are saved under `images/`, with descriptions and their sources.
+    - Chat avatars and a dice-bot icon are removed.
+    - Kail's Discord picture had expired, so its empty link stays.
+  - *Variegated*'s five Visions have descriptions.
+  - The Compendium's build now warns about dangling links, pictures with no description, roll tables with gaps or overlaps, duplicate names, and notes with no `type`. Its last report: 19 links, 1 picture (Derby), 8 names listed twice, 99 notes with no `type`.
 - **Nothing is left out.** All 180 Markdown files appear in the Compendium: 147 as entries or stories, 29 as the DM's sealed tomes, 2 as rare books, plus the master and the repo's own guides.
 
 ## Compendium features (in the ArtheriaCompendium repo, not here)
