@@ -13059,15 +13059,14 @@ March 20, 2020
     
     [](https://media-waterdeep.cursecdn.com/avatars/thumbnails/17/444/150/150/636377888514060153.jpeg)
     
-    ![Image](https://images-ext-1.discordapp.net/external/5QyMfTWzulpWeFPZSFMenBX1L7SPFuqFd-dwuRDKcrM/https/media-waterdeep.cursecdn.com/avatars/thumbnails/17/444/150/150/636377888514060153.jpeg?format=webp&width=80&height=80)
-    
+        
 19. ### _[_5:45 PM_]_Kail [gmouser]_:_ 
     
     Looking each way, Kail pulls some tools and attempts to pop the lock open.
     
 20. ### _[_5:47 PM_]_ APP DnD Bot_:_ 
     
-    @DM ![:game_die:](https://discord.com/assets/9dccc08924cb2f6bb4c6.svg) **trap:** 1d20 (**20**) **Total:** 20 _**Critical Hit!**_
+    @DM 🎲 **trap:** 1d20 (**20**) **Total:** 20 _**Critical Hit!**_
     
 21. ### _[_5:48 PM_]_DM_:_ 
     
