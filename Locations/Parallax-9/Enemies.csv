@@ -1,0 +1,11 @@
+role,faction,motive,weakness,function
+Metro Enforcer,Metro Patrol,Keep the district quiet and his pay coming in,Takes bribes and can be bought off mid-fight,A patrol officer who will hunt a runner who stole from the wrong pocket.
+Corp Netrunner,Meridian Corp,Recover corporate data before the runner sells it,Relies on a single deck and loses control if it crashes,A company hacker sent to track down a breach.
+Dock Enforcer,Dock Guild,Protect the guild's crates and members,Loyal to the guild and will talk if the guild is threatened,A guild muscle who sees outsiders as a threat.
+Hired Blade,Hired Blades,Finish the contract and collect the fee,Will drop a contract if offered more money,A mercenary on a paid hit with no personal grudge.
+Bounty Hunter,Independent,Collect the price on the runner's head,Needs a live target and will not fire on a bystander,A tracker who uses a drone to find marks.
+Rust Crown Captain,Rust Crowns,Keep control of the tower floors,Will trade floors for a rival's head,A gang leader who wants the runner off the block.
+Ghostline Broker,Ghostline,Sell the runner's deck codes to the highest bidder,Cannot resist a clean extraction job,A hacker who sells access and tracks who buys it.
+Corp Security Chief,Meridian Corp,Stop leaks from the labs,Vulnerable to press exposure,A corporate security officer with orders to bring the runner in alive.
+Street Preacher,Independent,Recruit runners to a cause,Wants converts more than blood,A street figure who recruits the desperate and drops runners who refuse.
+Free Press Reporter,Free Press,Get a story no one else has,Will shelve a story to protect a source,A reporter who follows the runner for a scoop and cannot be bribed.
