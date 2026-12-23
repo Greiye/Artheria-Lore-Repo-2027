@@ -7,4 +7,4 @@ Firewall Patch,Defence,Hardens a deck's own walls against an attacking program.
 Decoy Node,Defence,Creates a fake node that draws off a tracing program.
 Lockpick Script,Offensive,Opens simple electronic locks from the deck.
 Feed Scraper,Utility,Pulls news and rumours from public feeds into the deck's memory.
-Crash Bomb,Offensive,Overloads a target system and forces a shutdown, at the cost of the runner's deck.
+Crash Bomb,Offensive,"Overloads a target system and forces a shutdown, at the cost of the runner's deck."
