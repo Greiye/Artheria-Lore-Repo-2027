@@ -1,0 +1,11 @@
+category,name,cost_cr,function
+Pistol,Palm Pistol,900,Small concealable sidearm that fits in a jacket pocket.
+Pistol,Heavy Pistol,1400,Large-calibre sidearm with a strong kick.
+SMG,Compact SMG,2200,Fast-firing short gun for close streets.
+Rifle,Street Carbine,2600,Short rifle that is easy to carry on a bike.
+Rifle,Long Rifle,4100,Accurate rifle for rooftops and open ground.
+Shotgun,Door Breacher,1800,Short shotgun that opens doors and crowds.
+Blade,Combat Knife,150,Plain steel blade for quiet work.
+Blade,Monomolecular Blade,2400,Edge so fine it cuts through light armor.
+Heavy,Grenade Launcher Rig,5200,Single-shot launcher on a shoulder mount.
+Exotic,Needle Gun,1600,Fires silent needles loaded with drugs or poison.

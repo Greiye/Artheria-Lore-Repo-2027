@@ -1,0 +1,10 @@
+name,type,cost_cr,function
+Pedal Cart,Pedal,120,Cheap cargo trike for short runs.
+Courier Bike,Motorbike,2400,Fast two-wheeler built for weaving through traffic.
+Street Scooter,Scooter,600,Light electric scooter for short trips.
+Old Sedan,Car,3800,Battered four-door that starts most mornings.
+Armored Van,Van,12000,Heavy van with reinforced panels and room for gear.
+Hover Skiff,Hover,9500,Low-flying craft that skims over canals and rubble.
+Recon Drone,Drone,1100,Small flying camera that scouts ahead.
+Cargo Barge,Boat,7800,Slow river barge for moving goods unseen.
+Corp Limo,Car,28000,Luxury sedan with a privacy partition and armored glass.
