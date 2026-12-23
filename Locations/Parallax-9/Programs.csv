@@ -1,0 +1,10 @@
+name,type,function
+ICE Breaker,Offensive,Cuts through a basic ICE layer so the runner can move deeper.
+Trace Cleaner,Stealth,Wipes the runner's login trail from a system's logs.
+Shadow Loop,Stealth,Makes the deck look like background traffic to trackers.
+Data Miner,Utility,Copies files from a system while the runner works elsewhere.
+Firewall Patch,Defence,Hardens a deck's own walls against an attacking program.
+Decoy Node,Defence,Creates a fake node that draws off a tracing program.
+Lockpick Script,Offensive,Opens simple electronic locks from the deck.
+Feed Scraper,Utility,Pulls news and rumours from public feeds into the deck's memory.
+Crash Bomb,Offensive,Overloads a target system and forces a shutdown, at the cost of the runner's deck.
