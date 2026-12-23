@@ -1,4 +1,4 @@
-![[ranlean.webp]]
+![[ranlean.webp|A street in Ranlean at dusk, with a glass-domed hall, a clock tower, glowing globe lamps and a tram]]
 
 ### 🏙️ Overview
 
@@ -101,3 +101,12 @@ Despite its progressive exterior, Ranlean is **rife with quiet corruption**:
 - **Color Palette**: Mercury silver, glass blue, parchment beige, and arcane green.
 
 See also: [[The Meridian Institute]].
+
+## What it looks like
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **The street:** a wet cobbled street at dusk, with tram rails down the middle and two lit trams on them.
+- **Buildings:** a grand stone hall with a glass dome and arched windows and a clock, a tall clock tower, and half-timbered houses with steep roofs.
+- **Light:** large glass globe lamps on iron posts, glowing pale blue, and warm lanterns at the market stalls.
+- **People:** townsfolk at market stalls heaped with spiky blue fruit, and two guards in long blue coats.
+- **Colours:** dusk blue, stone grey and warm lamp gold.

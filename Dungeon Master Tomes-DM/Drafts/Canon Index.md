@@ -96,6 +96,7 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Virasana]] | Stub |
 | [[The Strange Windmill]] (idea) | Draft |
 | [[Ramalho]] (idea) | Draft |
+| [[Planet Size and Barriers]] (idea) | Draft |
 | Aralon: [[🌿 The Garden of the Soul]] | Draft |
 | Amethyst Peak: [[🌋 The Kingdom of Strength]] | Draft |
 | Amethyst Peak: [[🔥 Scorched Earth]] | Draft |
@@ -123,6 +124,17 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | 2024: The Caerne's March novel, Act 0, Act 1 (cleaned: The-Caernes-March-Act-1), Act 1 Author | Developed |
 | 2025: [[Caspan Twenty Four - Mikey's Short Story (No AI)]] | Developed |
 | 2025: [[That Beastfolk RNG Session]] | Stub |
+
+## Documents (ideas, read in the Compendium's document viewer)
+| Entity | Status |
+|---|---|
+| [[The Tablets of the Sulfur Caverns]] (stone) | Draft |
+| [[The Drowned Ledger of Black Bay]] (water) | Draft |
+| [[The Red Mire Oath]] (mud) | Draft |
+| [[The Lampwright's Primer]] (light) | Draft |
+| [[The Orchard Letter]] (sun) | Draft |
+| [[The Ember Treaty]] (burn) | Draft |
+| [[The Banner of the Jagged Edge]] (cloth) | Draft |
 
 ## Outside Final Material (working material)
 - **Dungeon Master Materials**:

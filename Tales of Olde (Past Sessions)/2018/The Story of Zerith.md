@@ -48,7 +48,7 @@ The man who had woken him set his bow upon the stone table along the parapet and
 
 That was Rhazek.
 
-![[rhazek.webp]]
+![[rhazek.webp|Rhazek, a white-haired drow archer drawing his bow on the wall at sunset]]
 
 "Time flies when you're having fun, doesn't it, you Elvari bastard."
 
@@ -137,7 +137,7 @@ This is the tale of Zerith: the boy who left Eylon, lost the way back, and spent
 
 ## Chapter 1: The Boy
 
-![[zerith-on-the-wall.webp]]
+![[zerith-on-the-wall.webp|Zerith, a young drow in worn leather armour, leaning on Eylon's wall at night]]
 
 _Twenty-four years later._
 
@@ -151,7 +151,7 @@ From his post, Zerith looks up. The Elvari treehouses sleep in the canopy, their
 
 He looks down. Warm air breathes up through the iron grates in the moss. A tree stump puffs a thread of forge smoke. From somewhere far below comes the steady ring of Dorrun Vex's hammer. Zerith can pick out every sound of the lower village from up here. He has never once slept in it.
 
-![[dorrun-vex.webp]]
+![[dorrun-vex.webp|Dorrun Vex, a grey-skinned forgemaster in a leather apron, holding a hammer and a curved blade]]
 
 Two villages, stacked like plates. He belongs to neither. So the elders gave him the wall, which sits between them.
 
@@ -165,7 +165,7 @@ Past the wall, at the forest's edge, stand the goblin stakes. The first, the one
 
 Outside the tavern, old Bram Hollis, one of Eylon's few human farmers, is nursing a mug by lantern light. When Zerith was small, Bram was a young man with black hair and a laugh you could hear across the glade. Now his hair is white and his hands shake around the mug. Sixty-odd years. To Zerith, that was a childhood. To Bram, it has been nearly a whole life. Humans burn like candles. It frightens Zerith, a little, how fast they go.
 
-![[bram-hollis.webp]]
+![[bram-hollis.webp|Bram Hollis, an old white-haired farmer holding a steaming mug beneath a lantern]]
 
 That is not beautiful either. But it is something.
 
@@ -199,13 +199,13 @@ To the Elvari he is "the drow boy" (their old word for the Umbra, and never quit
 
 There are exceptions, fewer since Rhazek died. Zedana, the only other orphan near his age and Ithriel's apprentice in the apothecary, who has never once asked him to be anything other than what he is. And Dorrun Vex, the Umbral forgemaster, a broad, soot-grey man missing two fingers on his left hand, who lets Zerith sit in the corner of the shared workshop and watch him work. Dorrun rarely talks. When he does, it counts.
 
-![[zedana.webp]]
+![[zedana.webp|Zedana, a silver-haired elf girl in a grey cloak, holding herbs]]
 
 "You've got the hands for climbing," he told Zerith once, turning a blade in the forge light. "Not for this. But watch anyway. Someone who isn't stuck down here should know how it's done."
 
 Then there is Azurt, the toolsmith's son. His father, a fine smith and an angry drunk, works the same shared workshops, so every day Azurt sees what the Umbra make that the Elvari cannot. Zerith suspects that is the real reason Azurt hates him. Not because he's drow. Because he's a drow who lives upstairs, where Azurt can't avoid him. And because of Zedana, though neither of them would ever say so.
 
-![[azurt.webp]]
+![[azurt.webp|Azurt, a pale elf boy with a bruised, bandaged nose and a tool belt, holding a small sack]]
 
 So Zerith stands his watch on the wall, halfway between canopy and cave, belonging to neither. Every night he stares out at the forest and wonders whether, somewhere out there, people live on just one level.
 
@@ -215,7 +215,7 @@ The forge hall is the one place in Eylon where nobody pauses when Zerith walks i
 
 It is too loud for that. Dorrun's hammer rings, the bellows wheeze, and Elvari leafworkers bend over their benches by lamplight, needles fine as hair flashing in their fingers. The air tastes of iron and pine resin. Zerith takes his usual stool in the corner and watches.
 
-![[shared-forge-hall.webp]]
+![[shared-forge-hall.webp|The shared forge hall: a smith at the anvil, and elf leafworkers at a long table of silvery blades]]
 
 Tonight there are blades on the long table. Twenty of them, laid out in a row like sleeping fish, each one flexing a little when Dorrun lifts it to the light. Beside the table sits the season's export crate, already nailed shut, bound for wherever it is that Eylon's goods go.
 
@@ -295,7 +295,7 @@ He is supposed to hang Rhazek's armor on its peg and walk away. He can't. He kee
 
 Azurt's guard armor hangs on the next peg. Zerith has seen it a hundred times, but tonight, in the lamplight, something glimmers inside it. He reaches into the right inside pocket and closes his fingers around a smooth stone, faintly warm, humming against his skin. A [[Touch Gem|touch gem]]. Must be nice, having a smith for a father.
 
-![[zeriths-kit.webp]]
+![[zeriths-kit.webp|Zerith's kit: a glowing touch gem, a curved knife bound in red cord, a brass spyglass and a glass lamp of lichen]]
 
 He slips it into the right inside pocket of Rhazek's armor, over his ribs.
 
@@ -331,7 +331,7 @@ Not the slow bell for a change of watch. The fast one. The one he has only heard
 
 He turns toward the gate and his stomach drops. It is up. Someone has winched Eylon's one lifting gate halfway open and left it hanging there, the locking pin lying in the grass where it was dropped.
 
-![[raid-at-the-gate.webp]]
+![[raid-at-the-gate.webp|Goblins, bugbears and orcs pour through Eylon's half-open gate as archers shoot from the walls]]
 
 Running in through the gap, laughing too loudly, come Azurt and his friends, still smelling of the cheap wine they must have been drinking out by the goblin stakes. Azurt's nose is packed with cloth and swollen purple. He does not drop the gate behind him. He does not even look back. He keeps running for the rope ladders. His friends scatter after him.
 

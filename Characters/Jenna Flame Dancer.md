@@ -1,4 +1,4 @@
-![[jenna-flame-dancer.webp]]
+![[jenna-flame-dancer.webp|Jenna Flame Dancer, grey-skinned with hair of living flame, in red silks, a dagger in each hand]]
 
 An [[Emberkin_Lavakin]] woman who used to work as a carnival knife thrower.
 
@@ -101,3 +101,11 @@ Jenna, born with a deep connection to the elemental plane of fire, has always be
 ---
 
 This character build emphasizes Jenna’s fiery nature, ensuring all her spells and abilities align with a fire theme, capitalizing on her Fire Genasi heritage and draconic bloodline.
+
+## Appearance
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **Face and hair:** ash-grey skin, glowing orange eyes, a gold head-chain with a jewel on her brow, and long orange hair that burns at the ends with living flame. She is smiling.
+- **Clothing:** a red halter top embroidered in gold, and red harem trousers with golden flames embroidered at the hems, tied with tassels and trailing red ribbons; pointed red slippers.
+- **Gear:** a belt hung all round with sheathed knives, gold armbands and bangles, grey fingerless gloves, and a curved dagger in each hand.
+- **Colours:** grey, red, gold and flame orange.

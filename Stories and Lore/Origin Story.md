@@ -112,6 +112,6 @@ Across time, a belief has grown in secret circles and fearful prayers: that one 
 
 ------------------
 Current Page Mikey wants Jason to see:
-[[EverythingArtheria/History Events and Recordings/CurrentEra|CurrentEra]]
+[[ARTHERIA#4. Epilogue / "Current Era: Today" (post-campaign outcomes)|CurrentEra]]
 [[🌋 The Kingdom of Strength|Amethyst Peak]]
 

@@ -2,23 +2,25 @@ The Vigilantes of Ravnica
 
 A DnD Adventure Novel started on 19th Sept 2019. Put on hiatus on 17th April 2020
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfMFOwybk6PL_9u-cwEVcvYMQaicl_Lhg9Dz7tAQEJIiGrwO2lZIN4c50VaTSa3ki4pC9R74Le7v5sPA_6UnZIIJ9gwGkuZZg7wWzJvqXnUajZCOSuflrg1CLGU74snGLGhf-_EsV8Ov0Xh1dns9BL51rM?key=twOZZfRHoV7T8K23gabWBg)
+![[ravnica-survivors-party.webp|Eight pixel-art adventurers in a row before a cliff of waterfalls and jungle: fighters with spears and staves, a hooded figure, a red-skinned warrior and a beast-headed one]]
+
+*Picture: from the story's original Google Doc.*
 
 Authors
 
 Pt 1.  
-Foodpoodle  - Tranquil Pond
-Ithinkiam  - 'Asifa
-Thornytoes  - Bogs Hothands
-Glover (Rob)  - Garreth
-Ny4nko (Tobi)  - Vesra
-Gmouser  - Kail/Clay
+Tranquil Pond's player
+'Asifa's player
+Bogs Hothands's player
+Rob - Garreth
+Tobi - Vesra
+Kail/Clay's player
   
 Pt 2.  
-TheFolk - Groto
+Groto's player
 
 Pt 3.  
-Arken - Frisk
+Frisk's player
 
 Players no longer playing  
 Sybil  
@@ -8023,7 +8025,6 @@ The two keys point North, but North is a a 30ft wall of rubble, between two towe
 
 1x
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe_Pdf-LGgWk4bu_rJ3pxX4rIJmI-pZDK-q1eGERBAYYwxz37vCVtz8Khb_rS6hEiCFYl4Er7yXMhLPhh5nXyXcmTOuvepqSRCEILkwSIH-n214h_yKqUBwv2SCU15Gi_bAcf6p7nbelbvEAT2-Ed7XyZnt?key=twOZZfRHoV7T8K23gabWBg)
 
 A person
 
@@ -11332,7 +11333,7 @@ With a laugh, Pond moves away to find a space to set up his hammock, far enough 
 
   
 
-. Talah "What about you guys?" She looks to @Garreth [RG] , @'Asifa [Ithinkiam], @Kail [gmouser], and @Vesra [Ny4nk0 ] . "You haven't said much since we got together."
+. Talah "What about you guys?" She looks to @Garreth , @'Asifa, @Kail, and @Vesra . "You haven't said much since we got together."
 
 frisk continues to work on pon
 
@@ -11362,7 +11363,7 @@ Kail
 
   
 
-Talah Looks at @Garreth [RG] with a smirk, then changes to a serious face "Clears throat Ahem... Yes, yes, The stars aligned myself and group here: Amongst the savages and cannibals to make a difference. In their presence, the ability to transmorph oneself into higher being, higher state of mind."
+Talah Looks at @Garreth with a smirk, then changes to a serious face "Clears throat Ahem... Yes, yes, The stars aligned myself and group here: Amongst the savages and cannibals to make a difference. In their presence, the ability to transmorph oneself into higher being, higher state of mind."
 
   
 
@@ -11388,7 +11389,7 @@ Talah Looks at @Garreth [RG] with a smirk, then changes to a serious face "Clear
 
   
 
-. Merlin *A cheerful smile over his face as he looks to @'Asifa [Ithinkiam] * "Everyone. Charmed." *Merlin makes brief eye contact with every party member present, then gives a small bow as acknowledgement. He turns to @'Asifa [Ithinkiam] * "I get where you're coming from, white hair. I too have a goal, and every second fucking around with strangers is time wasted. At least at first glance. You can be a young soldier, eager to kill something on the front lines and storm the castle for glory. OR you can be a commander, synchronize tactics with other allies of the kingdom you fight for. Take the time to understand the lay of the land and use them to your advantage to minimize loss and improve efficiency." Merlin pauses "I say this because one can never be sure of how their resources present themselves. A new friend could be more useful than magic armor. I pray that you see your advantages for what they are." Merlin looks to the party, awaiting a reaction.
+. Merlin *A cheerful smile over his face as he looks to @'Asifa * "Everyone. Charmed." *Merlin makes brief eye contact with every party member present, then gives a small bow as acknowledgement. He turns to @'Asifa * "I get where you're coming from, white hair. I too have a goal, and every second fucking around with strangers is time wasted. At least at first glance. You can be a young soldier, eager to kill something on the front lines and storm the castle for glory. OR you can be a commander, synchronize tactics with other allies of the kingdom you fight for. Take the time to understand the lay of the land and use them to your advantage to minimize loss and improve efficiency." Merlin pauses "I say this because one can never be sure of how their resources present themselves. A new friend could be more useful than magic armor. I pray that you see your advantages for what they are." Merlin looks to the party, awaiting a reaction.
 
   
 
@@ -11420,7 +11421,7 @@ Noticing the group has not broken up as he had expected, Pond wanders back towar
 
   
 
-He casts a glance at @Frisk [Arken]. "Tired already of upgrading your... pet? Such a pity."
+He casts a glance at @Frisk. "Tired already of upgrading your... pet? Such a pity."
 
 I haven't talked to you in a day and...it was...a really nice day no more tails to chase?, and no I never bore of my good buddy but I need supplies to continue
 
@@ -11510,7 +11511,7 @@ One of the heads of the ettin speaks up with a voice like mixing gravel. . Ettin
 
 Bogs Hothands
 
-@Kail [gmouser] “I’m not so sure Pond will be interested, but it’s worth a shot.”
+@Kail “I’m not so sure Pond will be interested, but it’s worth a shot.”
 
   
 
@@ -11533,7 +11534,7 @@ Groto
 
 Bogs Hothands
 
-@Tranquil Pond [foodpoodle] “Your advances were not in vain, my fluffy friend. Brooke left you a send off. She wished to give it to you personally.” Bogs bats his eyes
+@Tranquil Pond “Your advances were not in vain, my fluffy friend. Brooke left you a send off. She wished to give it to you personally.” Bogs bats his eyes
 
 Groto
 
@@ -11550,17 +11551,17 @@ Bogs Hothands makes a Perception check!
 
 Bogs Hothands
 
-@Groto [TheFolk] “What, I thought Pond was your servant. For today anyways. Who did you give it to, you flea bitten greasball?”
+@Groto “What, I thought Pond was your servant. For today anyways. Who did you give it to, you flea bitten greasball?”
 
 Groto
 
 "But seriously, check your pockets. You girlfriend left you an invitation to come and meet her at her place."
 
-Bogs Hothands [Thornytoes]03/03/2020
+Bogs Hothands03/03/2020
 
-@Tranquil Pond [foodpoodle] “He is supposed to give you something.”
+@Tranquil Pond “He is supposed to give you something.”
 
-Tranquil Pond [foodpoodle]03/03/2020
+Tranquil Pond03/03/2020
 
 Pond feels around in his clothing, eventually producing the small wooden charm. "... What is this? Not the key to her apartment..." He sounds a little surly.
 
@@ -11582,31 +11583,31 @@ He takes the parchment to look it over. "... Well, I suppose it will be a divers
 
   
 
-Bogs Hothands [Thornytoes]03/03/2020
+Bogs Hothands03/03/2020
 
 “That’s my translation. She made it sound much more alluring. Either way, I think she likes you.”(edited)
 
   
 
-Tranquil Pond [foodpoodle]03/03/2020
+Tranquil Pond03/03/2020
 
 "... And?"
 
   
 
-Bogs Hothands [Thornytoes]03/03/2020
+Bogs Hothands03/03/2020
 
 “And...”
 
   
 
-Tranquil Pond [foodpoodle]03/03/2020
+Tranquil Pond03/03/2020
 
 Pond twirls his hand in a go-on gesture.
 
   
 
-Bogs Hothands [Thornytoes]03/03/2020
+Bogs Hothands03/03/2020
 
 “Well, I don’t think she’s ready to jump your bones... yet... but maybe if you jump though these hoops, she may trust your intentions enough to.. I don’t know. I’m not exactly a love expert.” Bogs wrenches his neck sideways “She made an effort to seek you out before you left. That’s something right.”
 
@@ -11650,7 +11651,7 @@ Pond throws a rude gesture over his shoulder while he walks away. "We are leavin
 
 Bogs Hothands
 
-Bogs scowls as his friend bounds out of earshot @Groto [TheFolk] “Would you believe this? He tries with all his might to seduce this poor girl. Now that she finally shows an interest, he turns a cold shoulder.”
+Bogs scowls as his friend bounds out of earshot @Groto “Would you believe this? He tries with all his might to seduce this poor girl. Now that she finally shows an interest, he turns a cold shoulder.”
 
   
 
@@ -11672,11 +11673,11 @@ Garreth will have spent time poring over the APBs looking for familiar (or infam
 
   
 
-@'Asifa [Ithinkiam] reviews the hand gestures Merlin made. Seems he was wishing her well with her goals in finder better equipment.
+@'Asifa reviews the hand gestures Merlin made. Seems he was wishing her well with her goals in finder better equipment.
 
   
 
-. @Garreth [RG] reads through the Bulletins. Looking at the dates, it seems the Rakdos Riots have been growing in frequency. Some of these APBs are actually people in high society who have gone missing. Kidnapped from their homes in the chaos of the night.
+. @Garreth reads through the Bulletins. Looking at the dates, it seems the Rakdos Riots have been growing in frequency. Some of these APBs are actually people in high society who have gone missing. Kidnapped from their homes in the chaos of the night.
 
   
 
@@ -11684,9 +11685,9 @@ Garreth will have spent time poring over the APBs looking for familiar (or infam
 
   
 
-. . . One bulletin catches @Garreth [RG]'s eye. A missing person's notice. The owner of a clothing shop. A large Leonin with white and light brown fur, with specks of white fur around his face. His eyes are a ghostly pale blue, contrasted by a warm smile that oozes confidence. He looks similar to @Tranquil Pond [foodpoodle], but not quite.(edited)
+. . . One bulletin catches @Garreth's eye. A missing person's notice. The owner of a clothing shop. A large Leonin with white and light brown fur, with specks of white fur around his face. His eyes are a ghostly pale blue, contrasted by a warm smile that oozes confidence. He looks similar to @Tranquil Pond, but not quite.(edited)
 
-Garreth takes the notice of the missing Leonin with him as he passes. As he catches up to the group, he motions @Tranquil Pond [foodpoodle] aside and presents tre posting.
+Garreth takes the notice of the missing Leonin with him as he passes. As he catches up to the group, he motions @Tranquil Pond aside and presents tre posting.
 
   
 
@@ -11726,27 +11727,25 @@ Kail 
 
   
 
-Tranquil Pond [foodpoodle]03/04/2020
+Tranquil Pond03/04/2020
 
 Pond yawns broadly at the statement, rough tongue lolling out. "Oh, thank you for that astute observation. I am certain none of us would have thought of checking had you not been here to organise us. I am not available to come when you bid me... What was your name again? Never mind." His tone is sarcastic and exaggerated.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfuvq3_yCueIVGW9Ohh27BbHiTX7cYyA1e1oxH7VbLS9FHc2cseh3S4gIuWBf1QSShAGXT5p_qM5RDAN7Ump1l2ze7L88rbcioIiwFmEEavxmhut13QGoSZfo8WH-uPsST5QyU6Jo0VUVOkf0vU_2mRDSTv?key=twOZZfRHoV7T8K23gabWBg)
 
-Kail [gmouser]03/04/2020
+Kail03/04/2020
 
 Looks over at Pond, "What you're sober? At this hour? I'm shocked."
 
-Tranquil Pond [foodpoodle]03/04/2020
+Tranquil Pond03/04/2020
 
 It's hard to tell whether the feline chuckle is tinged with a purr or a growl. "Surely you can do better than that."
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe0_WkC39Dcd2dBrVL8icXhNzbVb0eiNo4WHn6Hhi7jMvhxEwFGyZel6-RLbeo4TbmwBdwbZGmyb6vrmAW3jwehEW1CS4mDg4x2qJN80mszXJpWIlMuy860fpDl0CLBbX1BjabIs_nuq_t0ABnnayzkIcye?key=twOZZfRHoV7T8K23gabWBg)
 
-Kail [gmouser]03/04/2020
+Kail03/04/2020
 
 "Oh you're still talking?"
 
-Tranquil Pond [foodpoodle]03/04/2020
+Tranquil Pond03/04/2020
 
 "Only to fill the silence created by all the head shaking and sighing, fellow." Hands on hips, Pond raises his chin to meet the other man's eyes. "And to remind you that you are not in charge here."
 
@@ -11809,7 +11808,7 @@ Bogs Hothands
 
 Kail
 
-follows @Bogs Hothands [Thornytoes] as he heads to the tavern(edited)
+follows @Bogs Hothands as he heads to the tavern(edited)
 
   
 
@@ -11819,7 +11818,7 @@ Pond lags behind sullenly but does come along.
 
   
 
-Groto [TheFolk]03/04/2020
+Groto03/04/2020
 
 Groto, who is still standing at the notice board, looks up and sees everyone leaving.
 
@@ -11850,7 +11849,7 @@ The bar is spacious, with enough barrels and boxes to sit on to accommodate abou
 
   
 
-Tranquil Pond [foodpoodle]03/05/2020
+Tranquil Pond03/05/2020
 
 Pond looks about to observe the racial makeup of the bar patrons, making brazen eye contact with anyone who glances his way as he takes note of them.
 
@@ -11879,13 +11878,13 @@ The goblins snarl at each other in the harshest of noises, as what their languag
 
   
 
-Tranquil Pond [foodpoodle]03/05/2020
+Tranquil Pond03/05/2020
 
 With a shrug, Pond turns back to the rest of his party.
 
   
 
-Bogs Hothands [Thornytoes]03/05/2020
+Bogs Hothands03/05/2020
 
 as the drinks are being poured Bogs attempts his best falsetto “What’s the story friend. This place is more packed than I remember.”(edited)
 
@@ -11904,7 +11903,7 @@ Barkeep's Mom "You're not part of this lot? Hmm, suppose not. Short the horn tip
 
   
 
-Bogs Hothands [Thornytoes]03/05/2020
+Bogs Hothands03/05/2020
 
 Bogs resorts back to his normal voice “Oh yea? Do you know who the recruiters are? I know a couple peeps who may be interested. Also, does one need to reserve a spot for music playing and the like? I’m always trying to toot my horn, if you know what I mean.”
 
@@ -11929,7 +11928,7 @@ Barkeep's Mom "Those horns? Around their necks? Puny. The bigger the deamon, the
 
   
 
-Bogs Hothands [Thornytoes]03/05/2020
+Bogs Hothands03/05/2020
 
 “Thanks for the info and drinks?” Bogs slides her a few coin and returns to his friends goblets in hand.
 
@@ -11971,7 +11970,7 @@ March 6, 2020
 
   
 
-Vesra [Ny4nk0 ]Last Friday at 6:13 AM
+VesraLast Friday at 6:13 AM
 
 "I don't think they know who they are facing." Belligerent she states at one of the shady guys and puts a streak of get hair behind her horns. A grin shows her sharp teeth.
 
@@ -11992,13 +11991,13 @@ Groto tries to do the same. Groto makes an Intimidation check!
   
   
 
-Bogs Hothands [Thornytoes]Last Friday at 6:36 AM
+Bogs HothandsLast Friday at 6:36 AM
 
 “Horns. Right. How could I forget. We should probably find a hat for you two. Streets won’t be any safer.”
 
   
 
-Bogs Hothands [Thornytoes]Last Friday at 6:55 AM
+Bogs HothandsLast Friday at 6:55 AM
 
 Bogs stands back up, gives the onlookers a scowl worthy of a dragon, and then approaches the bar once again.
 
@@ -12012,7 +12011,7 @@ Bogs Hothands makes an Intimidation check!
   
   
 
-Bogs Hothands [Thornytoes]Last Friday at 6:57 AM
+Bogs HothandsLast Friday at 6:57 AM
 
 to the barkeep’s mom “Madam. I have one more request. Do you have any hats for sale?”
 
@@ -12045,7 +12044,7 @@ He puts it on.
 
   
 
-Bogs Hothands [Thornytoes]Last Friday at 10:17 AM
+Bogs HothandsLast Friday at 10:17 AM
 
 before Bogs can assure the woman he means no harm to her, he is surprised by Groto’s eager snag of the top hat.
 
@@ -12055,13 +12054,13 @@ before Bogs can assure the woman he means no harm to her, he is surprised by Gro
 
   
 
-Bogs Hothands [Thornytoes]Last Friday at 10:29 AM
+Bogs HothandsLast Friday at 10:29 AM
 
 Bogs picks a hat from the remains and hands the box back to the woman. whispering “Please don’t fear me. My lot in life is in music, not barbarism.”
 
   
 
-Bogs short tosses the hat to @Vesra [Ny4nk0 ]
+Bogs short tosses the hat to @Vesra
 
   
 
@@ -12071,13 +12070,13 @@ The Barkeep's mom nods nervously.
 
   
 
-Tranquil Pond [foodpoodle]Last Friday at 8:39 PM
+Tranquil PondLast Friday at 8:39 PM
 
 Pond eyes the two behatted party members. "You are aware those are from the lost and found? Who knows whose head might have been in there previously."
 
   
 
-Groto [TheFolk]Last Friday at 9:53 PM
+GrotoLast Friday at 9:53 PM
 
 Groto does not seem to listen.(edited)
 
@@ -12095,13 +12094,13 @@ The weasel, who was sleeping inside the coat, climbs to Groto's shoulder. He sni
 
   
 
-Vesra [Ny4nk0 ]Last Friday at 10:10 PM
+VesraLast Friday at 10:10 PM
 
 "Don't worry! I've checked and the head of the previous owner isn't in there anymore"
 
   
 
-Tranquil Pond [foodpoodle]Last Friday at 10:16 PM
+Tranquil PondLast Friday at 10:16 PM
 
 Pond shrugs, tilting his head back and looking off into the middle distance. "Suit yourselves. I am sure the lice will also enjoy their new home." He pauses. "Now, @Bogs, there was talk of some liquid courage?"
 
@@ -12109,23 +12108,23 @@ March 7, 2020
 
   
 
-Garreth [RG]
+Garreth
 
 Garreth frowns at the Barkeep's mom. "Mercenaries? Do they have a leader?"
 
   
 
-Bogs Hothands [Thornytoes]Last Saturday at 4:36 AM
+Bogs HothandsLast Saturday at 4:36 AM
 
 “Yes, courage in the form of ale, and not that head splitting stuff that the Gruul brew.” Bogs disperses one to each of his companions, and then lifts his glass in preparation of a toast.(edited)
 
-Tranquil Pond [foodpoodle]Last Saturday at 5:38 PM
+Tranquil PondLast Saturday at 5:38 PM
 
 Pond waits to hear what Bogs has to say before raising his tankard.
 
 March 8, 2020
 
-Bogs Hothands [Thornytoes]Last Sunday at 4:42 AM
+Bogs HothandsLast Sunday at 4:42 AM
 
 “One more adventure for the books. Now here we are back in the tenth with all ten fingers and toes in tact. Were the mirrors of ourselves even real or a figment of our imagination, the result of a lack of nourishment and over exertion? Perhaps it was all a Dream...“ Bogs pauses for moment before gathering himself “It began in the coliseum. Though the circumstances were dire, we emerged together as one, out of the darkness. I don’t know why, but this is where we find ourselves. Let the gods sort it out. We need to cut our own path now. Stake our own lot. Show the bloody leeches that we have pride, power, and won’t take shit from nobody! I am lucky to have each of you in my life. Now, let’s drink to us. To surviving!”(edited)
 
@@ -12135,25 +12134,25 @@ Bogs Hothands [Thornytoes]Last Sunday at 4:42 AM
 
   
 
-Groto [TheFolk]Last Sunday at 4:47 AM
+GrotoLast Sunday at 4:47 AM
 
 Groto raises his tankard. “To surviving…” he says with a small voice. For him this adventure did not start at the coliseum but at this very inn. It’s strange to be here again. He remembered how he first met these people and how they became…friends? At the least companions and that’s something. He wish he had met these people on different circumstances.
 
   
 
-Tranquil Pond [foodpoodle]Last Sunday at 4:55 AM
+Tranquil PondLast Sunday at 4:55 AM
 
 Pond raises his own mug with a lazy grin. "... And to the pleasures that life has to offer."
 
   
 
-Vesra [Ny4nk0 ]Last Sunday at 2:40 PM
+VesraLast Sunday at 2:40 PM
 
 With a raised tankard Vesra adds "... And to those who can't drink with us anymore!"
 
   
 
-Frisk [Arken]Last Sunday at 5:27 PM
+FriskLast Sunday at 5:27 PM
 
 *frisk walks in to room and settles down on the table with his traveling companions looking at them raising tankards he picks up a cup of water * "To whatever you guys just said."
 
@@ -12161,7 +12160,7 @@ March 9, 2020
 
   
 
-Tranquil Pond [foodpoodle]Last Monday at 3:55 AM
+Tranquil PondLast Monday at 3:55 AM
 
 After quaffing some of his tankard, Pond puts it on the table with a thump and rises quickly from his chair. "Well, as diverting as this all is, I have business to attend to." He nods to @Garreth. "I will catch up with you later. Where will you be at dusk?" Stretching, he addresses this last to the entire party.(edited)
 
@@ -12169,7 +12168,7 @@ After quaffing some of his tankard, Pond puts it on the table with a thump and r
 
 Bogs Hothands
 
-Bogs takes a long swig of his brew “Ahh, yes. Now that’s ale friends.” @Tranquil Pond [foodpoodle] “So, what is this business you speak of?” Bogs’ tone pretends to be uninterested(edited)
+Bogs takes a long swig of his brew “Ahh, yes. Now that’s ale friends.” @Tranquil Pond “So, what is this business you speak of?” Bogs’ tone pretends to be uninterested(edited)
 
   
 
@@ -12207,11 +12206,11 @@ Bogs Hothands
 
 “If you don’t go, I will.” “But not right now. I have things to do too. Roommates to check on...” “We should meet at a central location. Maybe somewhere on Tin street.”(edited)
 
-Tranquil Pond [foodpoodle]Last Monday at 3:47 PM
+Tranquil PondLast Monday at 3:47 PM
 
 "Why would you go?" Pond scrunches up his lips a little in suspicion.(edited)
 
-Bogs Hothands [Thornytoes]Last Monday at 4:32 PM
+Bogs HothandsLast Monday at 4:32 PM
 
 “Hmm.. maybe to follow up on Brook’s first act of faith on your part. Maybe to see if she would be right for you. Stand her up now, and you can forget any chance of winning her heart. Yes, I am worried about your soul. I’m worried you’ll be an old washed up Tom cat without family or friends, looking for the next kitty kitty on the corner!”
 
@@ -12259,7 +12258,7 @@ Finishes his drink, and then flags down a waitress. "My cat friend will be right
 
 He then ducks out the back towards the jakes.  
   
-Frisk [Arken
+Frisk
 
 firsk will get up and start looking for that hidden base of that artificer that created the flying castle hell start by asking vendors that sell artificer tools and showing designs of the automaton seeing if it will lead any where  
   
@@ -12267,7 +12266,7 @@ Garreth
 
 Garreth watches Tranquil Pond depart, then follows behind at a short distance  
   
-'Asifa [Ithinkiam]
+'Asifa
 
 'Asifa follows Frisk out.
 
@@ -12285,7 +12284,7 @@ The party temporarily disbands, leaving @Vesra at the table with @Kail just retu
 
 # Chapter 14C Frisk and ‘Asifa
 
-Of course there are to many questions without answers right now, and that's really annoying @'Asifa [Ithinkiam]
+Of course there are to many questions without answers right now, and that's really annoying @'Asifa
 
 .
 
@@ -12420,7 +12419,7 @@ Wings made of water and the constant release of zzzttt ztt sounds emanate from t
 
   
 
-'Asifa waves @Frisk [Arken] over. "What do you think of this? Remarkable, no? Maybe this Endar could be useful to us."
+'Asifa waves @Frisk over. "What do you think of this? Remarkable, no? Maybe this Endar could be useful to us."
 
   
 
@@ -12446,7 +12445,7 @@ GrooOOOOOooooonnn.
 
   
 
-'Asifa smiles. "Well aren't you diligent. Very well, upsetting you is likely no way to ingratiate your maker. @Frisk [Arken] , maybe we can stop by here again on the way back. Shall we head to the library?"
+'Asifa smiles. "Well aren't you diligent. Very well, upsetting you is likely no way to ingratiate your maker. @Frisk , maybe we can stop by here again on the way back. Shall we head to the library?"
 
   
 
@@ -12488,7 +12487,7 @@ With a push, the large doors of the library open.
 
   
 
-@'Asifa and @Frisk [Arken] are met by a tall, slim figure bearing blue skin. A Vedalken woman.
+@'Asifa and @Frisk are met by a tall, slim figure bearing blue skin. A Vedalken woman.
 
   
 
@@ -12502,7 +12501,7 @@ Vedalken Librarian
 
 'Asifa
 
-"Pet? Huh. @Frisk [Arken] in truth I never considered that thing as any more a pet than the armor I where. Just a tool."
+"Pet? Huh. @Frisk in truth I never considered that thing as any more a pet than the armor I where. Just a tool."
 
   
 
@@ -12796,7 +12795,7 @@ From what we where told they don't have a lot of personal journals from him....b
   
   
 
-A number of adolescent students pass @'Asifa and @Frisk [Arken]. They make no sign of hiding their intrigue as they walk past.
+A number of adolescent students pass @'Asifa and @Frisk. They make no sign of hiding their intrigue as they walk past.
 
   
 
@@ -12842,7 +12841,7 @@ The students are out of earshot.
 
 Frisk
 
-"....that was hmmm wow...big dick energy huh? You interested @'Asifa [Ithinkiam] ?" 
+"....that was hmmm wow...big dick energy huh? You interested @'Asifa ?" 
 
 Frisk laughs as he starts walking towards the books there looking for
 
@@ -13005,13 +13004,13 @@ March 15, 2020
 
 5. ### _[_2:46 AM_]_DM_:_ 
     
-    @Kail [gmouser] blends in perfectly in the alleys of the city.
+    @Kail blends in perfectly in the alleys of the city.
     
-6. ### _[_5:30 PM_]_Kail [gmouser]_:_ 
+6. ### _[_5:30 PM_]_Kail_:_ 
     
     Moving through the alleys, he makes his way to Rizzix's apartment
     
-7. ### _[_5:30 PM_]_Kail [gmouser]_:_ 
+7. ### _[_5:30 PM_]_Kail_:_ 
     
     `internal monologue` "Hmm I'll drop by Old Rizzix, then go check on the dead."
     
@@ -13029,7 +13028,7 @@ March 16, 2020
 
 March 17, 2020
 
-12. ### _[_8:27 AM_]_Kail [gmouser]_:_ 
+12. ### _[_8:27 AM_]_Kail_:_ 
     
     Looks under the door for a light...
     
@@ -13040,7 +13039,7 @@ March 17, 2020
 
 March 18, 2020
 
-15. ### _[_6:38 AM_]_Kail [gmouser]_:_ 
+15. ### _[_6:38 AM_]_Kail_:_ 
     
     Knocks on the door
     
@@ -13059,15 +13058,14 @@ March 20, 2020
     
     [](https://media-waterdeep.cursecdn.com/avatars/thumbnails/17/444/150/150/636377888514060153.jpeg)
     
-    ![Image](https://images-ext-1.discordapp.net/external/5QyMfTWzulpWeFPZSFMenBX1L7SPFuqFd-dwuRDKcrM/https/media-waterdeep.cursecdn.com/avatars/thumbnails/17/444/150/150/636377888514060153.jpeg?format=webp&width=80&height=80)
-    
-19. ### _[_5:45 PM_]_Kail [gmouser]_:_ 
+        
+19. ### _[_5:45 PM_]_Kail_:_ 
     
     Looking each way, Kail pulls some tools and attempts to pop the lock open.
     
 20. ### _[_5:47 PM_]_ APP DnD Bot_:_ 
     
-    @DM ![:game_die:](https://discord.com/assets/9dccc08924cb2f6bb4c6.svg) **trap:** 1d20 (**20**) **Total:** 20 _**Critical Hit!**_
+    @DM 🎲 **trap:** 1d20 (**20**) **Total:** 20 _**Critical Hit!**_
     
 21. ### _[_5:48 PM_]_DM_:_ 
     

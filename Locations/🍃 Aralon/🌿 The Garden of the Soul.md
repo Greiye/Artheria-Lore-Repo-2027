@@ -1,4 +1,4 @@
-![[aralon.webp]]
+![[aralon.webp|Aralon in the rain: moss-roofed houses, a glass-domed greenhouse, statues and gardens, people in teal cloaks]]
 
 ### 🌀 Overview
 
@@ -114,6 +114,16 @@ Aralon is the heart of **Soul** in Artheria’s mind/body/soul triad. Known for 
 
 -----------------
 
+
+## What it looks like
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **The village:** houses with roofs of moss and flowers, a round greenhouse with a teal glass dome, and a stone temple crowned with a green, planted dome.
+- **Gardens:** winding stone paths between flower beds, with white marble statues standing among them.
+- **People:** villagers walking the paths in teal and brown cloaks and wide hats.
+- **Shops:** a timbered shop on the right with hanging signs, one reading *The Soul's Harbor*.
+- **Beyond:** flooded fields and wetlands under grey rain clouds, and misty mountains.
+- **Colours:** green, teal, grey and flower pinks.
 
 ## Old Lore
 

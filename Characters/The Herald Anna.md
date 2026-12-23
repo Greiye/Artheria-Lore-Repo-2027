@@ -1,4 +1,4 @@
-![[herald-anna.webp]]
+![[herald-anna.webp|The Herald Anna, an elf with floor-length pale blue hair and a silver circlet, in flowing white robes]]
 
 An [[The Elven|Elf]] Woman. She is the bard or spokesperson of [[The Caerne]]. She is in charge of organizing missions for the group with her noble contacts.
 
@@ -20,3 +20,12 @@ Can alter how she looks.
 Has some kind of prestidigitation, being able to write magic lines in the air to better present information.
 
 Is versed in using a Disguise Kit.
+
+## The picture
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **Face and hair:** pale skin, grey eyes, pointed ears, and extremely long pale blue hair that reaches nearly to the floor.
+- **Jewellery:** a silver circlet set with blue stones, drop earrings, a necklace, rings, and a silver chain belt.
+- **Clothing:** flowing white robes with very wide sleeves, embroidered in white.
+- **Bearing:** serene and still, holding a lock of her hair in one hand.
+- **Colours:** white, silver and pale blue.

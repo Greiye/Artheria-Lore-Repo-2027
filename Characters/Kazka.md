@@ -1,8 +1,16 @@
 
-![[3Kazka.png]]
+![[3Kazka.png|A sketch of Kazka: lavender skin, curled horns, long dark hair, a beard and blank white eyes]]
 Kazka is a adventure coming out of retirement for the sake of a distant relative. During his golden years he was quite famous. It all changed when Kazka noticed the price of his powers beginning to affect everyone around him, to everyone's detriment.
 
 
+
+## Appearance
+*Written from the picture above, so that it can still be pictured if the image is ever lost.*
+
+- **Face and hair:** lavender-purple skin, curled ram-like horns with red markings, long dark hair, a full beard, pale blank eyes, and faint marks on one cheek.
+- **Bearing:** worn and weary, looking to one side.
+- **The picture:** a digital sketch, with only his head coloured and his body outlined in grey. It is labelled *KAZKA* and captioned *Drunk, fallen Kazka*.
+- **Colours:** lavender, black and grey.
 
 ## Childhood
 He was raised in a small settlement, [[🌿 The Garden of the Soul|Aralon]]. To a former adventurer father (Kavik) and grew up wealthy
@@ -30,7 +38,7 @@ Kazka has since been a washed up hero. He is now around 39 years old and spends 
 A follower of [[Petrichor]] introduced him to [[Ubuntuism]], and he trained as a Paladin to atone for his past. Dedicated to Petrichor but still occasionally drinking, Kazka is a cranky old man who helps others despite complaining. 
 
 ## A Quest
-Kazka at age 38, was found by a pair of scholars, who employed him to find an elephantlike creature and collect its tusks. In return, he was given Fumir's location on a map. The scholars made it evident that Fumir would be there, no matter what. [[Cerwind]] and a child named [[Terry]], who need his help to retrieve [[Einkhala]]'s tusks. In exchange, Palladium offers information about Fumir, and Kazka reluctantly agrees.
+Kazka at age 38, was found by a pair of scholars, who employed him to find an elephantlike creature and collect its tusks. In return, he was given Fumir's location on a map. The scholars made it evident that Fumir would be there, no matter what. [[Cerwind]] and a child named [[Terry]], who need his help to retrieve [[ARTHERIA#Kazka: The Tusks of the Einkhala|Einkhala]]'s tusks. In exchange, Palladium offers information about Fumir, and Kazka reluctantly agrees.
 
 Raq
 Kazka is now caring for a teenage Orcish child named [[Rackyoshiet 'Raq']]. 
@@ -307,7 +315,7 @@ Backstory: He was a famous adventurer 25 years ago, but the magical cost of his 
 A follower of [[Petrichor]] introduced him to [[Ubuntuism]], and he trained as a Paladin to atone for his past. Dedicated to Petrichor but still occasionally drinking, Kazka is a cranky old man who helps others despite complaining. 
 
 A Quest
-Kazka at age 38, was found by a pair of scholars, who employed him to find an elephantlike creature and collect its tusks. In return, he was given Fumir's location on a map. The scholars made it evident that Fumir would be there, no matter what. [[Cerwind]] and a child named [[Terry]], who need his help to retrieve [[Einkhala]]'s tusks. In exchange, Palladium offers information about Fumir, and Kazka reluctantly agrees.
+Kazka at age 38, was found by a pair of scholars, who employed him to find an elephantlike creature and collect its tusks. In return, he was given Fumir's location on a map. The scholars made it evident that Fumir would be there, no matter what. [[Cerwind]] and a child named [[Terry]], who need his help to retrieve [[ARTHERIA#Kazka: The Tusks of the Einkhala|Einkhala]]'s tusks. In exchange, Palladium offers information about Fumir, and Kazka reluctantly agrees.
 
 
 
