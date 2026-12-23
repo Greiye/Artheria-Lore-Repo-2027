@@ -1,0 +1,13 @@
+name,tier,cost_cr,function
+Adrenal Booster,Budget,800,Gives a short burst of reaction speed for a few minutes.
+Vein Clips,Budget,600,Seal small vessels after an injury so wounds bleed less.
+Night-Vision Nano Upgrade,Budget,1100,Nanites retune the eye for better sight in low light.
+Alcohol Filter,Budget,450,Reduces drunkenness at the bar.
+Flashlight Implant,Budget,500,A small light built into the body.
+Cell Phone Implant,Standard,1400,An implanted phone that connects to the nearest network.
+Gyro Stabilizer,Standard,1800,Improves balance on rough ground and moving vehicles.
+Motion Detector Implant,Standard,1600,Senses nearby movement and warns the wearer.
+Data Storage Implant,Standard,2000,Stores data inside the body for a few gigabytes.
+Subdermal Armor Light,Standard,2400,Thin armor plates under the skin of the torso.
+Cyber Lung Lite,Premium,4200,A small artificial lung that helps the wearer breathe in smog.
+Endorphin Trigger,Premium,3600,Releases painkillers when the wearer is injured.
