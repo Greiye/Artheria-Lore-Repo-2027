@@ -83,6 +83,7 @@ Everything under `Artheria.v2 Final Material` is canon by folder rule. See also 
 | [[Emberkin_Lavakin]] | Stub |
 | [[Pyroveil]] | Stub |
 | [[Tillworms]] (idea) | Draft |
+| [[Giant Burrow Wasps]] (idea) | Draft |
 
 ## The World
 | Entity | Status |
