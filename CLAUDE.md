@@ -63,3 +63,14 @@ The Compendium reads these properties and tables: notes with `status: idea` show
 - Lore drives the scenes: read the relevant `ARTHERIA.md` section or entity note first, then build in Blender.
 - **Output never goes in this repo** except finished place or scene stills for `images/`, and only when Mike asks. `.blend` files, rigs, GLB/FBX exports and renders go to the consuming project (e.g. `Artheria.ES.3D.Lore.Game`).
 - Send Blender Python in small chunks. Check the scene state after each step.
+
+## Token rules
+- Missing goal, file, error or done condition: ask once, max 3 questions, before starting
+- Reuse first: this repo > my other repos > online. Max 3 searches; skip for edits under ~20 lines
+- From scratch only if nothing fits; say why in one line
+- Multi-file work: plan of 5 lines or fewer, then wait for OK
+- Search within files; read only needed ranges
+- Output diffs/edits only; no full-file reprints, no recap
+- Run only tests covering the change
+- Stop after 2 failed fixes; report findings
+- No subagents unless asked
